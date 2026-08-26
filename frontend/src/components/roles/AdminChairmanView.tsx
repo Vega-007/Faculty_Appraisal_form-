@@ -747,16 +747,18 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   }, [instNode]);
 
   const showSchoolsList = useMemo(() => {
+    if (instNode && instNode.name === 'SRM Institute of Science & Technology (SRMIST)') return false;
     return selectionLevel === 'INSTITUTION' && hasSchools;
-  }, [selectionLevel, hasSchools]);
+  }, [selectionLevel, hasSchools, instNode]);
 
   const showDetailView = useMemo(() => {
+    if (instNode && instNode.name === 'SRM Institute of Science & Technology (SRMIST)' && selectionLevel === 'INSTITUTION') return true;
     return (
       selectionLevel === 'SCHOOL' ||
       selectionLevel === 'DEPARTMENT' ||
       (selectionLevel === 'INSTITUTION' && !hasSchools)
     );
-  }, [selectionLevel, hasSchools]);
+  }, [selectionLevel, hasSchools, instNode]);
 
   const scopeMetrics = useMemo(() => {
     let totalScoreSum = 0;
