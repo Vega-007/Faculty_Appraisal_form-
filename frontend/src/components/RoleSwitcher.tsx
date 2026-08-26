@@ -29,7 +29,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
     if (role === 'TEACHER') return 'Faculty Member';
     if (role === 'HOD') return 'HOD Reviewer';
     if (role === 'HOI') return 'Head of Institution';
-    return 'Admin / Chairman';
+    return 'Chairman';
   };
 
   const roleBadgeClass = (role: UserRole) => {
@@ -47,7 +47,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
         <div className="flex items-center gap-2 sm:gap-4 shrink-0 min-w-0">
           <div className="flex items-center shrink-0">
             <img
-              src="/srm_ramapuram_website_ready-cropped.svg"
+              src="/Final-Logo.png"
               alt="SRM Institute of Science and Technology Logo"
               className="h-8 sm:h-12 w-auto object-contain max-h-12 shrink-0"
             />

@@ -726,7 +726,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
     };
     setSchemaCriteria((prev) => [...(prev || []), newCriterion]);
     triggerToast(`Added criteria field: ${newCriteriaLabel}`);
-    
+
     // Reset state
     setNewCriteriaLabel('');
     setNewCriteriaCategory('cat1');
@@ -736,17 +736,70 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
     setShowAddCriteriaModal(false);
   };
 
+  const instNode = useMemo(() => {
+    return (CAMPUS_HIERARCHY || [])
+      .find((c) => c.campus === selectedCampus)
+      ?.institutions.find((i) => i.name === selectedInstitution);
+  }, [selectedCampus, selectedInstitution]);
+
+  const hasSchools = useMemo(() => {
+    return !!(instNode && Array.isArray(instNode.schools) && instNode.schools.length > 0);
+  }, [instNode]);
+
+  const showSchoolsList = useMemo(() => {
+    return selectionLevel === 'INSTITUTION' && hasSchools;
+  }, [selectionLevel, hasSchools]);
+
+  const showDetailView = useMemo(() => {
+    return (
+      selectionLevel === 'SCHOOL' ||
+      selectionLevel === 'DEPARTMENT' ||
+      (selectionLevel === 'INSTITUTION' && !hasSchools)
+    );
+  }, [selectionLevel, hasSchools]);
+
+  const scopeMetrics = useMemo(() => {
+    let totalScoreSum = 0;
+    let gradeACount = 0;
+    let gradeBCount = 0;
+    let gradeCCount = 0;
+
+    (scopeAppraisalsList || []).forEach((a) => {
+      if (!a) return;
+      totalScoreSum += Math.min((a.hodScoreTotal || a.selfScoreTotal || 0), 350);
+      if (a.grade === 'Grade A') gradeACount += 1;
+      else if (a.grade === 'Grade B') gradeBCount += 1;
+      else gradeCCount += 1;
+    });
+
+    const totalCount = scopeAppraisalsList.length;
+    const avgScore = totalCount > 0 ? Number((totalScoreSum / totalCount).toFixed(1)) : 0;
+    const gradeAPct = totalCount > 0 ? Number(((gradeACount / totalCount) * 100).toFixed(1)) : 0;
+    const gradeBPct = totalCount > 0 ? Number(((gradeBCount / totalCount) * 100).toFixed(1)) : 0;
+    const gradeCPct = totalCount > 0 ? Number(((gradeCCount / totalCount) * 100).toFixed(1)) : 0;
+
+    return {
+      totalCount,
+      avgScore,
+      gradeACount,
+      gradeBCount,
+      gradeCCount,
+      gradeAPct,
+      gradeBPct,
+      gradeCPct,
+    };
+  }, [scopeAppraisalsList]);
+
   return (
     <div className="relative flex bg-slate-50 text-slate-900 font-sans text-xs w-full">
-      
+
       {/* Toast Notification */}
       {toast && (
         <div
-          className={`fixed top-16 right-5 z-[160] flex items-center gap-2 px-4 py-2.5 rounded-xl shadow-lg text-xs font-semibold border animate-in slide-in-from-top-2 duration-200 ${
-            toast.type === 'success'
+          className={`fixed top-16 right-5 z-[160] flex items-center gap-2 px-4 py-2.5 rounded-xl shadow-lg text-xs font-semibold border animate-in slide-in-from-top-2 duration-200 ${toast.type === 'success'
               ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
               : 'bg-rose-50 text-rose-800 border-rose-200'
-          }`}
+            }`}
         >
           <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
           <span>{toast.msg}</span>
@@ -764,11 +817,10 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       {/* ── TREE NAVIGATOR SIDEBAR (Campus → College → Department) ── */}
       <aside
         style={isSidebarOpen ? { width: sidebarWidth, minWidth: sidebarWidth, maxWidth: sidebarWidth } : undefined}
-        className={`bg-white border-r border-slate-200 shrink-0 flex flex-col shadow-2xs ${
-          isSidebarOpen
+        className={`bg-white border-r border-slate-200 shrink-0 flex flex-col shadow-2xs ${isSidebarOpen
             ? 'max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:shadow-2xl max-lg:w-[300px] max-lg:max-w-[85vw] lg:relative lg:flex lg:min-h-full'
             : 'w-0 p-0 overflow-hidden border-0'
-        }`}
+          }`}
       >
 
         {/* Sidebar Header */}
@@ -803,18 +855,16 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
           {/* Root: All Campuses node */}
           <button
             onClick={handleSelectAllCampuses}
-            className={`w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold transition-all text-left cursor-pointer ${
-              selectionLevel === 'ALL'
+            className={`w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold transition-all text-left cursor-pointer ${selectionLevel === 'ALL'
                 ? 'bg-blue-600 text-white shadow-xs'
                 : 'text-slate-700 hover:bg-slate-100 hover:text-slate-900'
-            }`}
+              }`}
             title="Select All Campuses Overview"
           >
             <School className="w-4 h-4 shrink-0" />
             <span className="truncate flex-1">All Campuses</span>
-            <span className={`text-[11px] font-bold rounded-full px-2 py-0.5 ${
-              selectionLevel === 'ALL' ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
-            }`}>
+            <span className={`text-[11px] font-bold rounded-full px-2 py-0.5 ${selectionLevel === 'ALL' ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+              }`}>
               {campusCollegeMetrics.overall.totalCount}
             </span>
           </button>
@@ -830,33 +880,29 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
               <div key={campusNode.campus} className="space-y-1">
 
                 {/* Campus Row */}
-                <div className={`flex items-center gap-1 rounded-xl transition-all ${
-                  isCampusSelected
+                <div className={`flex items-center gap-1 rounded-xl transition-all ${isCampusSelected
                     ? 'bg-blue-600 text-white shadow-xs'
                     : isCampusActive
-                    ? 'bg-blue-50 border border-blue-200'
-                    : 'hover:bg-slate-100/70'
-                }`}>
+                      ? 'bg-blue-50 border border-blue-200'
+                      : 'hover:bg-slate-100/70'
+                  }`}>
                   {/* Expand arrow */}
                   <button
                     onClick={(e) => { e.stopPropagation(); handleToggleCampusExpand(campusNode.campus); }}
-                    className={`w-7 h-8 flex items-center justify-center shrink-0 transition-transform rounded-l-xl cursor-pointer ${
-                      isCampusSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
-                    }`}
+                    className={`w-7 h-8 flex items-center justify-center shrink-0 transition-transform rounded-l-xl cursor-pointer ${isCampusSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
+                      }`}
                     title={`${isCampusExpanded ? 'Collapse' : 'Expand'} ${campusNode.campus}`}
                     aria-label={`${isCampusExpanded ? 'Collapse' : 'Expand'} ${campusNode.campus}`}
                   >
-                    <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${
-                      isCampusExpanded ? 'rotate-90' : ''
-                    }`}>›</span>
+                    <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${isCampusExpanded ? 'rotate-90' : ''
+                      }`}>›</span>
                   </button>
 
                   {/* Campus name */}
                   <button
                     onClick={() => handleSelectCampus(campusNode.campus)}
-                    className={`flex-1 flex items-center gap-2 py-2 pr-2.5 text-xs font-semibold text-left min-w-0 transition-colors cursor-pointer ${
-                      isCampusSelected ? 'text-white font-bold' : isCampusActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
-                    }`}
+                    className={`flex-1 flex items-center gap-2 py-2 pr-2.5 text-xs font-semibold text-left min-w-0 transition-colors cursor-pointer ${isCampusSelected ? 'text-white font-bold' : isCampusActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
+                      }`}
                     title={campusNode.campus}
                   >
                     <Building2 className="w-3.5 h-3.5 shrink-0" />
@@ -879,33 +925,29 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         <div key={inst.name} className="space-y-1">
 
                           {/* Institution Row */}
-                          <div className={`flex items-center gap-1 rounded-xl transition-all ${
-                            isInstSelected
+                          <div className={`flex items-center gap-1 rounded-xl transition-all ${isInstSelected
                               ? 'bg-blue-600 text-white shadow-xs font-bold'
                               : isInstActive
-                              ? 'bg-blue-50 border border-blue-200'
-                              : 'hover:bg-slate-100/70'
-                          }`}>
+                                ? 'bg-blue-50 border border-blue-200'
+                                : 'hover:bg-slate-100/70'
+                            }`}>
                             <button
                               onClick={(e) => { e.stopPropagation(); handleToggleInstExpand(inst.name); }}
-                              className={`w-6 h-7 flex items-center justify-center shrink-0 transition-transform rounded-l-xl cursor-pointer ${
-                                isInstSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
-                              }`}
+                              className={`w-6 h-7 flex items-center justify-center shrink-0 transition-transform rounded-l-xl cursor-pointer ${isInstSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
+                                }`}
                               title={`${isInstExpanded ? 'Collapse' : 'Expand'} ${inst.name}`}
                               aria-label={`${isInstExpanded ? 'Collapse' : 'Expand'} ${inst.name}`}
                             >
                               {(hasSchools || hasDepts) && (
-                                <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${
-                                  isInstExpanded ? 'rotate-90' : ''
-                                }`}>›</span>
+                                <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${isInstExpanded ? 'rotate-90' : ''
+                                  }`}>›</span>
                               )}
                             </button>
 
                             <button
                               onClick={() => handleSelectInstitution(campusNode.campus, inst.name)}
-                              className={`flex-1 py-1.5 pr-2 text-xs font-semibold text-left leading-tight min-w-0 transition-colors cursor-pointer ${
-                                isInstSelected ? 'text-white' : isInstActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
-                              }`}
+                              className={`flex-1 py-1.5 pr-2 text-xs font-semibold text-left leading-tight min-w-0 transition-colors cursor-pointer ${isInstSelected ? 'text-white' : isInstActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
+                                }`}
                               title={inst.name}
                             >
                               <span className="block truncate">{inst.name}</span>
@@ -925,29 +967,25 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                 return (
                                   <div key={school.name} className="space-y-1">
                                     {/* School Row */}
-                                    <div className={`flex items-center gap-1 rounded-lg transition-all ${
-                                      isSchoolSelected
+                                    <div className={`flex items-center gap-1 rounded-lg transition-all ${isSchoolSelected
                                         ? 'bg-blue-600 text-white shadow-xs font-bold'
                                         : isSchoolActive
-                                        ? 'bg-blue-50 border border-blue-200'
-                                        : 'hover:bg-slate-100/70'
-                                    }`}>
+                                          ? 'bg-blue-50 border border-blue-200'
+                                          : 'hover:bg-slate-100/70'
+                                      }`}>
                                       <button
                                         onClick={(e) => { e.stopPropagation(); handleToggleSchoolExpand(schoolKey); }}
-                                        className={`w-5 h-7 flex items-center justify-center shrink-0 rounded-l-lg cursor-pointer ${
-                                          isSchoolSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
-                                        }`}
+                                        className={`w-5 h-7 flex items-center justify-center shrink-0 rounded-l-lg cursor-pointer ${isSchoolSelected ? 'text-white/80 hover:bg-white/10' : 'text-slate-400 hover:text-slate-700 hover:bg-slate-200/50'
+                                          }`}
                                         title={`${isSchoolExpanded ? 'Collapse' : 'Expand'} ${school.name}`}
                                       >
-                                        <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${
-                                          isSchoolExpanded ? 'rotate-90' : ''
-                                        }`}>›</span>
+                                        <span className={`inline-block transition-transform duration-150 text-xs font-bold leading-none ${isSchoolExpanded ? 'rotate-90' : ''
+                                          }`}>›</span>
                                       </button>
                                       <button
                                         onClick={() => handleSelectSchool(campusNode.campus, inst.name, school.name)}
-                                        className={`flex-1 py-1.5 pr-2 text-xs font-semibold text-left leading-tight min-w-0 transition-colors cursor-pointer ${
-                                          isSchoolSelected ? 'text-white' : isSchoolActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
-                                        }`}
+                                        className={`flex-1 py-1.5 pr-2 text-xs font-semibold text-left leading-tight min-w-0 transition-colors cursor-pointer ${isSchoolSelected ? 'text-white' : isSchoolActive ? 'text-blue-700 font-bold' : 'text-slate-700 hover:text-slate-900'
+                                          }`}
                                         title={`${inst.name} — ${school.name}`}
                                       >
                                         <span className="block truncate">{school.name}</span>
@@ -967,16 +1005,14 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                             <button
                                               key={dept}
                                               onClick={() => handleSelectDepartment(campusNode.campus, inst.name, school.name, dept)}
-                                              className={`w-full flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all min-w-0 cursor-pointer ${
-                                                isDeptSelected
+                                              className={`w-full flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all min-w-0 cursor-pointer ${isDeptSelected
                                                   ? 'bg-blue-600 text-white shadow-xs font-semibold'
                                                   : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                                              }`}
+                                                }`}
                                               title={`${dept} Department`}
                                             >
-                                              <BookOpen className={`w-3 h-3 shrink-0 ${
-                                                isDeptSelected ? 'text-white' : 'text-slate-400'
-                                              }`} />
+                                              <BookOpen className={`w-3 h-3 shrink-0 ${isDeptSelected ? 'text-white' : 'text-slate-400'
+                                                }`} />
                                               <span className="truncate flex-1">{dept}</span>
                                             </button>
                                           );
@@ -998,16 +1034,14 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                   <button
                                     key={dept}
                                     onClick={() => handleSelectDepartment(campusNode.campus, inst.name, 'ALL', dept)}
-                                    className={`w-full flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all min-w-0 cursor-pointer ${
-                                      isDeptSelected
+                                    className={`w-full flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all min-w-0 cursor-pointer ${isDeptSelected
                                         ? 'bg-blue-600 text-white shadow-xs font-semibold'
                                         : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                                    }`}
+                                      }`}
                                     title={`${dept} Department`}
                                   >
-                                    <BookOpen className={`w-3 h-3 shrink-0 ${
-                                      isDeptSelected ? 'text-white' : 'text-slate-400'
-                                    }`} />
+                                    <BookOpen className={`w-3 h-3 shrink-0 ${isDeptSelected ? 'text-white' : 'text-slate-400'
+                                      }`} />
                                     <span className="truncate flex-1">{dept}</span>
                                   </button>
                                 );
@@ -1144,20 +1178,19 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
           style={isDragging ? { cursor: 'col-resize' } : undefined}
         >
           <div className="absolute inset-y-0 -left-1 -right-1" />
-          <div className={`absolute inset-y-0 left-0 w-[3px] rounded-full transition-colors duration-150 ${
-            isDragging
+          <div className={`absolute inset-y-0 left-0 w-[3px] rounded-full transition-colors duration-150 ${isDragging
               ? 'bg-blue-500'
               : 'bg-transparent group-hover:bg-blue-400/70'
-          }`} />
+            }`} />
         </div>
       )}
 
       {/* ── MAIN WORKSPACE CONTENT ── */}
       <main className="flex-1 p-3.5 space-y-3 flex flex-col min-w-0">
-        
+
         {/* Top Header Bar */}
         <header className="flex flex-wrap items-center justify-between gap-2.5 bg-white border border-slate-200 rounded-xl px-4 py-2.5 shadow-2xs shrink-0 min-w-0">
-          
+
           {/* Breadcrumb Scope Hierarchy */}
           <div className="flex items-center gap-1.5 flex-wrap min-w-0">
             {!isSidebarOpen && (
@@ -1170,41 +1203,71 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
               </button>
             )}
             <span className={`${typography.labelMicro} mr-1 shrink-0`}>Scope:</span>
-            
-            {selectionLevel === 'ALL' && (
-              <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-50 text-blue-800 border border-blue-200 flex items-center gap-1.5 shrink-0">
-                <School className="w-3.5 h-3.5 text-blue-600 shrink-0" />
-                <span>All Campuses Overview</span>
-              </span>
-            )}
 
-            {selectionLevel !== 'ALL' && (
-              <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-50 text-blue-800 border border-blue-200 flex items-center gap-1.5 shrink-0" title={selectedCampus}>
-                <Building2 className="w-3.5 h-3.5 text-blue-600 shrink-0" />
-                <span>{selectedCampus.replace(' Campus', '')}</span>
-              </span>
-            )}
+            {/* Breadcrumb Root */}
+            <button
+              onClick={handleSelectAllCampuses}
+              className={`px-2 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 shrink-0 transition-colors cursor-pointer ${selectionLevel === 'ALL'
+                  ? 'bg-blue-50 text-blue-850 border border-blue-200 font-bold'
+                  : 'text-slate-500 hover:text-blue-600 hover:bg-slate-100'
+                }`}
+            >
+              <School className="w-3.5 h-3.5" />
+              <span>All Campuses</span>
+            </button>
 
-            {(selectionLevel === 'INSTITUTION' || selectionLevel === 'SCHOOL' || selectionLevel === 'DEPARTMENT') && (
+            {/* Campus Level */}
+            {selectedCampus !== 'ALL' && (
               <>
                 <span className="text-slate-300 font-bold text-xs shrink-0">›</span>
-                <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-800 border border-slate-200 flex items-center gap-1.5 shrink-0" title={selectedInstitution}>
-                  <School className="w-3.5 h-3.5 text-slate-600 shrink-0" />
+                <button
+                  onClick={() => handleSelectCampus(selectedCampus)}
+                  className={`px-2 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 shrink-0 transition-colors cursor-pointer ${selectionLevel === 'CAMPUS'
+                      ? 'bg-blue-50 text-blue-850 border border-blue-200 font-bold'
+                      : 'text-slate-500 hover:text-blue-600 hover:bg-slate-100'
+                    }`}
+                >
+                  <Building2 className="w-3.5 h-3.5" />
+                  <span>{selectedCampus.replace(' Campus', '')}</span>
+                </button>
+              </>
+            )}
+
+            {/* Institution Level */}
+            {selectedInstitution !== 'ALL' && (
+              <>
+                <span className="text-slate-300 font-bold text-xs shrink-0">›</span>
+                <button
+                  onClick={() => handleSelectInstitution(selectedCampus, selectedInstitution)}
+                  className={`px-2 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 shrink-0 transition-colors cursor-pointer ${selectionLevel === 'INSTITUTION'
+                      ? 'bg-blue-50 text-blue-850 border border-blue-200 font-bold'
+                      : 'text-slate-500 hover:text-blue-600 hover:bg-slate-100'
+                    }`}
+                >
+                  <School className="w-3.5 h-3.5" />
                   <span>{selectedInstitution.split('(')[0].trim()}</span>
-                </span>
+                </button>
               </>
             )}
 
-            {(selectionLevel === 'SCHOOL' || (selectionLevel === 'DEPARTMENT' && selectedSchool !== 'ALL')) && (
+            {/* School Level */}
+            {selectedSchool !== 'ALL' && (
               <>
                 <span className="text-slate-300 font-bold text-xs shrink-0">›</span>
-                <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-800 border border-slate-200 flex items-center gap-1 shrink-0" title={selectedSchool}>
+                <button
+                  onClick={() => handleSelectSchool(selectedCampus, selectedInstitution, selectedSchool)}
+                  className={`px-2 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 shrink-0 transition-colors cursor-pointer ${selectionLevel === 'SCHOOL'
+                      ? 'bg-blue-50 text-blue-850 border border-blue-200 font-bold'
+                      : 'text-slate-500 hover:text-blue-600 hover:bg-slate-100'
+                    }`}
+                >
                   <span>{selectedSchool}</span>
-                </span>
+                </button>
               </>
             )}
 
-            {selectionLevel === 'DEPARTMENT' && (
+            {/* Department Level */}
+            {selectedDept !== 'ALL' && (
               <>
                 <span className="text-slate-300 font-bold text-xs shrink-0">›</span>
                 <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-600 text-white shadow-2xs flex items-center gap-1.5 shrink-0" title={`${selectedDept} Department`}>
@@ -1233,17 +1296,15 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
             <div className="bg-slate-100 p-0.5 rounded-lg flex items-center gap-0.5 border border-slate-200">
               <button
                 onClick={() => setViewMode('TABLE')}
-                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${
-                  viewMode === 'TABLE' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-900'
-                }`}
+                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${viewMode === 'TABLE' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-900'
+                  }`}
               >
                 <Grid className="w-3.5 h-3.5 inline mr-1" />Data
               </button>
               <button
                 onClick={() => setViewMode('SCHEMA_MANAGER')}
-                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${
-                  viewMode === 'SCHEMA_MANAGER' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-900'
-                }`}
+                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${viewMode === 'SCHEMA_MANAGER' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-900'
+                  }`}
               >
                 <Sliders className="w-3.5 h-3.5 inline mr-1" />Evaluation Criteria
               </button>
@@ -1673,657 +1734,975 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
           </div>
         ) : (
-          /* ── DETAILED DEPARTMENT / COLLEGE FACULTY TABLE VIEW ── */
           <div className="space-y-4">
-            {/* ── GRADE FILTER BANNER ── */}
-            {selectedGrade !== 'ALL' && (
-              <div className="flex items-center justify-between bg-blue-50 border border-blue-200 rounded-xl px-4 py-2.5 shadow-2xs shrink-0 animate-in fade-in duration-150">
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <Award className="w-4 h-4 text-blue-600 shrink-0" />
-                  <span className="text-xs font-semibold text-slate-800 truncate">
-                    Active Filter View: <strong className="text-blue-900 font-bold">{selectedGrade}</strong> ({executiveMetrics.totalCount} faculty matched)
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 shrink-0">
-                  <Button
-                    variant="secondary"
-                    size="sm"
-                    onClick={() => setSelectedGradeModal(selectedGrade as GradeType)}
-                    icon={<Eye className="w-3.5 h-3.5 text-blue-600" />}
-                  >
-                    <span>View {selectedGrade} Report</span>
-                  </Button>
-                  <Button
-                    variant="primary"
-                    size="sm"
-                    onClick={() => setSelectedGrade('ALL')}
-                    icon={<ArrowLeft className="w-3.5 h-3.5" />}
-                  >
-                    <span>Back to All Grades</span>
-                  </Button>
-                </div>
-              </div>
-            )}
-
-            {/* ── SRMIST COMPACT BRANCH/TREE COMPARISON ── */}
-            {(selectedInstitution.includes('SRMIST') || selectedSchool !== 'ALL') && selectedDept === 'ALL' && (
-              <div className="bg-white border border-slate-200 rounded-2xl shadow-2xs overflow-hidden animate-in fade-in duration-150">
-                
-                {/* Header Row */}
-                <div className="bg-slate-50 border-b border-slate-200 p-4 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 shadow-2xs">
-                      <School className="w-5 h-5" />
+            {selectionLevel === 'CAMPUS' ? (
+              <div className="space-y-6 animate-in fade-in duration-200">
+                {/* Campus Header Banner */}
+                <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-blue-900 rounded-2xl p-5 sm:p-6 text-white shadow-md flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                  <div className="space-y-1">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-blue-200 text-xs font-semibold backdrop-blur-xs border border-white/10">
+                      <Building2 className="w-3.5 h-3.5" /> Campus Executive Overview
                     </div>
+                    <h2 className="text-xl sm:text-2xl font-bold tracking-tight">{selectedCampus}</h2>
+                    <p className="text-xs sm:text-sm text-slate-300 font-medium">Constituent Colleges &amp; Performance Summary</p>
+                  </div>
+                  <div className="flex items-center gap-3 bg-white/10 p-3 rounded-xl backdrop-blur-xs border border-white/10 shrink-0">
+                    <div className="text-right">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-blue-200">Campus Roster</p>
+                      <p className="text-2xl font-black text-white leading-none mt-0.5">{executiveMetrics.totalCount}</p>
+                    </div>
+                    <div className="w-10 h-10 rounded-lg bg-blue-600/50 flex items-center justify-center border border-white/20">
+                      <Users className="w-5 h-5 text-white" />
+                    </div>
+                  </div>
+                </div>
+
+                {/* Performance Summary Cards (for selected Campus) */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                  <div className="bg-white border border-slate-200 rounded-xl p-4 shadow-2xs flex items-center justify-between">
                     <div>
-                      <h3 className="font-bold text-slate-900 text-sm">SRM Institute of Science & Technology</h3>
-                      <p className="text-xs text-slate-500 font-medium mt-0.5">Constituent Schools Overview</p>
+                      <p className={typography.displayStat}>{executiveMetrics.totalCount}</p>
+                      <p className={`${typography.labelMicro} mt-1 font-bold text-slate-500 uppercase tracking-wider`}>Total Faculty</p>
+                      <p className="text-[11px] text-slate-400 font-medium mt-0.5">matched in scope</p>
                     </div>
-                  </div>
-                  {selectedSchool !== 'ALL' && (
-                    <button
-                      onClick={() => handleSelectInstitution('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)')}
-                      className="text-xs font-bold text-blue-600 hover:bg-blue-50 px-3 py-1.5 rounded-lg border border-transparent hover:border-blue-200 transition-colors flex items-center gap-1.5 cursor-pointer shadow-2xs bg-white"
-                    >
-                      <RotateCcw className="w-3.5 h-3.5" /> Reset View
-                    </button>
-                  )}
-                </div>
-
-                {/* Tree Rows */}
-                <div className="divide-y divide-slate-100">
-                  {/* Row 1: E&T */}
-                  <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${
-                    selectedSchool === 'E&T' ? 'bg-blue-50/50' : 'hover:bg-slate-50'
-                  }`}>
-                    <div className="flex items-center gap-3 w-48 shrink-0">
-                      <div className="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 border border-blue-200 shadow-2xs">
-                        <School className="w-3.5 h-3.5" />
-                      </div>
-                      <div className="min-w-0">
-                        <p className={`text-xs font-bold truncate ${selectedSchool === 'E&T' ? 'text-blue-800' : 'text-slate-800'}`}>E&amp;T</p>
-                        <p className="text-[10px] text-slate-500 truncate">Engineering &amp; Tech</p>
-                      </div>
-                    </div>
-
-                    <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
-                        <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.totalCount}</span>
-                      </div>
-                      <div className="w-px h-6 bg-slate-200 hidden sm:block" />
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
-                        <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeAPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
-                        <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeBPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
-                        <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeCPct}%)</span></span>
-                      </div>
-                    </div>
-
-                    <div className="shrink-0">
-                      <Button
-                        variant={selectedSchool === 'E&T' ? 'primary' : 'secondary'}
-                        size="sm"
-                        onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'E&T')}
-                        className="w-full sm:w-auto text-xs py-1.5 px-3"
-                        icon={<ChevronRight className="w-3.5 h-3.5" />}
-                      >
-                        <span>{selectedSchool === 'E&T' ? 'Viewing E&T' : 'Explore E&T'}</span>
-                      </Button>
+                    <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shadow-2xs">
+                      <Users className="w-5 h-5" />
                     </div>
                   </div>
 
-                  {/* Row 2: FLABS */}
-                  <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${
-                    selectedSchool === 'FLABS' ? 'bg-indigo-50/50' : 'hover:bg-slate-50'
-                  }`}>
-                    <div className="flex items-center gap-3 w-48 shrink-0">
-                      <div className="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 border border-indigo-200 shadow-2xs">
-                        <Building2 className="w-3.5 h-3.5" />
-                      </div>
-                      <div className="min-w-0">
-                        <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FLABS</p>
-                        <p className="text-[10px] text-slate-500 truncate">Liberal Arts &amp; Biz</p>
-                      </div>
-                    </div>
-
-                    <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
-                        <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.totalCount}</span>
-                      </div>
-                      <div className="w-px h-6 bg-slate-200 hidden sm:block" />
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
-                        <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeAPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
-                        <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeBPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
-                        <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeCPct}%)</span></span>
-                      </div>
-                    </div>
-
-                    <div className="shrink-0">
-                      <Button
-                        variant={selectedSchool === 'FLABS' ? 'primary' : 'secondary'}
-                        size="sm"
-                        onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'FLABS')}
-                        className="w-full sm:w-auto text-xs py-1.5 px-3"
-                        icon={<ChevronRight className="w-3.5 h-3.5" />}
-                      >
-                        <span>{selectedSchool === 'FLABS' ? 'Viewing FLABS' : 'Explore FLABS'}</span>
-                      </Button>
-                    </div>
-                  </div>
-
-                  {/* Row 3: Management */}
-                  <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${
-                    selectedSchool === 'Management' ? 'bg-emerald-50/50' : 'hover:bg-slate-50'
-                  }`}>
-                    <div className="flex items-center gap-3 w-48 shrink-0">
-                      <div className="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-200 shadow-2xs">
-                        <Users className="w-3.5 h-3.5" />
-                      </div>
-                      <div className="min-w-0">
-                        <p className={`text-xs font-bold truncate ${selectedSchool === 'Management' ? 'text-emerald-800' : 'text-slate-800'}`}>Management</p>
-                        <p className="text-[10px] text-slate-500 truncate">School of Management</p>
-                      </div>
-                    </div>
-
-                    <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
-                        <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.totalCount}</span>
-                      </div>
-                      <div className="w-px h-6 bg-slate-200 hidden sm:block" />
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
-                        <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeAPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
-                        <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeBPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
-                        <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeCPct}%)</span></span>
-                      </div>
-                    </div>
-
-                    <div className="shrink-0">
-                      <Button
-                        variant={selectedSchool === 'Management' ? 'primary' : 'secondary'}
-                        size="sm"
-                        onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'Management')}
-                        className="w-full sm:w-auto text-xs py-1.5 px-3"
-                        icon={<ChevronRight className="w-3.5 h-3.5" />}
-                      >
-                        <span>{selectedSchool === 'Management' ? 'Viewing Mgmt' : 'Explore Mgmt'}</span>
-                      </Button>
-                    </div>
-                  </div>
-
-                  {/* Row 4: B.Arch */}
-                  <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${
-                    selectedSchool === 'B.Arch' ? 'bg-amber-50/50' : 'hover:bg-slate-50'
-                  }`}>
-                    <div className="flex items-center gap-3 w-48 shrink-0">
-                      <div className="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 border border-amber-200 shadow-2xs">
-                        <Award className="w-3.5 h-3.5" />
-                      </div>
-                      <div className="min-w-0">
-                        <p className={`text-xs font-bold truncate ${selectedSchool === 'B.Arch' ? 'text-amber-800' : 'text-slate-800'}`}>B.Arch</p>
-                        <p className="text-[10px] text-slate-500 truncate">SEAD Architecture</p>
-                      </div>
-                    </div>
-
-                    <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
-                        <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.totalCount}</span>
-                      </div>
-                      <div className="w-px h-6 bg-slate-200 hidden sm:block" />
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
-                        <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeAPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
-                        <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeBPct}%)</span></span>
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
-                        <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeCPct}%)</span></span>
-                      </div>
-                    </div>
-
-                    <div className="shrink-0">
-                      <Button
-                        variant={selectedSchool === 'B.Arch' ? 'primary' : 'secondary'}
-                        size="sm"
-                        onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'B.Arch')}
-                        className="w-full sm:w-auto text-xs py-1.5 px-3"
-                        icon={<ChevronRight className="w-3.5 h-3.5" />}
-                      >
-                        <span>{selectedSchool === 'B.Arch' ? 'Viewing B.Arch' : 'Explore B.Arch'}</span>
-                      </Button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            {/* ── PERFORMANCE STATISTICS (4 CARDS) ── */}
-            {selectedDept === 'ALL' && selectionLevel !== 'SCHOOL' && selectionLevel !== 'DEPARTMENT' && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 shrink-0">
-              
-              {/* Card 1: Total Faculty */}
-              <div
-                onClick={() => setSelectedGrade('ALL')}
-                className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all ${
-                  selectedGrade === 'ALL' ? 'border-blue-400 ring-2 ring-blue-500/20 bg-blue-50/30' : 'border-slate-200 hover:border-slate-300'
-                }`}
-              >
-                <div className="min-w-0">
-                  <p className={typography.displayStat}>{executiveMetrics.totalCount}</p>
-                  <p className={`${typography.labelMicro} mt-1 truncate`}>Total Faculty</p>
-                  <p className="text-[11px] text-slate-400 font-medium mt-0.5 truncate">matched in scope</p>
-                </div>
-                <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0 shadow-2xs">
-                  <Users className="w-5 h-5 text-blue-600" />
-                </div>
-              </div>
-
-              {/* Card 2: Grade A */}
-              <div
-                onClick={() => setSelectedGradeModal('Grade A')}
-                className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${
-                  selectedGrade === 'Grade A'
-                    ? 'border-emerald-500 ring-2 ring-emerald-500/25 bg-emerald-50/50'
-                    : 'border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/20'
-                }`}
-                title="Click to view Grade A detailed report modal"
-              >
-                <div className="min-w-0">
-                  <p className={`${typography.displayStat} ${selectedGrade === 'Grade A' ? 'text-emerald-800' : 'text-slate-900'}`}>
-                    {executiveMetrics.gradeACount}
-                  </p>
-                  <p className={`${typography.labelMicro} mt-1 truncate text-emerald-800 font-bold`}>
-                    Grade A ({executiveMetrics.gradeAPct}%)
-                  </p>
-                  <p className="text-[11px] text-emerald-700 font-medium mt-0.5 truncate">≥ 310 pts · Click to open report</p>
-                </div>
-                <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-200 flex items-center justify-center shrink-0 shadow-2xs">
-                  <Award className="w-5 h-5 text-emerald-600" />
-                </div>
-              </div>
-
-              {/* Card 3: Grade B */}
-              <div
-                onClick={() => setSelectedGradeModal('Grade B')}
-                className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${
-                  selectedGrade === 'Grade B'
-                    ? 'border-amber-500 ring-2 ring-amber-500/25 bg-amber-50/50'
-                    : 'border-slate-200 hover:border-amber-300 hover:bg-amber-50/20'
-                }`}
-                title="Click to view Grade B detailed report modal"
-              >
-                <div className="min-w-0">
-                  <p className={`${typography.displayStat} ${selectedGrade === 'Grade B' ? 'text-amber-800' : 'text-slate-900'}`}>
-                    {executiveMetrics.gradeBCount}
-                  </p>
-                  <p className={`${typography.labelMicro} mt-1 truncate text-amber-800 font-bold`}>
-                    Grade B ({executiveMetrics.gradeBPct}%)
-                  </p>
-                  <p className="text-[11px] text-amber-700 font-medium mt-0.5 truncate">265–309 pts · Click to open report</p>
-                </div>
-                <div className="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center shrink-0 shadow-2xs">
-                  <Award className="w-5 h-5 text-amber-600" />
-                </div>
-              </div>
-
-              {/* Card 4: Grade C */}
-              <div
-                onClick={() => setSelectedGradeModal('Grade C')}
-                className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${
-                  selectedGrade === 'Grade C'
-                    ? 'border-rose-500 ring-2 ring-rose-500/25 bg-rose-50/50'
-                    : 'border-slate-200 hover:border-rose-300 hover:bg-rose-50/20'
-                }`}
-                title="Click to view Grade C detailed report modal"
-              >
-                <div className="min-w-0">
-                  <p className={`${typography.displayStat} ${selectedGrade === 'Grade C' ? 'text-rose-800' : 'text-slate-900'}`}>
-                    {executiveMetrics.gradeCCount}
-                  </p>
-                  <p className={`${typography.labelMicro} mt-1 truncate text-rose-800 font-bold`}>
-                    Grade C ({executiveMetrics.gradeCPct}%)
-                  </p>
-                  <p className="text-[11px] text-rose-700 font-medium mt-0.5 truncate">&lt; 265 pts · Click to open report</p>
-                </div>
-                <div className="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 shadow-2xs">
-                  <Award className="w-5 h-5 text-rose-600" />
-                </div>
-              </div>
-            </div>
-            )}
-
-        {/* ── HIGH-DENSITY DATA TABLE ── */}
-        {viewMode === 'TABLE' && (
-          <div className="bg-white border border-slate-200 rounded-xl shadow-2xs flex flex-col animate-in fade-in duration-150">
-            
-            {/* Table Toolbar */}
-            <div className="px-4 py-2.5 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
-              <div className="flex flex-wrap items-center gap-3">
-                <div className="relative">
-                  <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-                  <input
-                    type="text"
-                    value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                    placeholder="Search faculty, ID, department..."
-                    className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-7 py-2 text-slate-800 outline-none focus:ring-2 focus:ring-blue-500 w-60 shadow-2xs"
-                  />
-                  {searchTerm && (
-                    <button onClick={() => setSearchTerm('')} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer">
-                      <X className="w-3.5 h-3.5" />
-                    </button>
-                  )}
-                </div>
-
-                {/* Status Multi-select Popover Filter */}
-                <div className="relative shrink-0">
-                  <button
-                    onClick={() => setShowStatusPopover(!showStatusPopover)}
-                    className="flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 rounded-xl hover:bg-slate-50 transition-all text-xs font-semibold text-slate-700 shadow-2xs cursor-pointer h-[34px]"
+                  <div
+                    onClick={() => setSelectedGradeModal('Grade A')}
+                    className="bg-white border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/20 rounded-xl p-4 shadow-2xs flex items-center justify-between cursor-pointer transition-all hover:scale-[1.01]"
                   >
-                    <span>Status Filter</span>
-                    {selectedStatus.length > 0 && (
-                      <span className="bg-blue-600 text-white rounded-full w-4 h-4 flex items-center justify-center text-[10px] font-bold">
-                        {selectedStatus.length}
-                      </span>
-                    )}
-                    <span className="text-[9px] text-slate-400">▼</span>
-                  </button>
+                    <div>
+                      <p className={`${typography.displayStat} text-emerald-700`}>{executiveMetrics.gradeACount}</p>
+                      <p className={`${typography.labelMicro} text-emerald-800 font-bold mt-1 uppercase tracking-wider`}>Grade A ({executiveMetrics.gradeAPct}%)</p>
+                      <p className="text-[11px] text-emerald-600 font-medium mt-0.5">Click for breakdown</p>
+                    </div>
+                    <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-200 flex items-center justify-center shadow-2xs">
+                      <Award className="w-5 h-5" />
+                    </div>
+                  </div>
 
-                  {showStatusPopover && (
-                    <>
-                      {/* Backdrop to close the popover */}
-                      <div
-                        className="fixed inset-0 z-10"
-                        onClick={() => setShowStatusPopover(false)}
-                      />
-                      {/* Popover content */}
-                      <div className="absolute left-0 mt-1.5 w-48 bg-white border border-slate-200 rounded-xl shadow-lg p-2.5 z-20 space-y-2 animate-in fade-in slide-in-from-top-1 duration-100">
-                        <p className="font-bold text-[10px] text-slate-400 uppercase tracking-wider px-1">Filter by Status</p>
-                        <div className="flex flex-col gap-1">
-                          {['HOD_APPROVED', 'HOI_APPROVED', 'SUBMITTED', 'DRAFT'].map((st) => (
-                            <label
-                              key={st}
-                              className="flex items-center gap-2 cursor-pointer p-1.5 hover:bg-slate-50 rounded-lg transition-colors"
-                            >
-                              <input
-                                type="checkbox"
-                                checked={selectedStatus.includes(st)}
-                                onChange={(e) => {
-                                  if (e.target.checked) setSelectedStatus((prev) => [...prev, st]);
-                                  else setSelectedStatus((prev) => prev.filter((s) => s !== st));
-                                }}
-                                className="w-3.5 h-3.5 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
-                              />
-                              <span className="text-xs font-semibold text-slate-700">
-                                {st.replace('_', ' ')}
-                              </span>
-                            </label>
-                          ))}
-                        </div>
-                        {selectedStatus.length > 0 && (
-                          <div className="border-t border-slate-100 pt-1.5 flex justify-between items-center px-1">
-                            <button
-                              onClick={() => setSelectedStatus([])}
-                              className="text-[10px] font-bold text-rose-600 hover:underline"
-                            >
-                              Clear All
-                            </button>
-                            <button
-                              onClick={() => setShowStatusPopover(false)}
-                              className="text-[10px] font-bold text-blue-600 hover:underline"
-                            >
-                              Done
-                            </button>
-                          </div>
-                        )}
-                      </div>
-                    </>
-                  )}
+                  <div
+                    onClick={() => setSelectedGradeModal('Grade B')}
+                    className="bg-white border border-slate-200 hover:border-amber-300 hover:bg-amber-50/20 rounded-xl p-4 shadow-2xs flex items-center justify-between cursor-pointer transition-all hover:scale-[1.01]"
+                  >
+                    <div>
+                      <p className={`${typography.displayStat} text-amber-700`}>{executiveMetrics.gradeBCount}</p>
+                      <p className={`${typography.labelMicro} text-amber-800 font-bold mt-1 uppercase tracking-wider`}>Grade B ({executiveMetrics.gradeBPct}%)</p>
+                      <p className="text-[11px] text-amber-600 font-medium mt-0.5">Click for breakdown</p>
+                    </div>
+                    <div className="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center shadow-2xs">
+                      <Award className="w-5 h-5" />
+                    </div>
+                  </div>
+
+                  <div
+                    onClick={() => setSelectedGradeModal('Grade C')}
+                    className="bg-white border border-slate-200 hover:border-rose-300 hover:bg-rose-50/20 rounded-xl p-4 shadow-2xs flex items-center justify-between cursor-pointer transition-all hover:scale-[1.01]"
+                  >
+                    <div>
+                      <p className={`${typography.displayStat} text-rose-700`}>{executiveMetrics.gradeCCount}</p>
+                      <p className={`${typography.labelMicro} text-rose-800 font-bold mt-1 uppercase tracking-wider`}>Grade C ({executiveMetrics.gradeCPct}%)</p>
+                      <p className="text-[11px] text-rose-600 font-medium mt-0.5">Click for breakdown</p>
+                    </div>
+                    <div className="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shadow-2xs">
+                      <Award className="w-5 h-5" />
+                    </div>
+                  </div>
                 </div>
 
-                {/* Page size selector */}
-                <div className="flex items-center gap-1">
-                  <span className="text-xs text-slate-500 font-medium shrink-0">Show:</span>
-                  {(PAGE_SIZE_OPTIONS || [10, 20, 50, 100]).map((size) => (
-                    <button
-                      key={size}
-                      onClick={() => setPageSize(size)}
-                      className={`px-2 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
-                        pageSize === size
-                          ? 'bg-blue-600 text-white shadow-2xs'
-                          : 'bg-white border border-slate-200 text-slate-600 hover:border-slate-300'
-                      }`}
-                    >
-                      {size}
-                    </button>
-                  ))}
-                </div>
-              </div>
+                {/* Campus Colleges Overview */}
+                <div className="space-y-3 pt-2">
+                  <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900">Constituent Colleges / Schools</h3>
+                  </div>
 
-              {/* Sorting Controls */}
-              <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 shrink-0">
-                <span className="text-slate-400 font-normal">Sort:</span>
-                <select
-                  value={sortField}
-                  onChange={(e) => setSortField(e.target.value as any)}
-                  className="bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 outline-none font-semibold text-slate-700 text-xs shadow-2xs cursor-pointer"
-                >
-                  <option value="score">Total Score</option>
-                  <option value="name">Name</option>
-                  <option value="grade">Grade</option>
-                  <option value="dept">Dept</option>
-                </select>
-                <button
-                  onClick={() => setSortOrder(sortOrder === 'asc' ? 'desc' : 'asc')}
-                  className="px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl font-bold hover:bg-slate-50 text-xs shadow-2xs cursor-pointer"
-                >
-                  {sortOrder.toUpperCase()}
-                </button>
-              </div>
-            </div>
-
-            {/* Data Table Viewport */}
-            <div className="overflow-x-auto">
-              <table className="w-full text-left min-w-[960px] border-collapse">
-                <thead className="sticky top-0 z-10 bg-slate-50 border-b border-slate-200">
-                  <tr>
-                    <th className="px-4 py-3 text-center w-10">
-                      <input
-                        type="checkbox"
-                        checked={paginatedAppraisals.length > 0 && paginatedAppraisals.every((a) => a && selectedAppraisalIds.has(a.id))}
-                        onChange={handleToggleSelectAllPage}
-                        className="w-3.5 h-3.5 accent-blue-600 rounded cursor-pointer"
-                      />
-                    </th>
-                    <th className={tableTokens.th}>Faculty Member</th>
-                    <th className={tableTokens.th}>College / Department</th>
-                    <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 1: Teaching, Learning & Evaluation (Max 110)">CAT 1</th>
-                    <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 2: Co-Curricular & Outreach (Max 50)">CAT 2</th>
-                    <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 3: Research & Publications (Max 190)">CAT 3</th>
-                    <th className={`${tableTokens.thCenter} whitespace-nowrap`}>Total /350</th>
-                    <th className={tableTokens.thCenter}>Grade</th>
-                    <th className={tableTokens.thCenter}>Status</th>
-                    <th className={tableTokens.thRight}>Actions</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100 bg-white">
-                  {paginatedAppraisals.length === 0 ? (
-                    <tr>
-                      <td colSpan={10} className="px-4 py-14 text-center text-slate-400 font-medium text-sm">
-                        No faculty performance records match your selected evaluation criteria.
-                      </td>
-                    </tr>
-                  ) : (
-                    paginatedAppraisals.map((rec) => {
-                      if (!rec) return null;
-                      const isSelectedRow = selectedAppraisalIds.has(rec.id);
-                      
-                      const cat1Score = rec.cat1?.totalHodScore || rec.cat1?.totalSelfScore || 0;
-                      const cat2Score = rec.cat2?.totalHodScore || rec.cat2?.totalSelfScore || 0;
-                      const cat3Score = rec.cat3?.totalHodScore || rec.cat3?.totalSelfScore || 0;
-                      const totalScore = Math.min(cat1Score + cat2Score + cat3Score, 350);
-
-                      return (
-                        <tr
-                          key={rec.id}
-                          className={`${tableTokens.tr} ${isSelectedRow ? 'bg-blue-50/40' : ''}`}
-                        >
-                          <td className="px-4 py-3 text-center align-middle">
-                            <input
-                              type="checkbox"
-                              checked={isSelectedRow}
-                              onChange={() => handleToggleSelectRow(rec.id)}
-                              className="w-3.5 h-3.5 accent-blue-600 rounded cursor-pointer"
-                            />
-                          </td>
-
-                          <td className="px-4 py-3 align-middle">
-                            <div className="flex items-center gap-2.5 min-w-0">
-                              <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 border border-blue-200 shadow-2xs">
-                                {rec.facultyName?.charAt(0) ?? '?'}
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {selectedCampus === 'SRM Ramapuram Campus' ? (
+                      <>
+                        {/* College 1: SRMIST */}
+                        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4 hover:shadow-md transition-shadow">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3 min-w-0">
+                              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0 shadow-2xs">
+                                <School className="w-5 h-5" />
                               </div>
                               <div className="min-w-0">
-                                <p className="font-semibold text-sm text-slate-900 leading-tight truncate">{rec.facultyName}</p>
-                                <p className="text-xs text-slate-400 font-mono mt-0.5 truncate">{rec.empId} &bull; {rec.designation}</p>
+                                <h4 className="font-bold text-sm text-slate-900 truncate">SRMIST</h4>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FLABS, Management, B.Arch</p>
                               </div>
                             </div>
-                          </td>
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
+                              {campusCollegeMetrics.ramapuram.srmist.totalCount} Faculty
+                            </span>
+                          </div>
 
-                          <td className="px-4 py-3 align-middle">
-                            <div className="min-w-0">
-                              <p className="font-medium text-sm text-slate-900 leading-tight truncate" title={rec.department}>{rec.department}</p>
-                              <p className="text-xs text-slate-500 mt-0.5 truncate" title={rec.institution || rec.campus || 'SRMIST'}>
-                                {rec.institution || rec.campus || 'SRMIST'}
-                              </p>
+                          <div className="grid grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+                            <div onClick={() => setSelectedGradeModal('Grade A')} className="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-center cursor-pointer hover:bg-emerald-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-emerald-800">Grade A</p>
+                              <p className="text-base font-black text-emerald-700 mt-0.5">{campusCollegeMetrics.ramapuram.srmist.gradeACount}</p>
+                              <p className="text-[10px] text-emerald-600 font-medium">{campusCollegeMetrics.ramapuram.srmist.gradeAPct}%</p>
                             </div>
-                          </td>
+                            <div onClick={() => setSelectedGradeModal('Grade B')} className="p-2.5 rounded-xl bg-amber-50/60 border border-amber-100 text-center cursor-pointer hover:bg-amber-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-amber-800">Grade B</p>
+                              <p className="text-base font-black text-amber-700 mt-0.5">{campusCollegeMetrics.ramapuram.srmist.gradeBCount}</p>
+                              <p className="text-[10px] text-amber-600 font-medium">{campusCollegeMetrics.ramapuram.srmist.gradeBPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade C')} className="p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-center cursor-pointer hover:bg-rose-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-rose-800">Grade C</p>
+                              <p className="text-base font-black text-rose-700 mt-0.5">{campusCollegeMetrics.ramapuram.srmist.gradeCCount}</p>
+                              <p className="text-[10px] text-rose-600 font-medium">{campusCollegeMetrics.ramapuram.srmist.gradeCPct}%</p>
+                            </div>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
-                              {cat1Score}
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => handleSelectInstitution('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)')}
+                            className="w-full justify-between mt-2"
+                            icon={<ChevronRight className="w-4 h-4 text-slate-400" />}
+                          >
+                            <span>Explore SRMIST Departments</span>
+                          </Button>
+                        </div>
+
+                        {/* College 2: Easwari */}
+                        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4 hover:shadow-md transition-shadow">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3 min-w-0">
+                              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0 shadow-2xs">
+                                <Building2 className="w-5 h-5" />
+                              </div>
+                              <div className="min-w-0">
+                                <h4 className="font-bold text-sm text-slate-900 truncate">Easwari Engg College</h4>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">EEC Engineering &amp; Tech</p>
+                              </div>
+                            </div>
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
+                              {campusCollegeMetrics.ramapuram.easwari.totalCount} Faculty
                             </span>
-                          </td>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
-                              {cat2Score}
+                          <div className="grid grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+                            <div onClick={() => setSelectedGradeModal('Grade A')} className="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-center cursor-pointer hover:bg-emerald-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-emerald-800">Grade A</p>
+                              <p className="text-base font-black text-emerald-700 mt-0.5">{campusCollegeMetrics.ramapuram.easwari.gradeACount}</p>
+                              <p className="text-[10px] text-emerald-600 font-medium">{campusCollegeMetrics.ramapuram.easwari.gradeAPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade B')} className="p-2.5 rounded-xl bg-amber-50/60 border border-amber-100 text-center cursor-pointer hover:bg-amber-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-amber-800">Grade B</p>
+                              <p className="text-base font-black text-amber-700 mt-0.5">{campusCollegeMetrics.ramapuram.easwari.gradeBCount}</p>
+                              <p className="text-[10px] text-amber-600 font-medium">{campusCollegeMetrics.ramapuram.easwari.gradeBPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade C')} className="p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-center cursor-pointer hover:bg-rose-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-rose-800">Grade C</p>
+                              <p className="text-base font-black text-rose-700 mt-0.5">{campusCollegeMetrics.ramapuram.easwari.gradeCCount}</p>
+                              <p className="text-[10px] text-rose-600 font-medium">{campusCollegeMetrics.ramapuram.easwari.gradeCPct}%</p>
+                            </div>
+                          </div>
+
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => handleSelectInstitution('SRM Ramapuram Campus', 'Easwari Engineering College (EEC)')}
+                            className="w-full justify-between mt-2"
+                            icon={<ChevronRight className="w-4 h-4 text-slate-400" />}
+                          >
+                            <span>Explore Easwari Departments</span>
+                          </Button>
+                        </div>
+
+                        {/* College 3: SRM Dental College */}
+                        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4 hover:shadow-md transition-shadow">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3 min-w-0">
+                              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0 shadow-2xs">
+                                <Award className="w-5 h-5" />
+                              </div>
+                              <div className="min-w-0">
+                                <h4 className="font-bold text-sm text-slate-900 truncate">SRM Dental College</h4>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">SRMDC Dental Sciences</p>
+                              </div>
+                            </div>
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
+                              {campusCollegeMetrics.ramapuram.dental.totalCount} Faculty
                             </span>
-                          </td>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
-                              {cat3Score}
+                          <div className="grid grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+                            <div onClick={() => setSelectedGradeModal('Grade A')} className="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-center cursor-pointer hover:bg-emerald-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-emerald-800">Grade A</p>
+                              <p className="text-base font-black text-emerald-700 mt-0.5">{campusCollegeMetrics.ramapuram.dental.gradeACount}</p>
+                              <p className="text-[10px] text-emerald-600 font-medium">{campusCollegeMetrics.ramapuram.dental.gradeAPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade B')} className="p-2.5 rounded-xl bg-amber-50/60 border border-amber-100 text-center cursor-pointer hover:bg-amber-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-amber-800">Grade B</p>
+                              <p className="text-base font-black text-amber-700 mt-0.5">{campusCollegeMetrics.ramapuram.dental.gradeBCount}</p>
+                              <p className="text-[10px] text-amber-600 font-medium">{campusCollegeMetrics.ramapuram.dental.gradeBPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade C')} className="p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-center cursor-pointer hover:bg-rose-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-rose-800">Grade C</p>
+                              <p className="text-base font-black text-rose-700 mt-0.5">{campusCollegeMetrics.ramapuram.dental.gradeCCount}</p>
+                              <p className="text-[10px] text-rose-600 font-medium">{campusCollegeMetrics.ramapuram.dental.gradeCPct}%</p>
+                            </div>
+                          </div>
+
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => handleSelectInstitution('SRM Ramapuram Campus', 'SRM Dental College')}
+                            className="w-full justify-between mt-2"
+                            icon={<ChevronRight className="w-4 h-4 text-slate-400" />}
+                          >
+                            <span>Explore Dental Departments</span>
+                          </Button>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        {/* College 1: SRM Trichy Engineering College */}
+                        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4 hover:shadow-md transition-shadow">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3 min-w-0">
+                              <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 border border-purple-100 flex items-center justify-center shrink-0 shadow-2xs">
+                                <School className="w-5 h-5" />
+                              </div>
+                              <div className="min-w-0">
+                                <h4 className="font-bold text-sm text-slate-900 truncate">SRM Trichy Engg College</h4>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">CSE, ECE, Mechanical, Civil</p>
+                              </div>
+                            </div>
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-50 text-purple-700 border border-purple-200 shrink-0">
+                              {campusCollegeMetrics.trichy.trichyEngg.totalCount} Faculty
                             </span>
-                          </td>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <span className="inline-block px-2.5 py-1 rounded-lg bg-slate-900 text-white font-bold text-xs shadow-2xs font-mono">
-                              {totalScore}<span className="text-slate-400 font-normal">/350</span>
+                          <div className="grid grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+                            <div onClick={() => setSelectedGradeModal('Grade A')} className="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-center cursor-pointer hover:bg-emerald-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-emerald-800">Grade A</p>
+                              <p className="text-base font-black text-emerald-700 mt-0.5">{campusCollegeMetrics.trichy.trichyEngg.gradeACount}</p>
+                              <p className="text-[10px] text-emerald-600 font-medium">{campusCollegeMetrics.trichy.trichyEngg.gradeAPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade B')} className="p-2.5 rounded-xl bg-amber-50/60 border border-amber-100 text-center cursor-pointer hover:bg-amber-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-amber-800">Grade B</p>
+                              <p className="text-base font-black text-amber-700 mt-0.5">{campusCollegeMetrics.trichy.trichyEngg.gradeBCount}</p>
+                              <p className="text-[10px] text-amber-600 font-medium">{campusCollegeMetrics.trichy.trichyEngg.gradeBPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade C')} className="p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-center cursor-pointer hover:bg-rose-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-rose-800">Grade C</p>
+                              <p className="text-base font-black text-rose-700 mt-0.5">{campusCollegeMetrics.trichy.trichyEngg.gradeCCount}</p>
+                              <p className="text-[10px] text-rose-600 font-medium">{campusCollegeMetrics.trichy.trichyEngg.gradeCPct}%</p>
+                            </div>
+                          </div>
+
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => handleSelectInstitution('SRM Trichy Campus', 'SRM Trichy Engineering College')}
+                            className="w-full justify-between mt-2"
+                            icon={<ChevronRight className="w-4 h-4 text-slate-400" />}
+                          >
+                            <span>Explore Trichy Engineering Departments</span>
+                          </Button>
+                        </div>
+
+                        {/* College 2: SRM Trichy Medical College */}
+                        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4 hover:shadow-md transition-shadow">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3 min-w-0">
+                              <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 border border-purple-100 flex items-center justify-center shrink-0 shadow-2xs">
+                                <Building2 className="w-5 h-5" />
+                              </div>
+                              <div className="min-w-0">
+                                <h4 className="font-bold text-sm text-slate-900 truncate">SRM Trichy Medical College</h4>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">Medicine, Surgery, Paediatrics</p>
+                              </div>
+                            </div>
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-50 text-purple-700 border border-purple-200 shrink-0">
+                              {campusCollegeMetrics.trichy.trichyMed.totalCount} Faculty
                             </span>
-                          </td>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <GradeBadge
-                              grade={rec.grade || 'Grade C'}
-                              size="sm"
-                              onClick={() => setSelectedGradeModal((rec.grade || 'Grade C') as GradeType)}
-                            />
-                          </td>
+                          <div className="grid grid-cols-3 gap-2 pt-2 border-t border-slate-100">
+                            <div onClick={() => setSelectedGradeModal('Grade A')} className="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-center cursor-pointer hover:bg-emerald-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-emerald-800">Grade A</p>
+                              <p className="text-base font-black text-emerald-700 mt-0.5">{campusCollegeMetrics.trichy.trichyMed.gradeACount}</p>
+                              <p className="text-[10px] text-emerald-600 font-medium">{campusCollegeMetrics.trichy.trichyMed.gradeAPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade B')} className="p-2.5 rounded-xl bg-amber-50/60 border border-amber-100 text-center cursor-pointer hover:bg-amber-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-amber-800">Grade B</p>
+                              <p className="text-base font-black text-amber-700 mt-0.5">{campusCollegeMetrics.trichy.trichyMed.gradeBCount}</p>
+                              <p className="text-[10px] text-amber-600 font-medium">{campusCollegeMetrics.trichy.trichyMed.gradeBPct}%</p>
+                            </div>
+                            <div onClick={() => setSelectedGradeModal('Grade C')} className="p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-center cursor-pointer hover:bg-rose-100/60 transition-colors">
+                              <p className="text-[11px] font-bold text-rose-800">Grade C</p>
+                              <p className="text-base font-black text-rose-700 mt-0.5">{campusCollegeMetrics.trichy.trichyMed.gradeCCount}</p>
+                              <p className="text-[10px] text-rose-600 font-medium">{campusCollegeMetrics.trichy.trichyMed.gradeCPct}%</p>
+                            </div>
+                          </div>
 
-                          <td className="px-4 py-3 text-center align-middle">
-                            <StatusPill status={rec.status} size="sm" />
-                          </td>
-
-                          <td className="px-4 py-3 text-right align-middle">
-                            <Button
-                              variant="secondary"
-                              size="sm"
-                              onClick={() => setViewRecord(rec)}
-                              icon={<Eye className="w-3.5 h-3.5 text-blue-600" />}
-                            >
-                              View
-                            </Button>
-                          </td>
-                        </tr>
-                      );
-                    })
-                  )}
-                </tbody>
-              </table>
-            </div>
-
-            {/* Pagination Footer */}
-            <div className="px-4 py-2.5 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
-              <span className="text-xs font-medium text-slate-500">
-                Showing <span className="font-bold text-slate-900">{totalRecordsCount === 0 ? 0 : ((currentPage - 1) * pageSize) + 1}–{Math.min(currentPage * pageSize, totalRecordsCount)}</span> of <span className="font-bold text-slate-900">{totalRecordsCount}</span> entries
-                {selectedDept !== 'ALL' && <span className="ml-2 text-blue-600 font-semibold">· Dept: {selectedDept}</span>}
-                {selectedGrade !== 'ALL' && <span className="ml-1 text-blue-600 font-semibold">· {selectedGrade}</span>}
-              </span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  onClick={() => setCurrentPage(1)}
-                  disabled={currentPage === 1}
-                  className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
-                >
-                  «
-                </button>
-                <button
-                  onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                  disabled={currentPage === 1}
-                  className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
-                >
-                  Previous
-                </button>
-                <span className="text-xs font-bold text-slate-900 px-2">
-                  Page {currentPage} / {totalPages}
-                </span>
-                <button
-                  onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                  disabled={currentPage === totalPages}
-                  className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
-                >
-                  Next
-                </button>
-                <button
-                  onClick={() => setCurrentPage(totalPages)}
-                  disabled={currentPage === totalPages}
-                  className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
-                >
-                  »
-                </button>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => handleSelectInstitution('SRM Trichy Campus', 'SRM Trichy Medical College')}
+                            className="w-full justify-between mt-2"
+                            icon={<ChevronRight className="w-4 h-4 text-slate-400" />}
+                          >
+                            <span>Explore Trichy Medical Departments</span>
+                          </Button>
+                        </div>
+                      </>
+                    )}
+                  </div>
                 </div>
               </div>
-            </div>
-          )}
-        </div>
-      )}
+            ) : (
+              <>
+                {/* ── DETAILED DEPARTMENT / COLLEGE FACULTY TABLE VIEW ── */}
+                {/* ── GRADE FILTER BANNER ── */}
+                {selectedGrade !== 'ALL' && (
+                  <div className="flex items-center justify-between bg-blue-50 border border-blue-200 rounded-xl px-4 py-2.5 shadow-2xs shrink-0 animate-in fade-in duration-150">
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <Award className="w-4 h-4 text-blue-600 shrink-0" />
+                      <span className="text-xs font-semibold text-slate-800 truncate">
+                        Active Filter View: <strong className="text-blue-900 font-bold">{selectedGrade}</strong> ({executiveMetrics.totalCount} faculty matched)
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-2 shrink-0">
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        onClick={() => setSelectedGradeModal(selectedGrade as GradeType)}
+                        icon={<Eye className="w-3.5 h-3.5 text-blue-600" />}
+                      >
+                        <span>View {selectedGrade} Report</span>
+                      </Button>
+                      <Button
+                        variant="primary"
+                        size="sm"
+                        onClick={() => setSelectedGrade('ALL')}
+                        icon={<ArrowLeft className="w-3.5 h-3.5" />}
+                      >
+                        <span>Back to All Grades</span>
+                      </Button>
+                    </div>
+                  </div>
+                )}
+
+                {/* ── SRMIST COMPACT BRANCH/TREE COMPARISON ── */}
+                {showSchoolsList && (
+                  <div className="bg-white border border-slate-200 rounded-2xl shadow-2xs overflow-hidden animate-in fade-in duration-150">
+
+                    {/* Header Row */}
+                    <div className="bg-slate-50 border-b border-slate-200 p-4 flex items-center justify-between">
+                      <div className="flex items-center gap-3">
+                        <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 shadow-2xs">
+                          <School className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <h3 className="font-bold text-slate-900 text-sm">SRM Institute of Science & Technology</h3>
+                          <p className="text-xs text-slate-500 font-medium mt-0.5">Constituent Schools Overview</p>
+                        </div>
+                      </div>
+                      {selectedSchool !== 'ALL' && (
+                        <button
+                          onClick={() => handleSelectInstitution('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)')}
+                          className="text-xs font-bold text-blue-600 hover:bg-blue-50 px-3 py-1.5 rounded-lg border border-transparent hover:border-blue-200 transition-colors flex items-center gap-1.5 cursor-pointer shadow-2xs bg-white"
+                        >
+                          <RotateCcw className="w-3.5 h-3.5" /> Reset View
+                        </button>
+                      )}
+                    </div>
+
+                    {/* Tree Rows */}
+                    <div className="divide-y divide-slate-100">
+                      {/* Row 1: E&T */}
+                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'E&T' ? 'bg-blue-50/50' : 'hover:bg-slate-50'
+                        }`}>
+                        <div className="flex items-center gap-3 w-48 shrink-0">
+                          <div className="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 border border-blue-200 shadow-2xs">
+                            <School className="w-3.5 h-3.5" />
+                          </div>
+                          <div className="min-w-0">
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'E&T' ? 'text-blue-800' : 'text-slate-800'}`}>E&amp;T</p>
+                            <p className="text-[10px] text-slate-500 truncate">Engineering &amp; Tech</p>
+                          </div>
+                        </div>
+
+                        <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
+                            <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.totalCount}</span>
+                          </div>
+                          <div className="w-px h-6 bg-slate-200 hidden sm:block" />
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
+                            <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeAPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
+                            <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeBPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
+                            <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.et.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.et.gradeCPct}%)</span></span>
+                          </div>
+                        </div>
+
+                        <div className="shrink-0">
+                          <Button
+                            variant={selectedSchool === 'E&T' ? 'primary' : 'secondary'}
+                            size="sm"
+                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'E&T')}
+                            className="w-full sm:w-auto text-xs py-1.5 px-3"
+                            icon={<ChevronRight className="w-3.5 h-3.5" />}
+                          >
+                            <span>{selectedSchool === 'E&T' ? 'Viewing E&T' : 'Explore E&T'}</span>
+                          </Button>
+                        </div>
+                      </div>
+
+                      {/* Row 2: FLABS */}
+                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'FLABS' ? 'bg-indigo-50/50' : 'hover:bg-slate-50'
+                        }`}>
+                        <div className="flex items-center gap-3 w-48 shrink-0">
+                          <div className="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 border border-indigo-200 shadow-2xs">
+                            <Building2 className="w-3.5 h-3.5" />
+                          </div>
+                          <div className="min-w-0">
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FLABS</p>
+                            <p className="text-[10px] text-slate-500 truncate">Liberal Arts &amp; Biz</p>
+                          </div>
+                        </div>
+
+                        <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
+                            <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.totalCount}</span>
+                          </div>
+                          <div className="w-px h-6 bg-slate-200 hidden sm:block" />
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
+                            <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeAPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
+                            <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeBPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
+                            <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.flabs.gradeCPct}%)</span></span>
+                          </div>
+                        </div>
+
+                        <div className="shrink-0">
+                          <Button
+                            variant={selectedSchool === 'FLABS' ? 'primary' : 'secondary'}
+                            size="sm"
+                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'FLABS')}
+                            className="w-full sm:w-auto text-xs py-1.5 px-3"
+                            icon={<ChevronRight className="w-3.5 h-3.5" />}
+                          >
+                            <span>{selectedSchool === 'FLABS' ? 'Viewing FLABS' : 'Explore FLABS'}</span>
+                          </Button>
+                        </div>
+                      </div>
+
+                      {/* Row 3: Management */}
+                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'Management' ? 'bg-emerald-50/50' : 'hover:bg-slate-50'
+                        }`}>
+                        <div className="flex items-center gap-3 w-48 shrink-0">
+                          <div className="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-200 shadow-2xs">
+                            <Users className="w-3.5 h-3.5" />
+                          </div>
+                          <div className="min-w-0">
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'Management' ? 'text-emerald-800' : 'text-slate-800'}`}>Management</p>
+                            <p className="text-[10px] text-slate-500 truncate">School of Management</p>
+                          </div>
+                        </div>
+
+                        <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
+                            <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.totalCount}</span>
+                          </div>
+                          <div className="w-px h-6 bg-slate-200 hidden sm:block" />
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
+                            <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeAPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
+                            <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeBPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
+                            <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.management.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.management.gradeCPct}%)</span></span>
+                          </div>
+                        </div>
+
+                        <div className="shrink-0">
+                          <Button
+                            variant={selectedSchool === 'Management' ? 'primary' : 'secondary'}
+                            size="sm"
+                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'Management')}
+                            className="w-full sm:w-auto text-xs py-1.5 px-3"
+                            icon={<ChevronRight className="w-3.5 h-3.5" />}
+                          >
+                            <span>{selectedSchool === 'Management' ? 'Viewing Mgmt' : 'Explore Mgmt'}</span>
+                          </Button>
+                        </div>
+                      </div>
+
+                      {/* Row 4: B.Arch */}
+                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'B.Arch' ? 'bg-amber-50/50' : 'hover:bg-slate-50'
+                        }`}>
+                        <div className="flex items-center gap-3 w-48 shrink-0">
+                          <div className="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 border border-amber-200 shadow-2xs">
+                            <Award className="w-3.5 h-3.5" />
+                          </div>
+                          <div className="min-w-0">
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'B.Arch' ? 'text-amber-800' : 'text-slate-800'}`}>B.Arch</p>
+                            <p className="text-[10px] text-slate-500 truncate">SEAD Architecture</p>
+                          </div>
+                        </div>
+
+                        <div className="flex-1 flex flex-wrap items-center gap-x-6 gap-y-2">
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Total</span>
+                            <span className="text-sm font-black text-slate-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.totalCount}</span>
+                          </div>
+                          <div className="w-px h-6 bg-slate-200 hidden sm:block" />
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-emerald-600 uppercase tracking-wider">Grade A</span>
+                            <span className="text-sm font-black text-emerald-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeACount} <span className="text-[10px] font-bold text-emerald-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeAPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-amber-600 uppercase tracking-wider">Grade B</span>
+                            <span className="text-sm font-black text-amber-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeBCount} <span className="text-[10px] font-bold text-amber-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeBPct}%)</span></span>
+                          </div>
+                          <div className="flex flex-col">
+                            <span className="text-[9px] font-bold text-rose-600 uppercase tracking-wider">Grade C</span>
+                            <span className="text-sm font-black text-rose-700">{campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeCCount} <span className="text-[10px] font-bold text-rose-500">({campusCollegeMetrics.ramapuram.srmistSchools.barch.gradeCPct}%)</span></span>
+                          </div>
+                        </div>
+
+                        <div className="shrink-0">
+                          <Button
+                            variant={selectedSchool === 'B.Arch' ? 'primary' : 'secondary'}
+                            size="sm"
+                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'B.Arch')}
+                            className="w-full sm:w-auto text-xs py-1.5 px-3"
+                            icon={<ChevronRight className="w-3.5 h-3.5" />}
+                          >
+                            <span>{selectedSchool === 'B.Arch' ? 'Viewing B.Arch' : 'Explore B.Arch'}</span>
+                          </Button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {/* ── PERFORMANCE STATISTICS (4 CARDS) ── */}
+                {showDetailView && selectedDept === 'ALL' && (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 shrink-0">
+
+                    {/* Card 1: Total Faculty */}
+                    <div
+                      onClick={() => setSelectedGrade('ALL')}
+                      className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all ${selectedGrade === 'ALL' ? 'border-blue-400 ring-2 ring-blue-500/20 bg-blue-50/30' : 'border-slate-200 hover:border-slate-300'
+                        }`}
+                    >
+                      <div className="min-w-0">
+                        <p className={typography.displayStat}>{scopeMetrics.totalCount}</p>
+                        <p className={`${typography.labelMicro} mt-1 truncate`}>Total Faculty</p>
+                        <p className="text-[11px] text-slate-400 font-medium mt-0.5 truncate">matched in scope</p>
+                      </div>
+                      <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0 shadow-2xs">
+                        <Users className="w-5 h-5 text-blue-600" />
+                      </div>
+                    </div>
+
+                    {/* Card 2: Grade A */}
+                    <div
+                      onClick={() => setSelectedGrade(selectedGrade === 'Grade A' ? 'ALL' : 'Grade A')}
+                      className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${selectedGrade === 'Grade A'
+                          ? 'border-emerald-500 ring-2 ring-emerald-500/25 bg-emerald-50/50'
+                          : 'border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/20'
+                        }`}
+                      title="Click to filter Grade A faculty inline"
+                    >
+                      <div className="min-w-0">
+                        <p className={`${typography.displayStat} ${selectedGrade === 'Grade A' ? 'text-emerald-800' : 'text-slate-900'}`}>
+                          {scopeMetrics.gradeACount}
+                        </p>
+                        <p className={`${typography.labelMicro} mt-1 truncate text-emerald-800 font-bold`}>
+                          Grade A ({scopeMetrics.gradeAPct}%)
+                        </p>
+                        <p className="text-[11px] text-emerald-700 font-medium mt-0.5 truncate">≥ 310 pts · Click to filter</p>
+                      </div>
+                      <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-200 flex items-center justify-center shrink-0 shadow-2xs">
+                        <Award className="w-5 h-5 text-emerald-600" />
+                      </div>
+                    </div>
+
+                    {/* Card 3: Grade B */}
+                    <div
+                      onClick={() => setSelectedGrade(selectedGrade === 'Grade B' ? 'ALL' : 'Grade B')}
+                      className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${selectedGrade === 'Grade B'
+                          ? 'border-amber-500 ring-2 ring-amber-500/25 bg-amber-50/50'
+                          : 'border-slate-200 hover:border-amber-300 hover:bg-amber-50/20'
+                        }`}
+                      title="Click to filter Grade B faculty inline"
+                    >
+                      <div className="min-w-0">
+                        <p className={`${typography.displayStat} ${selectedGrade === 'Grade B' ? 'text-amber-800' : 'text-slate-900'}`}>
+                          {scopeMetrics.gradeBCount}
+                        </p>
+                        <p className={`${typography.labelMicro} mt-1 truncate text-amber-800 font-bold`}>
+                          Grade B ({scopeMetrics.gradeBPct}%)
+                        </p>
+                        <p className="text-[11px] text-amber-700 font-medium mt-0.5 truncate">265–309 pts · Click to filter</p>
+                      </div>
+                      <div className="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center shrink-0 shadow-2xs">
+                        <Award className="w-5 h-5 text-amber-600" />
+                      </div>
+                    </div>
+
+                    {/* Card 4: Grade C */}
+                    <div
+                      onClick={() => setSelectedGrade(selectedGrade === 'Grade C' ? 'ALL' : 'Grade C')}
+                      className={`bg-white border rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01] ${selectedGrade === 'Grade C'
+                          ? 'border-rose-500 ring-2 ring-rose-500/25 bg-rose-50/50'
+                          : 'border-slate-200 hover:border-rose-300 hover:bg-rose-50/20'
+                        }`}
+                      title="Click to filter Grade C faculty inline"
+                    >
+                      <div className="min-w-0">
+                        <p className={`${typography.displayStat} ${selectedGrade === 'Grade C' ? 'text-rose-800' : 'text-slate-900'}`}>
+                          {scopeMetrics.gradeCCount}
+                        </p>
+                        <p className={`${typography.labelMicro} mt-1 truncate text-rose-800 font-bold`}>
+                          Grade C ({scopeMetrics.gradeCPct}%)
+                        </p>
+                        <p className="text-[11px] text-rose-700 font-medium mt-0.5 truncate">&lt; 265 pts · Click to filter</p>
+                      </div>
+                      <div className="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 shadow-2xs">
+                        <Award className="w-5 h-5 text-rose-600" />
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {/* ── HIGH-DENSITY DATA TABLE ── */}
+                {viewMode === 'TABLE' && showDetailView && (
+                  <div className="bg-white border border-slate-200 rounded-xl shadow-2xs flex flex-col animate-in fade-in duration-150">
+
+                    {/* Table Toolbar */}
+                    <div className="px-4 py-2.5 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
+                      <div className="flex flex-wrap items-center gap-3">
+                        <div className="relative">
+                          <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                          <input
+                            type="text"
+                            value={searchTerm}
+                            onChange={(e) => setSearchTerm(e.target.value)}
+                            placeholder="Search faculty, ID, department..."
+                            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-7 py-2 text-slate-800 outline-none focus:ring-2 focus:ring-blue-500 w-60 shadow-2xs"
+                          />
+                          {searchTerm && (
+                            <button onClick={() => setSearchTerm('')} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer">
+                              <X className="w-3.5 h-3.5" />
+                            </button>
+                          )}
+                        </div>
+
+                        {/* Status Multi-select Popover Filter */}
+                        <div className="relative shrink-0">
+                          <button
+                            onClick={() => setShowStatusPopover(!showStatusPopover)}
+                            className="flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 rounded-xl hover:bg-slate-50 transition-all text-xs font-semibold text-slate-700 shadow-2xs cursor-pointer h-[34px]"
+                          >
+                            <span>Status Filter</span>
+                            {selectedStatus.length > 0 && (
+                              <span className="bg-blue-600 text-white rounded-full w-4 h-4 flex items-center justify-center text-[10px] font-bold">
+                                {selectedStatus.length}
+                              </span>
+                            )}
+                            <span className="text-[9px] text-slate-400">▼</span>
+                          </button>
+
+                          {showStatusPopover && (
+                            <>
+                              {/* Backdrop to close the popover */}
+                              <div
+                                className="fixed inset-0 z-10"
+                                onClick={() => setShowStatusPopover(false)}
+                              />
+                              {/* Popover content */}
+                              <div className="absolute left-0 mt-1.5 w-48 bg-white border border-slate-200 rounded-xl shadow-lg p-2.5 z-20 space-y-2 animate-in fade-in slide-in-from-top-1 duration-100">
+                                <p className="font-bold text-[10px] text-slate-400 uppercase tracking-wider px-1">Filter by Status</p>
+                                <div className="flex flex-col gap-1">
+                                  {['HOD_APPROVED', 'HOI_APPROVED', 'SUBMITTED', 'DRAFT'].map((st) => (
+                                    <label
+                                      key={st}
+                                      className="flex items-center gap-2 cursor-pointer p-1.5 hover:bg-slate-50 rounded-lg transition-colors"
+                                    >
+                                      <input
+                                        type="checkbox"
+                                        checked={selectedStatus.includes(st)}
+                                        onChange={(e) => {
+                                          if (e.target.checked) setSelectedStatus((prev) => [...prev, st]);
+                                          else setSelectedStatus((prev) => prev.filter((s) => s !== st));
+                                        }}
+                                        className="w-3.5 h-3.5 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                                      />
+                                      <span className="text-xs font-semibold text-slate-700">
+                                        {st.replace('_', ' ')}
+                                      </span>
+                                    </label>
+                                  ))}
+                                </div>
+                                {selectedStatus.length > 0 && (
+                                  <div className="border-t border-slate-100 pt-1.5 flex justify-between items-center px-1">
+                                    <button
+                                      onClick={() => setSelectedStatus([])}
+                                      className="text-[10px] font-bold text-rose-600 hover:underline"
+                                    >
+                                      Clear All
+                                    </button>
+                                    <button
+                                      onClick={() => setShowStatusPopover(false)}
+                                      className="text-[10px] font-bold text-blue-600 hover:underline"
+                                    >
+                                      Done
+                                    </button>
+                                  </div>
+                                )}
+                              </div>
+                            </>
+                          )}
+                        </div>
+
+                        {/* Page size selector */}
+                        <div className="flex items-center gap-1">
+                          <span className="text-xs text-slate-500 font-medium shrink-0">Show:</span>
+                          {(PAGE_SIZE_OPTIONS || [10, 20, 50, 100]).map((size) => (
+                            <button
+                              key={size}
+                              onClick={() => setPageSize(size)}
+                              className={`px-2 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${pageSize === size
+                                  ? 'bg-blue-600 text-white shadow-2xs'
+                                  : 'bg-white border border-slate-200 text-slate-600 hover:border-slate-300'
+                                }`}
+                            >
+                              {size}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* Sorting Controls */}
+                      <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 shrink-0">
+                        <span className="text-slate-400 font-normal">Sort:</span>
+                        <select
+                          value={sortField}
+                          onChange={(e) => setSortField(e.target.value as any)}
+                          className="bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 outline-none font-semibold text-slate-700 text-xs shadow-2xs cursor-pointer"
+                        >
+                          <option value="score">Total Score</option>
+                          <option value="name">Name</option>
+                          <option value="grade">Grade</option>
+                          <option value="dept">Dept</option>
+                        </select>
+                        <button
+                          onClick={() => setSortOrder(sortOrder === 'asc' ? 'desc' : 'asc')}
+                          className="px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl font-bold hover:bg-slate-50 text-xs shadow-2xs cursor-pointer"
+                        >
+                          {sortOrder.toUpperCase()}
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Data Table Viewport */}
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left min-w-[960px] border-collapse">
+                        <thead className="sticky top-0 z-10 bg-slate-50 border-b border-slate-200">
+                          <tr>
+                            <th className="px-4 py-3 text-center w-10">
+                              <input
+                                type="checkbox"
+                                checked={paginatedAppraisals.length > 0 && paginatedAppraisals.every((a) => a && selectedAppraisalIds.has(a.id))}
+                                onChange={handleToggleSelectAllPage}
+                                className="w-3.5 h-3.5 accent-blue-600 rounded cursor-pointer"
+                              />
+                            </th>
+                            <th className={tableTokens.th}>Faculty Member</th>
+                            <th className={tableTokens.th}>College / Department</th>
+                            <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 1: Teaching, Learning & Evaluation (Max 110)">CAT 1</th>
+                            <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 2: Co-Curricular & Outreach (Max 50)">CAT 2</th>
+                            <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 3: Research & Publications (Max 190)">CAT 3</th>
+                            <th className={`${tableTokens.thCenter} whitespace-nowrap`}>Total /350</th>
+                            <th className={tableTokens.thCenter}>Grade</th>
+                            <th className={tableTokens.thCenter}>Status</th>
+                            <th className={tableTokens.thRight}>Actions</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-100 bg-white">
+                          {paginatedAppraisals.length === 0 ? (
+                            <tr>
+                              <td colSpan={10} className="px-4 py-14 text-center text-slate-400 font-medium text-sm">
+                                No faculty performance records match your selected evaluation criteria.
+                              </td>
+                            </tr>
+                          ) : (
+                            paginatedAppraisals.map((rec) => {
+                              if (!rec) return null;
+                              const isSelectedRow = selectedAppraisalIds.has(rec.id);
+
+                              const cat1Score = rec.cat1?.totalHodScore || rec.cat1?.totalSelfScore || 0;
+                              const cat2Score = rec.cat2?.totalHodScore || rec.cat2?.totalSelfScore || 0;
+                              const cat3Score = rec.cat3?.totalHodScore || rec.cat3?.totalSelfScore || 0;
+                              const totalScore = Math.min(cat1Score + cat2Score + cat3Score, 350);
+
+                              return (
+                                <tr
+                                  key={rec.id}
+                                  className={`${tableTokens.tr} ${isSelectedRow ? 'bg-blue-50/40' : ''}`}
+                                >
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <input
+                                      type="checkbox"
+                                      checked={isSelectedRow}
+                                      onChange={() => handleToggleSelectRow(rec.id)}
+                                      className="w-3.5 h-3.5 accent-blue-600 rounded cursor-pointer"
+                                    />
+                                  </td>
+
+                                  <td className="px-4 py-3 align-middle">
+                                    <div className="flex items-center gap-2.5 min-w-0">
+                                      <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 border border-blue-200 shadow-2xs">
+                                        {rec.facultyName?.charAt(0) ?? '?'}
+                                      </div>
+                                      <div className="min-w-0">
+                                        <p className="font-semibold text-sm text-slate-900 leading-tight truncate">{rec.facultyName}</p>
+                                        <p className="text-xs text-slate-400 font-mono mt-0.5 truncate">{rec.empId} &bull; {rec.designation}</p>
+                                      </div>
+                                    </div>
+                                  </td>
+
+                                  <td className="px-4 py-3 align-middle">
+                                    <div className="min-w-0">
+                                      <p className="font-medium text-sm text-slate-900 leading-tight truncate" title={rec.department}>{rec.department}</p>
+                                      <p className="text-xs text-slate-500 mt-0.5 truncate" title={rec.institution || rec.campus || 'SRMIST'}>
+                                        {rec.institution || rec.campus || 'SRMIST'}
+                                      </p>
+                                    </div>
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
+                                      {cat1Score}
+                                    </span>
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
+                                      {cat2Score}
+                                    </span>
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <span className="inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-xs font-semibold border border-slate-200">
+                                      {cat3Score}
+                                    </span>
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <span className="inline-block px-2.5 py-1 rounded-lg bg-slate-900 text-white font-bold text-xs shadow-2xs font-mono">
+                                      {totalScore}<span className="text-slate-400 font-normal">/350</span>
+                                    </span>
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <GradeBadge
+                                      grade={rec.grade || 'Grade C'}
+                                      size="sm"
+                                      onClick={() => setSelectedGradeModal((rec.grade || 'Grade C') as GradeType)}
+                                    />
+                                  </td>
+
+                                  <td className="px-4 py-3 text-center align-middle">
+                                    <StatusPill status={rec.status} size="sm" />
+                                  </td>
+
+                                  <td className="px-4 py-3 text-right align-middle">
+                                    <Button
+                                      variant="secondary"
+                                      size="sm"
+                                      onClick={() => setViewRecord(rec)}
+                                      icon={<Eye className="w-3.5 h-3.5 text-blue-600" />}
+                                    >
+                                      View
+                                    </Button>
+                                  </td>
+                                </tr>
+                              );
+                            })
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
+
+                    {/* Pagination Footer */}
+                    <div className="px-4 py-2.5 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
+                      <span className="text-xs font-medium text-slate-500">
+                        Showing <span className="font-bold text-slate-900">{totalRecordsCount === 0 ? 0 : ((currentPage - 1) * pageSize) + 1}–{Math.min(currentPage * pageSize, totalRecordsCount)}</span> of <span className="font-bold text-slate-900">{totalRecordsCount}</span> entries
+                        {selectedDept !== 'ALL' && <span className="ml-2 text-blue-600 font-semibold">· Dept: {selectedDept}</span>}
+                        {selectedGrade !== 'ALL' && <span className="ml-1 text-blue-600 font-semibold">· {selectedGrade}</span>}
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          onClick={() => setCurrentPage(1)}
+                          disabled={currentPage === 1}
+                          className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
+                        >
+                          «
+                        </button>
+                        <button
+                          onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                          disabled={currentPage === 1}
+                          className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
+                        >
+                          Previous
+                        </button>
+                        <span className="text-xs font-bold text-slate-900 px-2">
+                          Page {currentPage} / {totalPages}
+                        </span>
+                        <button
+                          onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+                          disabled={currentPage === totalPages}
+                          className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
+                        >
+                          Next
+                        </button>
+                        <button
+                          onClick={() => setCurrentPage(totalPages)}
+                          disabled={currentPage === totalPages}
+                          className="px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 disabled:opacity-30 hover:bg-slate-50 cursor-pointer shadow-2xs"
+                        >
+                          »
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </>
+            )}
+          </div>
+        )}
 
         {/* VIEW MODE: SCHEMA MANAGER */}
         {viewMode === 'SCHEMA_MANAGER' && (
@@ -2407,7 +2786,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                   if (draggedItemIdx === null || draggedItemIdx === idx) return;
                                   const draggedItem = schemaCriteria[draggedItemIdx];
                                   if (draggedItem.category !== c.category) return;
-                                  
+
                                   setSchemaCriteria((prev) => {
                                     const newItems = [...(prev || [])];
                                     newItems.splice(draggedItemIdx, 1);
@@ -2418,14 +2797,14 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                 }}
                                 className={`hover:bg-slate-50 transition-colors ${draggedItemIdx === idx ? 'bg-blue-50/50 cursor-grabbing' : ''}`}
                               >
-                                <td 
+                                <td
                                   className="px-2 py-3 text-center cursor-grab active:cursor-grabbing text-slate-300 hover:text-slate-500 transition-colors select-none"
                                   onMouseDown={() => setIsRowDraggable(idx)}
                                   onMouseUp={() => setIsRowDraggable(null)}
                                 >
                                   <GripVertical className="w-4 h-4 mx-auto" />
                                 </td>
-                                
+
                                 <td className="px-4 py-3">
                                   <p className="font-semibold text-slate-900">{c.label}</p>
                                   <p className="text-xs text-slate-400 mt-0.5">{c.description}</p>
@@ -2456,9 +2835,8 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                       );
                                       triggerToast(`Toggled parameter requirement.`);
                                     }}
-                                    className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
-                                      c.isRequired ? 'bg-emerald-50 text-emerald-800 border-emerald-200' : 'bg-slate-100 text-slate-500 border-slate-200'
-                                    }`}
+                                    className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${c.isRequired ? 'bg-emerald-50 text-emerald-800 border-emerald-200' : 'bg-slate-100 text-slate-500 border-slate-200'
+                                      }`}
                                   >
                                     {c.isRequired ? 'Mandatory' : 'Optional'}
                                   </button>
@@ -2467,9 +2845,8 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                 <td className="px-3 py-3 text-center">
                                   <button
                                     onClick={() => handleToggleLock(c.id)}
-                                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
-                                      c.isLocked ? 'bg-rose-50 text-rose-800 border-rose-200' : 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                                    }`}
+                                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${c.isLocked ? 'bg-rose-50 text-rose-800 border-rose-200' : 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                      }`}
                                   >
                                     {c.isLocked ? <Lock className="w-3 h-3 text-rose-600" /> : <Unlock className="w-3 h-3 text-emerald-600" />}
                                     {c.isLocked ? 'Locked' : 'Active'}

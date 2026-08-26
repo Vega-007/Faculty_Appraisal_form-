@@ -4,7 +4,7 @@ import { MockUser, AppraisalRecord } from '@/types/appraisal';
 export const MOCK_USERS: MockUser[] = [
   {
     "empId": "CHAIRMAN",
-    "name": "Dr. Chairman / Chancellor",
+    "name": "Chairman",
     "role": "ADMIN_CHAIRMAN",
     "department": "Management Studies",
     "institution": "SRM Institute of Science & Technology (SRMIST)",

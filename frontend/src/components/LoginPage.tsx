@@ -119,7 +119,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
         <div className="flex items-center gap-3 sm:gap-4 shrink-0">
           <div className="flex items-center shrink-0">
             <img
-              src="/srm_ramapuram_website_ready-cropped.svg"
+              src="/Final-Logo.png"
               alt="SRM Institute of Science and Technology"
               className="h-8 sm:h-12 w-auto object-contain max-h-12 shrink-0"
             />
