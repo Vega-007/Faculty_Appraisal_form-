@@ -2308,7 +2308,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                 )}
 
                 {/* ── PERFORMANCE STATISTICS (4 CARDS) ── */}
-                {showDetailView && selectedDept === 'ALL' && (
+                {showDetailView && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 shrink-0">
 
                     {/* Card 1: Total Faculty */}
