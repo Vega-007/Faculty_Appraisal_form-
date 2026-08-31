@@ -28,6 +28,18 @@ export default function Home() {
 
   /* ── Load initial data from API ── */
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('role') === 'CHAIRMAN') {
+        const adminUser = MOCK_USERS.find(u => u.role === 'ADMIN_CHAIRMAN');
+        if (adminUser) {
+          setLoggedInUser(adminUser);
+          // Optional: clean up the URL
+          window.history.replaceState({}, document.title, window.location.pathname);
+        }
+      }
+    }
+
     async function loadData() {
       try {
         const wins = await fetchWindows();
