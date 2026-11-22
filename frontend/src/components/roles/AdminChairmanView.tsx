@@ -12,6 +12,7 @@ import {
 import { DEFAULT_SCHEMA_CRITERIA } from '@/lib/initialData';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
+import { generateAppraisalPDF } from '@/lib/pdfExport';
 import { Button } from '@/components/ui/Button';
 import { StatusPill } from '@/components/ui/StatusPill';
 import { GradeBadge } from '@/components/ui/GradeBadge';
@@ -158,6 +159,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
   /* ── 6. Modal States ── */
   const [viewRecord, setViewRecord] = useState<AppraisalRecord | null>(null);
+  const [isAutoPrintFullForm, setIsAutoPrintFullForm] = useState<boolean>(false);
   const [showAddCriteriaModal, setShowAddCriteriaModal] = useState<boolean>(false);
 
   /* ── 7. Schema Manager State ── */
@@ -688,6 +690,18 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
   /* ── PDF EXPORT ENGINE ── */
   const handleExportPdf = () => {
+    // If specific faculty checkboxes are ticked, open their complete full appraisal form and trigger PDF download/print
+    const targetSelected = filteredAppraisals.filter((a) => selectedAppraisalIds.has(a.id));
+
+    if (targetSelected.length > 0) {
+      const selectedFaculty = targetSelected[0];
+      triggerToast(`Opening Complete Appraisal Form for ${selectedFaculty.facultyName}...`);
+      setIsAutoPrintFullForm(true);
+      setViewRecord(selectedFaculty);
+      return;
+    }
+
+    // Default fallback: If no checkboxes selected, print institutional summary sheet
     triggerToast('Preparing Institutional Summary PDF for printing...');
     setTimeout(() => {
       window.print();
@@ -1326,8 +1340,13 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
               size="sm"
               onClick={handleExportPdf}
               icon={<Printer className="w-3.5 h-3.5" />}
+              title={
+                selectedAppraisalIds.size > 0
+                  ? `Download Appraisal Form PDF for ${selectedAppraisalIds.size} selected faculty`
+                  : 'Print Institutional Summary PDF'
+              }
             >
-              <span>PDF</span>
+              <span>{selectedAppraisalIds.size > 0 ? `PDF (${selectedAppraisalIds.size})` : 'PDF'}</span>
             </Button>
           </div>
         </header>
@@ -3008,7 +3027,11 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       {viewRecord && (
         <FullAppraisalModal
           record={viewRecord}
-          onClose={() => setViewRecord(null)}
+          autoPrint={isAutoPrintFullForm}
+          onClose={() => {
+            setViewRecord(null);
+            setIsAutoPrintFullForm(false);
+          }}
         />
       )}
 

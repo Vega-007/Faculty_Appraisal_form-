@@ -12,16 +12,26 @@ import { typography } from '@/lib/design-tokens';
 interface FullAppraisalModalProps {
   record: AppraisalRecord;
   onClose: () => void;
+  autoPrint?: boolean;
 }
 
-export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({ record, onClose }) => {
+export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({ record, onClose, autoPrint = false }) => {
   const handlePrint = () => {
     window.print();
   };
 
+  React.useEffect(() => {
+    if (autoPrint) {
+      const timer = setTimeout(() => {
+        window.print();
+      }, 500);
+      return () => clearTimeout(timer);
+    }
+  }, [autoPrint]);
+
   return (
     <div className="fixed inset-0 z-[200] bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4 md:p-6 animate-in fade-in duration-200">
-      <div className="bg-white border border-slate-200 rounded-t-2xl sm:rounded-2xl shadow-2xl w-full max-w-7xl max-h-[96vh] flex flex-col overflow-hidden animate-in zoom-in-95 duration-150 my-0 sm:my-auto">
+      <div id="full-appraisal-modal-content" className="bg-white border border-slate-200 rounded-t-2xl sm:rounded-2xl shadow-2xl w-full max-w-7xl max-h-[96vh] flex flex-col overflow-hidden animate-in zoom-in-95 duration-150 my-0 sm:my-auto">
         
         {/* Clean Sticky Header */}
         <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 text-slate-900 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shrink-0">

@@ -619,6 +619,18 @@ export interface DepartmentalDuties {
   futureInstRolesWished: string;
 }
 
+export interface RevisionHistoryEntry {
+  id: string;
+  timestamp: string;
+  senderRole: 'HOD' | 'HOI';
+  senderName: string;
+  recipientRole: 'HOD' | 'TEACHER';
+  remarks: string;
+  flaggedCount: number;
+  flaggedItems?: { key: string; label?: string }[];
+  statusAtRevision: AppraisalStatus;
+}
+
 export interface RevisionFlagItem {
   key: string;
   flaggedBy: 'HOD' | 'HOI';
@@ -814,6 +826,7 @@ export interface AppraisalRecord {
   hoiRemarks?: string;
   revisionFlags?: RevisionFlagItem[];
   revisionRemarks?: string;
+  revisionHistory?: RevisionHistoryEntry[];
   appraisalAccessEnabled?: boolean; // HOD Access Control Switchboard state
   customFields?: Record<string, string | number>; // Dynamic Custom Matrix fields
   updatedAt: string;

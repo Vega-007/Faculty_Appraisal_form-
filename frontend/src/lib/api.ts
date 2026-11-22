@@ -15,6 +15,22 @@ import {
   SEED_APPRAISALS,
 } from './initialData';
 
+/* ─── 0. DATABASE STATUS CHECK ────────────────────────────── */
+export async function checkDatabaseHealth(): Promise<{ isConnected: boolean; message: string }> {
+  if (!isSupabaseConfigured || !supabase) {
+    return { isConnected: false, message: 'Mock Mode Active' };
+  }
+  try {
+    const { error } = await supabase.from('profiles').select('emp_id').limit(1);
+    if (!error) {
+      return { isConnected: true, message: 'Supabase Connected' };
+    }
+    return { isConnected: false, message: error.message || 'Connecting...' };
+  } catch (err: any) {
+    return { isConnected: false, message: err?.message || 'Connection error' };
+  }
+}
+
 /* ─── 1. AUTHENTICATION ───────────────────────────────────── */
 export async function loginUser(empId: string, pass: string): Promise<MockUser | null> {
   if (isSupabaseConfigured && supabase) {
@@ -328,6 +344,7 @@ function dbRecordToAppraisal(db: any): AppraisalRecord {
     hoiRemarks: db.hoi_remarks || 'Approved for Grade A performance.',
     revisionFlags: db.revision_flags || [],
     revisionRemarks: db.revision_remarks || '',
+    revisionHistory: (db.custom_fields && db.custom_fields._revisionHistory) ? db.custom_fields._revisionHistory : [],
     appraisalAccessEnabled: db.appraisal_access_enabled !== undefined ? db.appraisal_access_enabled : true,
     customFields: db.custom_fields || { naac_score: 92, nirf_weightage: 18, scopus_h_index: 8 },
     updatedAt: db.updated_at,
@@ -363,7 +380,10 @@ function appraisalToDbRecord(rec: AppraisalRecord): any {
     revision_flags: rec.revisionFlags || [],
     revision_remarks: rec.revisionRemarks || '',
     appraisal_access_enabled: rec.appraisalAccessEnabled !== undefined ? rec.appraisalAccessEnabled : true,
-    custom_fields: rec.customFields || {},
+    custom_fields: {
+      ...(rec.customFields || {}),
+      ...(rec.revisionHistory ? { _revisionHistory: rec.revisionHistory } : {}),
+    },
     updated_at: rec.updatedAt,
   };
 }

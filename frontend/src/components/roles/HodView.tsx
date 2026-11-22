@@ -18,6 +18,8 @@ import {
   Lock,
   Unlock,
   ArrowLeft,
+  History,
+  AlertTriangle,
 } from 'lucide-react';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
@@ -239,11 +241,26 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
 
   const handleRequestRevision = () => {
     if (!recordData) return;
+    const nowIso = new Date().toISOString();
     const revisionItems = flaggedKeys.map((k) => ({
       key: k,
       flaggedBy: 'HOD' as const,
       reason: remarks || 'Correction or missing document proof required.',
     }));
+
+    const newHistoryEntry = {
+      id: `rev-${Date.now()}`,
+      timestamp: nowIso,
+      senderRole: 'HOD' as const,
+      senderName: 'HOD Reviewer',
+      recipientRole: 'TEACHER' as const,
+      remarks: remarks || 'HOD requested revisions on your appraisal.',
+      flaggedCount: flaggedKeys.length,
+      flaggedItems: flaggedKeys.map((k) => ({ key: k })),
+      statusAtRevision: 'SUBMITTED' as const,
+    };
+
+    const existingHistory = recordData.revisionHistory || [];
 
     const updated: AppraisalRecord = {
       ...recordData,
@@ -251,12 +268,13 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
       hodRemarks: remarks,
       revisionRemarks: remarks,
       revisionFlags: revisionItems,
-      updatedAt: new Date().toISOString(),
+      revisionHistory: [newHistoryEntry, ...existingHistory],
+      updatedAt: nowIso,
     };
     setRecordData(updated);
     onUpdateAppraisal(updated);
     setIsVerificationOpen(false);
-    triggerToast(`Revision requested for ${updated.facultyName}. Returned to Faculty login.`, 'error');
+    triggerToast(`Revision requested for ${updated.facultyName} with timestamp recorded. Returned to Faculty.`, 'error');
   };
 
   return (
@@ -588,24 +606,30 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
               {/* Summary Stats Grid */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
                 <div>
-                  <span className={typography.labelMicro}>Self Total</span>
+                  <span className={typography.labelMicro}>Faculty Self Total</span>
                   <span className="text-sm font-bold text-slate-900 mt-0.5 block">{recordData.selfScoreTotal} / 350</span>
+                  <span className="text-[11px] text-slate-400 font-medium">Max allocatable: 350 pts</span>
                 </div>
                 <div>
-                  <span className={typography.labelMicro}>HOD Verified</span>
+                  <span className={typography.labelMicro}>HOD Verified Score</span>
                   <span className="text-sm font-bold text-emerald-700 mt-0.5 block">{recordData.hodScoreTotal} / 350</span>
+                  <span className="text-[11px] text-emerald-600 font-medium">
+                    {((recordData.hodScoreTotal / 350) * 100).toFixed(1)}% Attainment
+                  </span>
                 </div>
                 <div>
-                  <span className={typography.labelMicro}>Current Grade</span>
+                  <span className={typography.labelMicro}>Projected Grade</span>
                   <span className="mt-1 block">
                     <GradeBadge grade={recordData.grade} size="sm" />
                   </span>
+                  <span className="text-[11px] text-slate-400 font-medium mt-0.5 block">Threshold evaluated</span>
                 </div>
                 <div>
-                  <span className={typography.labelMicro}>Status</span>
+                  <span className={typography.labelMicro}>Current Status</span>
                   <span className="mt-1 block">
                     <StatusPill status={recordData.status} size="sm" />
                   </span>
+                  <span className="text-[11px] text-slate-400 font-medium mt-0.5 block">Review workflow state</span>
                 </div>
               </div>
 
@@ -831,6 +855,43 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
                 />
               </div>
 
+              {/* Revision History Log Section (cleanly placed at bottom) */}
+              {recordData.revisionHistory && recordData.revisionHistory.length > 0 && (
+                <div className="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5 space-y-2 mt-2">
+                  <div className="flex items-center justify-between">
+                    <h5 className="text-xs font-bold text-amber-900 flex items-center gap-1.5 uppercase tracking-wide">
+                      <History className="w-3.5 h-3.5 text-amber-700" />
+                      Revision Timeline &amp; History Notes ({recordData.revisionHistory.length})
+                    </h5>
+                    <span className="text-[10px] font-semibold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">
+                      Audit Trail
+                    </span>
+                  </div>
+                  <div className="space-y-1.5 max-h-36 overflow-y-auto pr-1">
+                    {recordData.revisionHistory.map((entry, idx) => (
+                      <div key={entry.id || idx} className="bg-white border border-amber-200/80 rounded-lg p-2.5 text-xs text-slate-700 space-y-1 shadow-2xs">
+                        <div className="flex items-center justify-between text-[11px]">
+                          <span className="font-bold text-slate-900">
+                            {entry.senderName} ({entry.senderRole}) &rarr; {entry.recipientRole}
+                          </span>
+                          <span className="text-slate-500 font-mono">
+                            {new Date(entry.timestamp).toLocaleString()}
+                          </span>
+                        </div>
+                        <p className="text-amber-900 font-medium italic">
+                          &ldquo;{entry.remarks}&rdquo;
+                        </p>
+                        {entry.flaggedCount > 0 && (
+                          <span className="inline-block text-[10px] font-semibold bg-rose-50 text-rose-700 border border-rose-200 px-1.5 py-0.5 rounded">
+                            {entry.flaggedCount} item(s) flagged for revision
+                          </span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
             </div>
 
             {/* Modal Footer Actions */}
@@ -848,7 +909,7 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
                   variant="danger"
                   size="sm"
                   onClick={handleRequestRevision}
-                  disabled={recordData.status !== 'SUBMITTED'}
+                  disabled={recordData.status !== 'SUBMITTED' && recordData.status !== 'DRAFT'}
                 >
                   Request Revision
                 </Button>
@@ -856,8 +917,8 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
                   variant="success"
                   size="sm"
                   onClick={handleApprove}
-                  disabled={recordData.status !== 'SUBMITTED'}
                   icon={<CheckCircle2 className="w-4 h-4" />}
+                  title="Approve and submit verified marks to HOI"
                 >
                   Approve &amp; Verify Marks
                 </Button>

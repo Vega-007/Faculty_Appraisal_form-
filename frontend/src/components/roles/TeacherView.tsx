@@ -45,6 +45,7 @@ import {
 import { SEED_APPRAISALS } from '@/lib/mockSeedData';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
 import { calculateCategory1, calculateCategory2, calculateCategory3, calculateGrade } from '@/lib/scoring';
+import { PdfUploadField } from '@/components/ui/PdfUploadField';
 import {
   Lock,
   Save,
@@ -1124,14 +1125,13 @@ function CriteriaRow({
         </div>
       </div>
       <div className="sm:col-span-3 lg:col-span-3">
-        <label className="text-xs text-slate-400 font-semibold uppercase tracking-wide block mb-1">Proof URL (Drive Link)</label>
-        <input
-          type="text"
+        <PdfUploadField
           value={proofUrl}
-          onChange={(e) => !disabled && onProofUrlChange(e.target.value)}
+          onChange={(v) => !disabled && onProofUrlChange(v)}
           disabled={disabled}
-          placeholder="https://drive.google.com/..."
-          className="w-full text-xs text-blue-600 border border-slate-200 rounded-md px-2.5 py-1 bg-white placeholder:text-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-400 disabled:bg-slate-50 transition-colors"
+          facultyId={id}
+          criterionKey={number}
+          label="Document Proof (PDF ≤ 5MB)"
         />
       </div>
 
@@ -1241,7 +1241,7 @@ const SECTIONS = [
 ];
 
 const JumpNav: React.FC<{ isModal?: boolean }> = ({ isModal }) => (
-  <div className={`${isModal ? 'sticky top-0 z-20 bg-white/95 backdrop-blur-xs border-b border-slate-200 py-1.5 shadow-2xs' : 'sticky top-14 z-40 bg-white border-b border-slate-200 shadow-sm py-1'}`}>
+  <div className={`no-print ${isModal ? 'sticky top-0 z-20 bg-white/95 backdrop-blur-xs border-b border-slate-200 py-1.5 shadow-2xs' : 'sticky top-14 z-40 bg-white border-b border-slate-200 shadow-sm py-1'}`}>
     <div className="max-w-screen-xl mx-auto px-3 sm:px-6 flex items-center gap-1 overflow-x-auto scrollbar-hide">
       {SECTIONS.map((sec, i) => (
         <React.Fragment key={sec.id}>
@@ -1661,6 +1661,26 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
                 {data.revisionRemarks && (
                   <div className="bg-black/30 backdrop-blur-xs border border-red-400/30 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm text-red-100 italic leading-relaxed shadow-inner">
                     &ldquo;{data.revisionRemarks}&rdquo;
+                  </div>
+                )}
+
+                {/* Revision Timeline History in Faculty View */}
+                {data.revisionHistory && data.revisionHistory.length > 0 && (
+                  <div className="bg-black/20 border border-white/10 rounded-xl p-3 space-y-2">
+                    <span className="text-[11px] font-bold text-amber-200 uppercase tracking-wider block">
+                      📜 Revision History &amp; Feedback Notes ({data.revisionHistory.length})
+                    </span>
+                    <div className="space-y-1.5 max-h-32 overflow-y-auto pr-1">
+                      {data.revisionHistory.map((h, i) => (
+                        <div key={h.id || i} className="bg-white/10 rounded-lg p-2 text-xs text-white/90">
+                          <div className="flex items-center justify-between text-[10px] text-red-200">
+                            <span className="font-semibold">{h.senderName} ({h.senderRole})</span>
+                            <span className="font-mono">{new Date(h.timestamp).toLocaleString()}</span>
+                          </div>
+                          <p className="mt-0.5 text-xs italic">&ldquo;{h.remarks}&rdquo;</p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
 

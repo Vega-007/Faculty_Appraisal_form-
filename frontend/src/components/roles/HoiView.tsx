@@ -182,21 +182,37 @@ export const HoiView: React.FC<HoiViewProps> = ({ appraisals = [], onUpdateAppra
     triggerToast(`Final Institutional Approval granted for ${updated.facultyName}.`);
   };
 
-  // HOI Revision Handler
+  // HOI Revision Handler (Flows to HOD first, then faculty)
   const handleRequestRevision = () => {
     if (!recordData) return;
+    const nowIso = new Date().toISOString();
+    const newHistoryEntry = {
+      id: `rev-${Date.now()}`,
+      timestamp: nowIso,
+      senderRole: 'HOI' as const,
+      senderName: 'Head of Institution (HOI)',
+      recipientRole: 'HOD' as const,
+      remarks: hoiRemarks || 'HOI requested department verification & adjustments before faculty re-check.',
+      flaggedCount: 1,
+      flaggedItems: [{ key: 'hoi.general', label: 'Overall Institutional Review' }],
+      statusAtRevision: 'HOD_APPROVED' as const,
+    };
+
+    const existingHistory = recordData.revisionHistory || [];
+
     const updated: AppraisalRecord = {
       ...recordData,
-      status: 'DRAFT',
+      status: 'SUBMITTED', // Routed back to HOD for departmental scrutiny first
       hoiRemarks: hoiRemarks,
-      revisionRemarks: hoiRemarks || 'HOI requested revisions on your appraisal.',
+      revisionRemarks: hoiRemarks || 'HOI requested departmental revision.',
       revisionFlags: [{ key: 'hoi.general', flaggedBy: 'HOI', reason: hoiRemarks || 'Please review overall appraisal.' }],
-      updatedAt: new Date().toISOString(),
+      revisionHistory: [newHistoryEntry, ...existingHistory],
+      updatedAt: nowIso,
     };
     setRecordData(updated);
     onUpdateAppraisal(updated);
     setIsHoiReviewOpen(false);
-    triggerToast(`Revision requested for ${updated.facultyName}. Returned to Faculty login.`, 'error');
+    triggerToast(`Revision requested for ${updated.facultyName}. Sent back to HOD for review.`, 'error');
   };
 
   return (
@@ -552,6 +568,37 @@ export const HoiView: React.FC<HoiViewProps> = ({ appraisals = [], onUpdateAppra
                   </div>
                 </div>
               </div>
+              {/* Revision History Log Section */}
+              {recordData.revisionHistory && recordData.revisionHistory.length > 0 && (
+                <div className="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-2.5">
+                  <div className="flex items-center justify-between">
+                    <h5 className="text-xs font-bold text-amber-900 flex items-center gap-1.5 uppercase tracking-wide">
+                      Revision Timeline &amp; Notes ({recordData.revisionHistory.length})
+                    </h5>
+                    <span className="text-[11px] font-semibold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">
+                      Institutional Audit
+                    </span>
+                  </div>
+                  <div className="space-y-2 max-h-36 overflow-y-auto pr-1">
+                    {recordData.revisionHistory.map((entry, idx) => (
+                      <div key={entry.id || idx} className="bg-white border border-amber-200/80 rounded-lg p-2.5 text-xs text-slate-700 space-y-1 shadow-2xs">
+                        <div className="flex items-center justify-between text-[11px]">
+                          <span className="font-bold text-slate-900">
+                            {entry.senderName} ({entry.senderRole}) &rarr; {entry.recipientRole}
+                          </span>
+                          <span className="text-slate-500 font-mono">
+                            {new Date(entry.timestamp).toLocaleString()}
+                          </span>
+                        </div>
+                        <p className="text-amber-900 font-medium italic">
+                          &ldquo;{entry.remarks}&rdquo;
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               <div className="bg-white border border-slate-200 rounded-xl p-3.5 space-y-1 shadow-2xs">
                 <span className={typography.labelMicro}>HOD Reviewer Remarks</span>
                 <p className="text-slate-700 italic font-medium">{recordData.hodRemarks || 'HOD verified criteria scores and approved submission.'}</p>

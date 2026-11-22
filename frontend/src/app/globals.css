@@ -110,7 +110,8 @@ body {
   }
 
   /* Expand Grade Modal print container to full printable page */
-  #grade-modal-print-content {
+  #grade-modal-print-content,
+  #full-appraisal-modal-content {
     position: absolute !important;
     left: 0 !important;
     top: 0 !important;
@@ -122,7 +123,18 @@ body {
     background: #ffffff !important;
     overflow: visible !important;
     max-height: none !important;
+    height: auto !important;
     border-radius: 0 !important;
+  }
+
+  /* When printing full appraisal, ensure scrollable body and parent flex containers expand fully without clipping */
+  #full-appraisal-modal-content,
+  #full-appraisal-modal-content > div,
+  #full-appraisal-modal-content .overflow-y-auto,
+  #full-appraisal-modal-content .overflow-hidden {
+    overflow: visible !important;
+    max-height: none !important;
+    height: auto !important;
   }
 
   .print-page-break {
@@ -138,3 +150,27 @@ body {
     margin: 10mm 10mm 10mm 10mm;
   }
 }
+
+/* ── Loading Overlay & Shimmer Animations ── */
+@keyframes loadingPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes dbPing {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-db-ping {
+  animation: dbPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+

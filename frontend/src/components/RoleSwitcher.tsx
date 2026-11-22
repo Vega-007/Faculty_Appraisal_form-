@@ -1,11 +1,12 @@
 'use client';
 
-import React from 'react';
-import { UserRole, MonthlyWindow, MockUser } from '@/types/appraisal';
-import { ChevronDown, LogOut } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { UserRole, MonthlyWindow, MockUser, AppraisalRecord } from '@/types/appraisal';
+import { ChevronDown, LogOut, Database, Bell, AlertTriangle } from 'lucide-react';
 import { StatusPill } from '@/components/ui/StatusPill';
 import { Button } from '@/components/ui/Button';
 import { typography } from '@/lib/design-tokens';
+import { checkDatabaseHealth } from '@/lib/api';
 
 interface AppHeaderProps {
   user: MockUser;
@@ -13,6 +14,8 @@ interface AppHeaderProps {
   onMonthChange: (month: string) => void;
   windows: MonthlyWindow[];
   onLogout: () => void;
+  appraisals?: AppraisalRecord[];
+  onSelectRevision?: (recordId: string) => void;
 }
 
 export const AppHeader: React.FC<AppHeaderProps> = ({
@@ -21,9 +24,84 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
   onMonthChange,
   windows,
   onLogout,
+  appraisals = [],
+  onSelectRevision,
 }) => {
+  const [dbStatus, setDbStatus] = useState<'checking' | 'active' | 'offline'>('checking');
+  const [showNotifications, setShowNotifications] = useState<boolean>(false);
+
+  useEffect(() => {
+    let isMounted = true;
+    checkDatabaseHealth().then((res) => {
+      if (isMounted) {
+        setDbStatus(res.isConnected ? 'active' : 'offline');
+      }
+    });
+    // Check every 30 seconds
+    const interval = setInterval(() => {
+      checkDatabaseHealth().then((res) => {
+        if (isMounted) {
+          setDbStatus(res.isConnected ? 'active' : 'offline');
+        }
+      });
+    }, 30000);
+    return () => {
+      isMounted = false;
+      clearInterval(interval);
+    };
+  }, []);
   const activeWin = windows.find((w) => w.monthYear === activeMonth);
   const isOpen = activeWin ? activeWin.isOpen : false;
+
+  // Compute revision notifications relevant to current logged-in role
+  const revisionNotifications = React.useMemo(() => {
+    if (!appraisals || appraisals.length === 0) return [];
+
+    if (user.role === 'TEACHER') {
+      const myRecord = appraisals.find((a) => a.empId === user.empId && a.monthYear === activeMonth);
+      if (myRecord && (myRecord.revisionRemarks || (myRecord.revisionFlags && myRecord.revisionFlags.length > 0))) {
+        return [{
+          id: myRecord.id,
+          title: 'Revision Requested on Your Appraisal',
+          subtitle: `From ${myRecord.revisionFlags?.[0]?.flaggedBy || 'Reviewer'}: ${myRecord.revisionRemarks || 'Please update details and re-submit.'}`,
+          recordId: myRecord.id,
+          timestamp: myRecord.updatedAt,
+        }];
+      }
+      return [];
+    }
+
+    if (user.role === 'HOD') {
+      // HOD sees revisions sent back from HOI to HOD, or faculty pending review
+      const revisionsFromHoi = appraisals.filter((a) => {
+        if (a.department !== user.department) return false;
+        const lastHist = a.revisionHistory?.[0];
+        return lastHist && lastHist.recipientRole === 'HOD' && a.status === 'SUBMITTED';
+      });
+
+      return revisionsFromHoi.map((rec) => ({
+        id: rec.id,
+        title: `HOI Revision: ${rec.facultyName}`,
+        subtitle: rec.revisionRemarks || 'HOI requested department adjustments before approval.',
+        recordId: rec.id,
+        timestamp: rec.updatedAt,
+      }));
+    }
+
+    if (user.role === 'HOI') {
+      // HOI sees items awaiting HOI approval or flagged
+      const flagged = appraisals.filter((a) => a.status === 'HOD_APPROVED' && a.revisionHistory && a.revisionHistory.length > 0);
+      return flagged.slice(0, 5).map((rec) => ({
+        id: rec.id,
+        title: `Appraisal Re-submitted: ${rec.facultyName}`,
+        subtitle: `HOD verified marks (${rec.hodScoreTotal}/350). Ready for HOI sign-off.`,
+        recordId: rec.id,
+        timestamp: rec.updatedAt,
+      }));
+    }
+
+    return [];
+  }, [appraisals, user, activeMonth]);
 
   const roleLabel = (role: UserRole) => {
     if (role === 'TEACHER') return 'Faculty Member';
@@ -60,8 +138,45 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
           </div>
         </div>
 
-        {/* Center: Month Selection + Submission Window Status */}
+        {/* Center: Month Selection + Submission Window Status + Database Active Indicator */}
         <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          {/* Database Live Status Indicator */}
+          <div
+            className={`hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border transition-all ${
+              dbStatus === 'active'
+                ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                : dbStatus === 'checking'
+                ? 'bg-amber-50 text-amber-700 border-amber-200'
+                : 'bg-slate-100 text-slate-600 border-slate-200'
+            }`}
+            title={
+              dbStatus === 'active'
+                ? 'Supabase Cloud Database Connected & Active'
+                : dbStatus === 'checking'
+                ? 'Connecting to Supabase...'
+                : 'Mock Data Mode Active (Supabase Offline)'
+            }
+          >
+            <span className="relative flex h-2 w-2">
+              {dbStatus === 'active' && (
+                <span className="animate-db-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              )}
+              <span
+                className={`relative inline-flex rounded-full h-2 w-2 ${
+                  dbStatus === 'active'
+                    ? 'bg-emerald-500'
+                    : dbStatus === 'checking'
+                    ? 'bg-amber-500 animate-pulse'
+                    : 'bg-slate-400'
+                }`}
+              ></span>
+            </span>
+            <Database className="w-3.5 h-3.5" />
+            <span className="font-medium text-[11px] tracking-tight">
+              {dbStatus === 'active' ? 'DB Active' : dbStatus === 'checking' ? 'Checking...' : 'DB Local'}
+            </span>
+          </div>
+
           <div className="relative flex items-center shrink-0">
             <select
               value={activeMonth}
@@ -84,8 +199,84 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
           />
         </div>
 
-        {/* Right: User Profile & Logout */}
+        {/* Right: Notifications, User Profile & Logout */}
         <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          {/* Revision Notification Bell */}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setShowNotifications(!showNotifications)}
+              className={`p-2 rounded-xl border transition-all cursor-pointer relative ${
+                revisionNotifications.length > 0
+                  ? 'bg-rose-50 text-rose-700 border-rose-300 hover:bg-rose-100 shadow-2xs'
+                  : 'bg-slate-50 text-slate-500 border-slate-200 hover:bg-slate-100'
+              }`}
+              title={
+                revisionNotifications.length > 0
+                  ? `${revisionNotifications.length} Revision Request(s) active`
+                  : 'No active revision requests'
+              }
+            >
+              <Bell className="w-4 h-4" />
+              {revisionNotifications.length > 0 && (
+                <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-rose-600 text-white text-[10px] font-bold shadow-xs">
+                  {revisionNotifications.length}
+                </span>
+              )}
+            </button>
+
+            {/* Notifications Dropdown Drawer */}
+            {showNotifications && (
+              <div className="absolute right-0 mt-2 w-80 sm:w-96 bg-white border border-slate-200 rounded-2xl shadow-xl z-50 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+                <div className="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                    <Bell className="w-3.5 h-3.5 text-rose-600" />
+                    Revision Notifications
+                  </span>
+                  <span className="text-[11px] font-medium text-slate-500">
+                    {revisionNotifications.length} Action Item(s)
+                  </span>
+                </div>
+                <div className="max-h-72 overflow-y-auto divide-y divide-slate-100">
+                  {revisionNotifications.length === 0 ? (
+                    <div className="p-4 text-center text-xs text-slate-400">
+                      No active revision requests for this account.
+                    </div>
+                  ) : (
+                    revisionNotifications.map((notif) => (
+                      <div
+                        key={notif.id}
+                        onClick={() => {
+                          setShowNotifications(false);
+                          if (onSelectRevision) {
+                            onSelectRevision(notif.recordId);
+                          }
+                        }}
+                        className="p-3.5 hover:bg-rose-50/50 transition-colors cursor-pointer text-left space-y-1 group"
+                      >
+                        <div className="flex items-center justify-between text-xs">
+                          <p className="font-bold text-slate-900 group-hover:text-rose-700 flex items-center gap-1">
+                            <AlertTriangle className="w-3 h-3 text-rose-500 shrink-0" />
+                            {notif.title}
+                          </p>
+                          <span className="text-[10px] font-mono text-slate-400">
+                            {new Date(notif.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                          </span>
+                        </div>
+                        <p className="text-[11px] text-slate-600 italic line-clamp-2">
+                          &ldquo;{notif.subtitle}&rdquo;
+                        </p>
+                        <span className="text-[10px] text-blue-600 font-semibold group-hover:underline inline-block pt-0.5">
+                          Click to open &amp; review &rarr;
+                        </span>
+                      </div>
+                    ))
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
+
           <div className="flex items-center gap-2">
             <div
               className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-blue-100 text-blue-900 font-bold text-xs sm:text-sm flex items-center justify-center border border-blue-200 shadow-2xs select-none shrink-0"

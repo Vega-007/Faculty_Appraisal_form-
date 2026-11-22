@@ -25,6 +25,7 @@ export default function Home() {
   const [windows, setWindows] = useState<MonthlyWindow[]>(initialWindows);
   const [appraisals, setAppraisals] = useState<AppraisalRecord[]>(initialAppraisals);
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>(initialAuditLogs);
+  const [isLoadingData, setIsLoadingData] = useState<boolean>(true);
 
   /* ── Load initial data from API ── */
   useEffect(() => {
@@ -41,6 +42,7 @@ export default function Home() {
     }
 
     async function loadData() {
+      setIsLoadingData(true);
       try {
         const wins = await fetchWindows();
         setWindows(wins);
@@ -57,6 +59,8 @@ export default function Home() {
       } catch (err) {
         console.warn('[page] API load failed — using local seed data.', err);
         setAppraisals(initialAppraisals);
+      } finally {
+        setIsLoadingData(false);
       }
     }
     loadData();
@@ -231,6 +235,13 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans antialiased">
+      {/* Top indeterminate loader bar during data synchronization */}
+      {isLoadingData && (
+        <div className="fixed top-0 left-0 right-0 z-[9999] h-1 bg-blue-100 overflow-hidden">
+          <div className="h-full bg-blue-600 animate-pulse w-full"></div>
+        </div>
+      )}
+
       <AppHeader
         user={loggedInUser}
         activeMonth={activeMonth}
@@ -259,6 +270,13 @@ export default function Home() {
         }}
         windows={windows}
         onLogout={handleLogout}
+        appraisals={appraisals}
+        onSelectRevision={(recordId) => {
+          // If HOD or HOI, jump directly to that record
+          if (loggedInUser.role === 'TEACHER') {
+            document.getElementById('sec-general')?.scrollIntoView({ behavior: 'smooth' });
+          }
+        }}
       />
 
       <main className="flex-1 flex flex-col min-w-0">
