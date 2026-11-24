@@ -1,6 +1,6 @@
 export type UserRole = 'ADMIN_CHAIRMAN' | 'HOI' | 'HOD' | 'TEACHER';
 
-export type Designation = 'Assistant Professor' | 'Associate Professor' | 'Professor' | 'Head of Department(HOD)';
+export type Designation = 'Assistant Professor' | 'Associate Professor' | 'Professor' | 'Head of Department(HOD)' | 'HOI' | 'Professor & Head' | 'Associate Professor & Head' | 'Associate Professor & HoD' | 'Assistant Professor and Head' | 'Professor and Head, Media Studies' | (string & {});
 
 export type GradeType = 'Grade A' | 'Grade B' | 'Grade C';
 
@@ -462,16 +462,18 @@ export interface CategoryIIScores {
 
 /* ─── Category III Entries (Category III Sheet) ──────────── */
 export interface JournalPublicationEntry {
-  id: string;
+  id?: string;
   title: string;
   journalName: string;
-  indexing: 'SCI' | 'Scopus' | 'Other';
-  quartile: 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'None';
-  authorPosition: 'First' | 'Corresponding' | 'Supervisor' | 'Other';
-  numberOfAuthors: number;
-  doiLink: string;
-  proofUrl: string;
-  calculatedScore: number;
+  indexing: string;
+  quartile?: 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'None' | string;
+  authorPosition?: 'First' | 'Corresponding' | 'Supervisor' | 'Other' | string;
+  numberOfAuthors?: number;
+  doiLink?: string;
+  proofUrl?: string;
+  calculatedScore?: number;
+  impactFactor?: number;
+  selfScore?: number;
 }
 
 export interface CitationEntry {
@@ -697,6 +699,7 @@ export const CAMPUS_HIERARCHY: CampusHierarchyNode[] = [
               'Commerce - PA, ISM, IAF& SF',
               'BCA',
               'Commerce (A&F)',
+              'Commerce (Batch II)',
               'Data Science',
               'B.Sc Cyber Security',
               'B.Sc Computer Science',
@@ -708,6 +711,7 @@ export const CAMPUS_HIERARCHY: CampusHierarchyNode[] = [
               'JMC',
               'LCS (English)',
               'LCS (Tamil)',
+              'LCS (Hindi)',
               'Biotechnology',
               'Psychology',
               'Mathematics',

@@ -598,6 +598,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       'Commerce - PA, ISM, IAF& SF',
       'BCA',
       'Commerce (A&F)',
+      'Commerce (Batch II)',
       'Data Science',
       'B.Sc Cyber Security',
       'B.Sc Computer Science',
@@ -609,6 +610,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       'JMC',
       'LCS (English)',
       'LCS (Tamil)',
+      'LCS (Hindi)',
       'Biotechnology',
       'Psychology',
       'Mathematics',
@@ -1460,7 +1462,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                       </div>
                       <div className="min-w-0">
                         <h4 className="font-bold text-sm text-slate-900 truncate">SRMIST</h4>
-                        <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FLABS, Management, B.Arch</p>
+                        <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FSH, Management, B.Arch</p>
                       </div>
                     </div>
                     <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
@@ -1852,7 +1854,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                               </div>
                               <div className="min-w-0">
                                 <h4 className="font-bold text-sm text-slate-900 truncate">SRMIST</h4>
-                                <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FLABS, Management, B.Arch</p>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FSH, Management, B.Arch</p>
                               </div>
                             </div>
                             <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
@@ -2185,7 +2187,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         </div>
                       </div>
 
-                      {/* Row 2: FLABS */}
+                      {/* Row 2: FSH */}
                       <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'FLABS' ? 'bg-indigo-50/50' : 'hover:bg-slate-50'
                         }`}>
                         <div className="flex items-center gap-3 w-48 shrink-0">
@@ -2193,8 +2195,8 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             <Building2 className="w-3.5 h-3.5" />
                           </div>
                           <div className="min-w-0">
-                            <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FLABS</p>
-                            <p className="text-[10px] text-slate-500 truncate">Liberal Arts &amp; Biz</p>
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FSH</p>
+                            <p className="text-[10px] text-slate-500 truncate">Science &amp; Humanities</p>
                           </div>
                         </div>
 
@@ -2226,7 +2228,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             className="w-full sm:w-auto text-xs py-1.5 px-3"
                             icon={<ChevronRight className="w-3.5 h-3.5" />}
                           >
-                            <span>{selectedSchool === 'FLABS' ? 'Viewing FLABS' : 'Explore FLABS'}</span>
+                            <span>{selectedSchool === 'FLABS' ? 'Viewing FSH' : 'Explore FSH'}</span>
                           </Button>
                         </div>
                       </div>
