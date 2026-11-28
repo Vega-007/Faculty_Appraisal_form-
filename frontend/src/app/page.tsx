@@ -1,8 +1,9 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { AppraisalRecord, MonthlyWindow, AuditLog, MockUser } from '@/types/appraisal';
+import { AppraisalRecord, MonthlyWindow, AuditLog, MockUser, GradingConfig } from '@/types/appraisal';
 import { initialWindows, initialAuditLogs, initialAppraisals, createEmptyAppraisal, MOCK_USERS } from '@/lib/initialData';
+import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from '@/lib/scoring';
 import {
   fetchWindows,
   toggleWindowApi,
@@ -10,6 +11,8 @@ import {
   saveAppraisalApi,
   fetchAuditLogsApi,
   logAuditEventApi,
+  fetchGradingConfigApi,
+  updateGradingConfigApi,
 } from '@/lib/api';
 import { LoginPage } from '@/components/LoginPage';
 import { AppHeader } from '@/components/RoleSwitcher';
@@ -25,6 +28,8 @@ export default function Home() {
   const [windows, setWindows] = useState<MonthlyWindow[]>(initialWindows);
   const [appraisals, setAppraisals] = useState<AppraisalRecord[]>(initialAppraisals);
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>(initialAuditLogs);
+  const [gradingConfig, setGradingConfig] = useState<GradingConfig>(DEFAULT_GRADING_CONFIG);
+  const [focusedRecordId, setFocusedRecordId] = useState<string | null>(null);
   const [isLoadingData, setIsLoadingData] = useState<boolean>(true);
 
   /* ── Load initial data from API ── */
@@ -44,13 +49,30 @@ export default function Home() {
     async function loadData() {
       setIsLoadingData(true);
       try {
-        const wins = await fetchWindows();
+        const [wins, cfg, logs, dbAppraisals] = await Promise.all([
+          fetchWindows(),
+          fetchGradingConfigApi(),
+          fetchAuditLogsApi(),
+          fetchAppraisalsApi(),
+        ]);
         setWindows(wins);
-        const logs = await fetchAuditLogsApi();
+        setGradingConfig(cfg);
         setAuditLogs(logs);
-        const dbAppraisals = await fetchAppraisalsApi();
         const validEmpIds = new Set(MOCK_USERS.map((u) => u.empId));
-        const cleanAppraisals = dbAppraisals.filter((a) => validEmpIds.has(a.empId));
+        const cleanAppraisals = dbAppraisals
+          .filter((a) => validEmpIds.has(a.empId))
+          .map((a) => {
+            const evalRes = evaluateAppraisal(a, cfg);
+            return {
+              ...a,
+              cat1: { ...a.cat1, totalSelfScore: evalRes.cat1Self, totalHodScore: evalRes.cat1Hod },
+              cat2: { ...a.cat2, totalSelfScore: evalRes.cat2Self, totalHodScore: evalRes.cat2Hod },
+              cat3: { ...a.cat3, totalSelfScore: evalRes.cat3Self, totalHodScore: evalRes.cat3Hod },
+              selfScoreTotal: evalRes.selfScoreTotal,
+              hodScoreTotal: evalRes.hodScoreTotal,
+              grade: evalRes.grade,
+            };
+          });
         if (cleanAppraisals.length > 0) {
           setAppraisals(cleanAppraisals);
         } else {
@@ -125,14 +147,31 @@ export default function Home() {
 
   /* ── Appraisal Update ── */
   const handleUpdateAppraisal = (updated: AppraisalRecord) => {
+    const evalRes = evaluateAppraisal(updated, gradingConfig);
+    const authoritative: AppraisalRecord = {
+      ...updated,
+      cat1: { ...updated.cat1, totalSelfScore: evalRes.cat1Self, totalHodScore: evalRes.cat1Hod },
+      cat2: { ...updated.cat2, totalSelfScore: evalRes.cat2Self, totalHodScore: evalRes.cat2Hod },
+      cat3: { ...updated.cat3, totalSelfScore: evalRes.cat3Self, totalHodScore: evalRes.cat3Hod },
+      selfScoreTotal: evalRes.selfScoreTotal,
+      hodScoreTotal: evalRes.hodScoreTotal,
+      hoiScoreTotal:
+        updated.status === 'HOI_APPROVED' ? evalRes.hodScoreTotal : (updated.hoiScoreTotal ?? evalRes.hodScoreTotal),
+      grade: evalRes.grade,
+    };
+
     setAppraisals((prev) => {
-      const exists = prev.find((a) => a.id === updated.id);
-      if (exists) return prev.map((a) => (a.id === updated.id ? updated : a));
-      return [...prev, updated];
+      const exists = prev.find((a) => a.id === authoritative.id);
+      if (exists) return prev.map((a) => (a.id === authoritative.id ? authoritative : a));
+      return [...prev, authoritative];
     });
 
-    // Save to BaaS database
-    saveAppraisalApi(updated);
+    // Save to BaaS database (backend recalculates & enforces universal grading)
+    saveAppraisalApi(authoritative, gradingConfig).then((serverRecord) => {
+      if (serverRecord && serverRecord.id === authoritative.id) {
+        setAppraisals((prev) => prev.map((a) => (a.id === serverRecord.id ? serverRecord : a)));
+      }
+    });
 
     const newLog: AuditLog = {
       id: `log-${Date.now()}`,
@@ -140,15 +179,49 @@ export default function Home() {
       performedBy: loggedInUser?.name ?? 'Unknown',
       role: loggedInUser?.role ?? 'TEACHER',
       action:
-        updated.status === 'SUBMITTED'
+        authoritative.status === 'SUBMITTED'
           ? 'APPRAISAL_SUBMITTED'
-          : updated.status === 'HOD_APPROVED'
+          : authoritative.status === 'HOD_APPROVED'
           ? 'APPRAISAL_APPROVED'
+          : authoritative.status === 'HOI_APPROVED'
+          ? 'HOI_APPROVED'
           : 'DRAFT_SAVED',
-      details: `Appraisal for ${updated.facultyName} (${updated.empId}) — Status: ${updated.status}. Total Score: ${updated.selfScoreTotal}`,
+      details: `Appraisal for ${authoritative.facultyName} (${authoritative.empId}) — Status: ${authoritative.status}. Total Score: ${evalRes.effectiveScore} (${authoritative.grade})`,
     };
     setAuditLogs((prev) => [newLog, ...prev]);
     logAuditEventApi(newLog);
+  };
+
+  /* ── Bulk Appraisal Update (e.g. HOI Bulk Sign-Off) ── */
+  const handleBulkRecordsUpdate = (updatedList: AppraisalRecord[]) => {
+    if (!updatedList || updatedList.length === 0) return;
+    const byId = new Map(updatedList.map((r) => [r.id, r]));
+    setAppraisals((prev) => prev.map((a) => byId.get(a.id) || a));
+    fetchAuditLogsApi().then((logs) => setAuditLogs(logs));
+  };
+
+  /* ── Universal Grading Config Update ── */
+  const handleUpdateGradingConfig = async (newConfig: GradingConfig) => {
+    const res = await updateGradingConfigApi(newConfig, loggedInUser?.name || 'Chairman');
+    const appliedConfig = res.config || newConfig;
+    setGradingConfig(appliedConfig);
+    setAppraisals((prev) =>
+      prev.map((a) => {
+        const evalRes = evaluateAppraisal(a, appliedConfig);
+        return {
+          ...a,
+          cat1: { ...a.cat1, totalSelfScore: evalRes.cat1Self, totalHodScore: evalRes.cat1Hod },
+          cat2: { ...a.cat2, totalSelfScore: evalRes.cat2Self, totalHodScore: evalRes.cat2Hod },
+          cat3: { ...a.cat3, totalSelfScore: evalRes.cat3Self, totalHodScore: evalRes.cat3Hod },
+          selfScoreTotal: evalRes.selfScoreTotal,
+          hodScoreTotal: evalRes.hodScoreTotal,
+          grade: evalRes.grade,
+        };
+      })
+    );
+    const logs = await fetchAuditLogsApi();
+    setAuditLogs(logs);
+    return res;
   };
 
   /* ── Window Toggle ── */
@@ -173,19 +246,47 @@ export default function Home() {
   /* ── Data Refresh Callback ── */
   const handleRefreshData = async (): Promise<boolean> => {
     try {
-      const wins = await fetchWindows();
+      const [wins, cfg, dbAppraisals, logs] = await Promise.all([
+        fetchWindows(),
+        fetchGradingConfigApi(),
+        fetchAppraisalsApi(),
+        fetchAuditLogsApi(),
+      ]);
       setWindows(wins);
-      const dbAppraisals = await fetchAppraisalsApi();
+      setGradingConfig(cfg);
       if (dbAppraisals && dbAppraisals.length > 0) {
-        setAppraisals(dbAppraisals);
+        const validEmpIds = new Set(MOCK_USERS.map((u) => u.empId));
+        setAppraisals(
+          dbAppraisals
+            .filter((a) => validEmpIds.has(a.empId))
+            .map((a) => {
+              const evalRes = evaluateAppraisal(a, cfg);
+              return {
+                ...a,
+                cat1: { ...a.cat1, totalSelfScore: evalRes.cat1Self, totalHodScore: evalRes.cat1Hod },
+                cat2: { ...a.cat2, totalSelfScore: evalRes.cat2Self, totalHodScore: evalRes.cat2Hod },
+                cat3: { ...a.cat3, totalSelfScore: evalRes.cat3Self, totalHodScore: evalRes.cat3Hod },
+                selfScoreTotal: evalRes.selfScoreTotal,
+                hodScoreTotal: evalRes.hodScoreTotal,
+                grade: evalRes.grade,
+              };
+            })
+        );
       }
-      const logs = await fetchAuditLogsApi();
       setAuditLogs(logs);
       return true;
     } catch (err) {
       console.warn('[page] Refresh failed:', err);
       return false;
     }
+  };
+
+  const sameInstitution = (aInst?: string, uInst?: string) => {
+    if (!aInst || !uInst) return true;
+    if (aInst === uInst) return true;
+    if (aInst.includes('Dental') && uInst.includes('Dental')) return true;
+    if (aInst.includes('SRMIST') && (uInst.includes('SRMIST') || uInst === 'SRM IST')) return true;
+    return false;
   };
 
   /* ── Derived values ── */
@@ -199,13 +300,14 @@ export default function Home() {
       )
     : undefined;
 
-  // HOD sees faculty members under their department / reporting HOD for active month
+  // HOD sees faculty members under their department / institution for active month
   const hodAppraisals = appraisals.filter((a) => {
     if (a.monthYear !== activeMonth) return false;
     if (loggedInUser?.role === 'HOD') {
       return (
         a.empId !== loggedInUser.empId &&
-        a.designation !== 'Head of Department(HOD)' &&
+        !a.designation?.includes('Head of Department(HOD)') &&
+        sameInstitution(a.institution, loggedInUser.institution) &&
         (a.department === loggedInUser.department ||
           a.generalDetails?.reportingHodName === loggedInUser.name)
       );
@@ -218,7 +320,7 @@ export default function Home() {
     if (a.monthYear !== activeMonth) return false;
     if (loggedInUser?.role === 'HOI') {
       if (loggedInUser.institution && loggedInUser.institution !== 'SRM IST') {
-        return a.institution === loggedInUser.institution;
+        return sameInstitution(a.institution, loggedInUser.institution);
       }
       if (loggedInUser.campus && loggedInUser.campus !== 'ALL') {
         return a.campus === loggedInUser.campus;
@@ -230,7 +332,7 @@ export default function Home() {
 
   /* ── Render ── */
   if (!loggedInUser) {
-    return <LoginPage onLogin={handleLogin} />;
+    return <LoginPage onLogin={handleLogin} appraisals={appraisals} />;
   }
 
   return (
@@ -275,6 +377,8 @@ export default function Home() {
           // If HOD or HOI, jump directly to that record
           if (loggedInUser.role === 'TEACHER') {
             document.getElementById('sec-general')?.scrollIntoView({ behavior: 'smooth' });
+          } else {
+            setFocusedRecordId(recordId);
           }
         }}
       />
@@ -287,6 +391,8 @@ export default function Home() {
               appraisal={teacherAppraisal}
               onUpdateAppraisal={handleUpdateAppraisal}
               isWindowOpen={isWindowOpen}
+              gradingConfig={gradingConfig}
+              allAppraisals={appraisals}
             />
           </ErrorBoundary>
         )}
@@ -298,6 +404,10 @@ export default function Home() {
               appraisals={hodAppraisals}
               onUpdateAppraisal={handleUpdateAppraisal}
               onRefreshData={handleRefreshData}
+              currentUser={loggedInUser}
+              gradingConfig={gradingConfig}
+              focusedRecordId={focusedRecordId}
+              onClearFocusRecord={() => setFocusedRecordId(null)}
             />
           </ErrorBoundary>
         )}
@@ -308,7 +418,12 @@ export default function Home() {
             <HoiView
               appraisals={hoiAppraisals}
               onUpdateAppraisal={handleUpdateAppraisal}
+              onBulkRecordsUpdate={handleBulkRecordsUpdate}
               onRefreshData={handleRefreshData}
+              currentUser={loggedInUser}
+              gradingConfig={gradingConfig}
+              focusedRecordId={focusedRecordId}
+              onClearFocusRecord={() => setFocusedRecordId(null)}
             />
           </ErrorBoundary>
         )}
@@ -323,6 +438,9 @@ export default function Home() {
               auditLogs={auditLogs}
               onUpdateAppraisal={handleUpdateAppraisal}
               onRefreshData={handleRefreshData}
+              gradingConfig={gradingConfig}
+              onUpdateGradingConfig={handleUpdateGradingConfig}
+              activeMonth={activeMonth}
             />
           </ErrorBoundary>
         )}

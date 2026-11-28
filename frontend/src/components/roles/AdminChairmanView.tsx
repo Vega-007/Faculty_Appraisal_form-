@@ -8,8 +8,10 @@ import {
   CAMPUS_HIERARCHY,
   SchemaCriterion,
   GradeType,
+  GradingConfig,
 } from '@/types/appraisal';
-import { DEFAULT_SCHEMA_CRITERIA } from '@/lib/initialData';
+import { DEFAULT_SCHEMA_CRITERIA, MOCK_USERS } from '@/lib/initialData';
+import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from '@/lib/scoring';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
 import { generateAppraisalPDF } from '@/lib/pdfExport';
@@ -53,6 +55,9 @@ interface AdminChairmanViewProps {
   onToggleWindow?: (monthYear: string) => void;
   onUpdateAppraisal?: (updated: AppraisalRecord) => void;
   onRefreshData?: () => Promise<boolean>;
+  gradingConfig?: GradingConfig;
+  onUpdateGradingConfig?: (config: GradingConfig) => Promise<any>;
+  activeMonth?: string;
 }
 
 export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
@@ -62,6 +67,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   onToggleWindow,
   onUpdateAppraisal,
   onRefreshData,
+  gradingConfig = DEFAULT_GRADING_CONFIG,
+  onUpdateGradingConfig,
+  activeMonth = 'January 2026',
 }) => {
   const [toast, setToast] = useState<{ msg: string; type: 'success' | 'error' } | null>(null);
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
@@ -133,7 +141,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   const [selectedStatus, setSelectedStatus] = useState<string[]>([]);
   const [selectedGrade, setSelectedGrade] = useState('ALL');
   const [selectedGradeModal, setSelectedGradeModal] = useState<GradeType | null>(null);
-  const [selectedWindow, setSelectedWindow] = useState('ALL');
+  const [selectedWindow, setSelectedWindow] = useState(activeMonth || 'January 2026');
 
   // Numeric Threshold Sliders
   const [minTotalScore, setMinTotalScore] = useState<number>(0);
@@ -162,8 +170,19 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   const [isAutoPrintFullForm, setIsAutoPrintFullForm] = useState<boolean>(false);
   const [showAddCriteriaModal, setShowAddCriteriaModal] = useState<boolean>(false);
 
-  /* ── 7. Schema Manager State ── */
-  const [schemaCriteria, setSchemaCriteria] = useState<SchemaCriterion[]>(DEFAULT_SCHEMA_CRITERIA || []);
+  /* ── 7. Schema Manager & Universal Grading Config State ── */
+  const [schemaCriteria, setSchemaCriteria] = useState<SchemaCriterion[]>(
+    gradingConfig.criteria && gradingConfig.criteria.length > 0 ? gradingConfig.criteria : (DEFAULT_SCHEMA_CRITERIA || [])
+  );
+  const [draftGradingConfig, setDraftGradingConfig] = useState<GradingConfig>(gradingConfig);
+  const [isSavingConfig, setIsSavingConfig] = useState<boolean>(false);
+
+  React.useEffect(() => {
+    setDraftGradingConfig(gradingConfig);
+    if (gradingConfig.criteria && gradingConfig.criteria.length > 0) {
+      setSchemaCriteria(gradingConfig.criteria);
+    }
+  }, [gradingConfig]);
   const [newCriteriaLabel, setNewCriteriaLabel] = useState('');
   const [newCriteriaCategory, setNewCriteriaCategory] = useState<'cat1' | 'cat2' | 'cat3'>('cat1');
   const [newCriteriaMaxScore, setNewCriteriaMaxScore] = useState<number>(10);
@@ -192,9 +211,21 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   }, []);
 
   /* ── MASTER EXHAUSTIVE REAL-TIME FILTER ENGINE ── */
+  // Deduplicate per empId within active window so no faculty is ever counted twice
   const safeAppraisalsList = useMemo(() => {
-    return Array.isArray(appraisals) ? appraisals : [];
-  }, [appraisals]);
+    const raw = Array.isArray(appraisals) ? appraisals : [];
+    const windowFiltered =
+      selectedWindow === 'ALL' ? raw : raw.filter((a) => a && a.monthYear === selectedWindow);
+    const dedupMap = new Map<string, AppraisalRecord>();
+    windowFiltered.forEach((a) => {
+      if (!a || !a.empId) return;
+      const existing = dedupMap.get(a.empId);
+      if (!existing || (a.updatedAt || '') > (existing.updatedAt || '')) {
+        dedupMap.set(a.empId, a);
+      }
+    });
+    return Array.from(dedupMap.values());
+  }, [appraisals, selectedWindow]);
 
   const scopeAppraisalsList = useMemo(() => {
     return safeAppraisalsList.filter((a) => {
@@ -222,13 +253,11 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       const schoolDepts = selectedSchool !== 'ALL' ? getDeptsForSchool(selectedInstitution, selectedSchool) : [];
       const matchesSchool =
         selectedSchool === 'ALL' ||
-        schoolDepts.includes(aDept) ||
-        schoolDepts.some((d) => aDept.toLowerCase().includes(d.toLowerCase()));
+        schoolDepts.some((d) => d.trim().toLowerCase() === aDept.trim().toLowerCase());
 
       const matchesDept =
         selectedDept === 'ALL' ||
-        aDept === selectedDept ||
-        aDept.toLowerCase().includes(selectedDept.toLowerCase());
+        aDept.trim().toLowerCase() === selectedDept.trim().toLowerCase();
 
       return matchesCampus && matchesInst && matchesSchool && matchesDept;
     });
@@ -262,13 +291,11 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       const schoolDepts = selectedSchool !== 'ALL' ? getDeptsForSchool(selectedInstitution, selectedSchool) : [];
       const matchesSchool =
         selectedSchool === 'ALL' ||
-        schoolDepts.includes(aDept) ||
-        schoolDepts.some((d) => aDept.toLowerCase().includes(d.toLowerCase()));
+        schoolDepts.some((d) => d.trim().toLowerCase() === aDept.trim().toLowerCase());
 
       const matchesDept =
         selectedDept === 'ALL' ||
-        aDept === selectedDept ||
-        aDept.toLowerCase().includes(selectedDept.toLowerCase());
+        aDept.trim().toLowerCase() === selectedDept.trim().toLowerCase();
 
       // 2. Search Query
       const q = searchTerm.toLowerCase();
@@ -279,16 +306,17 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
         (a.designation && a.designation.toLowerCase().includes(q)) ||
         (a.department && a.department.toLowerCase().includes(q));
 
-      // 3. Status & Grade & Window
+      // 3. Status & Authoritative Grade & Window
+      const evalRes = evaluateAppraisal(a, gradingConfig);
       const matchesStatus = selectedStatus.length === 0 || selectedStatus.includes(a.status);
-      const matchesGrade = selectedGrade === 'ALL' || a.grade === selectedGrade;
+      const matchesGrade = selectedGrade === 'ALL' || evalRes.grade === selectedGrade;
       const matchesWindow = selectedWindow === 'ALL' || a.monthYear === selectedWindow;
 
       // 4. Score Thresholds
-      const scoreTotal = a.hodScoreTotal || a.selfScoreTotal || 0;
-      const c1Score = a.cat1?.totalHodScore || a.cat1?.totalSelfScore || 0;
-      const c2Score = a.cat2?.totalHodScore || a.cat2?.totalSelfScore || 0;
-      const c3Score = a.cat3?.totalHodScore || a.cat3?.totalSelfScore || 0;
+      const scoreTotal = evalRes.effectiveScore;
+      const c1Score = a.status === 'HOD_APPROVED' || a.status === 'HOI_APPROVED' ? evalRes.cat1Hod : evalRes.cat1Self;
+      const c2Score = a.status === 'HOD_APPROVED' || a.status === 'HOI_APPROVED' ? evalRes.cat2Hod : evalRes.cat2Self;
+      const c3Score = a.status === 'HOD_APPROVED' || a.status === 'HOI_APPROVED' ? evalRes.cat3Hod : evalRes.cat3Self;
 
       const matchesScore =
         scoreTotal >= minTotalScore &&
@@ -346,14 +374,16 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   /* ── Sorted & Paginated Records ── */
   const sortedAppraisals = useMemo(() => {
     return [...filteredAppraisals].sort((a, b) => {
+      const evalA = evaluateAppraisal(a, gradingConfig);
+      const evalB = evaluateAppraisal(b, gradingConfig);
       let valA: any = a?.facultyName || '';
       let valB: any = b?.facultyName || '';
       if (sortField === 'score') {
-        valA = a?.hodScoreTotal || a?.selfScoreTotal || 0;
-        valB = b?.hodScoreTotal || b?.selfScoreTotal || 0;
+        valA = evalA.effectiveScore;
+        valB = evalB.effectiveScore;
       } else if (sortField === 'grade') {
-        valA = a?.grade || '';
-        valB = b?.grade || '';
+        valA = evalA.grade;
+        valB = evalB.grade;
       } else if (sortField === 'dept') {
         valA = a?.department || '';
         valB = b?.department || '';
@@ -366,7 +396,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       if (valA > valB) return sortOrder === 'asc' ? 1 : -1;
       return 0;
     });
-  }, [filteredAppraisals, sortField, sortOrder]);
+  }, [filteredAppraisals, sortField, sortOrder, gradingConfig]);
 
   const totalRecordsCount = sortedAppraisals.length;
   const effectivePageSize = pageSize === 0 ? Math.max(totalRecordsCount, 1) : pageSize;
@@ -518,7 +548,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
     setSelectedAppraisalIds(next);
   };
 
-  /* ── Executive Metrics Engine ── */
+  /* ── Executive Metrics Engine (Authoritative Universal Grading) ── */
   const executiveMetrics = useMemo(() => {
     let totalScoreSum = 0;
     let gradeACount = 0;
@@ -527,9 +557,10 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
     (filteredAppraisals || []).forEach((a) => {
       if (!a) return;
-      totalScoreSum += Math.min((a.hodScoreTotal || a.selfScoreTotal || 0), 350);
-      if (a.grade === 'Grade A') gradeACount += 1;
-      else if (a.grade === 'Grade B') gradeBCount += 1;
+      const evalRes = evaluateAppraisal(a, gradingConfig);
+      totalScoreSum += evalRes.effectiveScore;
+      if (evalRes.grade === 'Grade A') gradeACount += 1;
+      else if (evalRes.grade === 'Grade B') gradeBCount += 1;
       else gradeCCount += 1;
     });
 
@@ -549,7 +580,79 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       gradeBPct,
       gradeCPct,
     };
-  }, [filteredAppraisals]);
+  }, [filteredAppraisals, gradingConfig]);
+
+  /* ── Department-Wise Grade Distribution & Comparison Engine ── */
+  const scopeDepartmentsList = useMemo(() => {
+    const depts = new Set<string>();
+    (scopeAppraisalsList || []).forEach((a) => {
+      if (a?.department) depts.add(a.department);
+    });
+    return ['ALL', ...Array.from(depts).sort()];
+  }, [scopeAppraisalsList]);
+
+  const departmentComparisonRows = useMemo(() => {
+    const map = new Map<string, AppraisalRecord[]>();
+    (scopeAppraisalsList || []).forEach((a) => {
+      if (!a?.department) return;
+      const key = `${a.institution || 'SRMIST'}::${a.department}`;
+      if (!map.has(key)) map.set(key, []);
+      map.get(key)!.push(a);
+    });
+
+    return Array.from(map.entries())
+      .map(([key, recs]) => {
+        const [institution, department] = key.split('::');
+        let gradeA = 0;
+        let gradeB = 0;
+        let gradeC = 0;
+        let submitted = 0;
+        let hodApproved = 0;
+        let hoiApproved = 0;
+        let draft = 0;
+
+        recs.forEach((r) => {
+          const g = evaluateAppraisal(r, gradingConfig).grade;
+          if (g === 'Grade A') gradeA += 1;
+          else if (g === 'Grade B') gradeB += 1;
+          else gradeC += 1;
+          if (r.status === 'SUBMITTED') submitted += 1;
+          else if (r.status === 'HOD_APPROVED') hodApproved += 1;
+          else if (r.status === 'HOI_APPROVED') hoiApproved += 1;
+          else draft += 1;
+        });
+
+        const hodUser = MOCK_USERS.find(
+          (u) =>
+            u.role === 'HOD' &&
+            u.department === department &&
+            (!u.institution || !institution || institution.includes('SRMIST') ? u.institution?.includes('SRMIST') : u.institution === institution)
+        );
+        const hodName =
+          hodUser?.name ||
+          recs.find((r) => r.generalDetails?.reportingHodName)?.generalDetails?.reportingHodName ||
+          '—';
+        const total = recs.length || 1;
+        return {
+          key,
+          institution,
+          department,
+          hodName,
+          total: recs.length,
+          gradeA,
+          gradeB,
+          gradeC,
+          gradeAPct: Number(((gradeA / total) * 100).toFixed(1)),
+          gradeBPct: Number(((gradeB / total) * 100).toFixed(1)),
+          gradeCPct: Number(((gradeC / total) * 100).toFixed(1)),
+          submitted,
+          hodApproved,
+          hoiApproved,
+          draft,
+        };
+      })
+      .sort((a, b) => a.department.localeCompare(b.department));
+  }, [scopeAppraisalsList, gradingConfig]);
 
   /* ── All Campus Aggregated Statistics Engine ── */
   const campusCollegeMetrics = useMemo(() => {
@@ -561,8 +664,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
       (subset || []).forEach((a) => {
         if (!a) return;
-        if (a.grade === 'Grade A') gradeACount += 1;
-        else if (a.grade === 'Grade B') gradeBCount += 1;
+        const g = evaluateAppraisal(a, gradingConfig).grade;
+        if (g === 'Grade A') gradeACount += 1;
+        else if (g === 'Grade B') gradeBCount += 1;
         else gradeCCount += 1;
       });
 
@@ -664,19 +768,22 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       return;
     }
 
-    const masterRows = targetRecords.map((a) => ({
-      'Employee ID': a.empId,
-      'Faculty Name': a.facultyName,
-      'Department': a.department,
-      'Designation': a.designation,
-      'Institution': a.institution || 'SRMIST',
-      'Campus': a.campus || 'SRM Ramapuram Campus',
-      'Self Score Total': a.selfScoreTotal,
-      'HOD Verified Total': a.hodScoreTotal,
-      'Performance Grade': a.grade,
-      'Form Status': a.status,
-      'Evaluation Window': a.monthYear,
-    }));
+    const masterRows = targetRecords.map((a) => {
+      const evalRes = evaluateAppraisal(a, gradingConfig);
+      return {
+        'Employee ID': a.empId,
+        'Faculty Name': a.facultyName,
+        'Department': a.department,
+        'Designation': a.designation,
+        'Institution': a.institution || 'SRMIST',
+        'Campus': a.campus || 'SRM Ramapuram Campus',
+        'Self Score Total': evalRes.selfScoreTotal,
+        'HOD Verified Total': evalRes.hodScoreTotal,
+        'Performance Grade': evalRes.grade,
+        'Form Status': a.status,
+        'Evaluation Window': a.monthYear,
+      };
+    });
 
     const wb = XLSX.utils.book_new();
     const ws1 = XLSX.utils.json_to_sheet(masterRows);
@@ -784,9 +891,10 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
     (scopeAppraisalsList || []).forEach((a) => {
       if (!a) return;
-      totalScoreSum += Math.min((a.hodScoreTotal || a.selfScoreTotal || 0), 350);
-      if (a.grade === 'Grade A') gradeACount += 1;
-      else if (a.grade === 'Grade B') gradeBCount += 1;
+      const evalRes = evaluateAppraisal(a, gradingConfig);
+      totalScoreSum += evalRes.effectiveScore;
+      if (evalRes.grade === 'Grade A') gradeACount += 1;
+      else if (evalRes.grade === 'Grade B') gradeBCount += 1;
       else gradeCCount += 1;
     });
 
@@ -806,7 +914,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
       gradeBPct,
       gradeCPct,
     };
-  }, [scopeAppraisalsList]);
+  }, [scopeAppraisalsList, gradingConfig]);
 
   return (
     <div className="relative flex bg-slate-50 text-slate-900 font-sans text-xs w-full">
@@ -1755,6 +1863,78 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
               </div>
             </div>
 
+            {/* ── 3. ALL-CAMPUS DEPARTMENT-WISE GRADE DISTRIBUTION & COMPARISON ── */}
+            <div className="bg-white border border-slate-200 rounded-2xl shadow-2xs overflow-hidden mt-4">
+              <div className="px-5 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Department-Wise Grade Distribution &amp; Comparison</h3>
+                  <p className="text-xs text-slate-500">
+                    Universal SRMIST Grading: Prof (&gt;{gradingConfig.designationThresholds.Professor.gradeAMinExclusive} A / {gradingConfig.designationThresholds.Professor.gradeBMin}–{gradingConfig.designationThresholds.Professor.gradeAMinExclusive} B) &bull; Assoc (&gt;{gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} A / {gradingConfig.designationThresholds['Associate Professor'].gradeBMin}–{gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} B) &bull; Asst (&gt;{gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive} A / {gradingConfig.designationThresholds['Assistant Professor'].gradeBMin}–{gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive} B)
+                  </p>
+                </div>
+                <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200">
+                  {departmentComparisonRows.length} Departments
+                </span>
+              </div>
+              <div className="overflow-x-auto max-h-[380px]">
+                <table className="w-full text-left text-xs min-w-[780px] border-collapse">
+                  <thead className="sticky top-0 z-10 bg-slate-50 border-b border-slate-200">
+                    <tr>
+                      <th className={tableTokens.th}>Department</th>
+                      <th className={tableTokens.th}>Institution</th>
+                      <th className={tableTokens.th}>HOD Name</th>
+                      <th className={tableTokens.thCenter}>Total</th>
+                      <th className={tableTokens.thCenter}>Grade A</th>
+                      <th className={tableTokens.thCenter}>Grade B</th>
+                      <th className={tableTokens.thCenter}>Grade C</th>
+                      <th className={tableTokens.thCenter}>HOD / HOI Approved</th>
+                      <th className={tableTokens.thRight}>Inspect</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 bg-white">
+                    {departmentComparisonRows.map((row) => (
+                      <tr key={row.key} className={tableTokens.tr}>
+                        <td className="px-4 py-2.5 font-bold text-slate-900">{row.department}</td>
+                        <td className="px-4 py-2.5 text-slate-500 truncate max-w-[180px]">{row.institution}</td>
+                        <td className="px-4 py-2.5 font-medium text-slate-700">{row.hodName}</td>
+                        <td className="px-3 py-2.5 text-center font-bold text-slate-900">{row.total}</td>
+                        <td className="px-3 py-2.5 text-center">
+                          <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 font-bold border border-emerald-200">
+                            {row.gradeA} ({row.gradeAPct}%)
+                          </span>
+                        </td>
+                        <td className="px-3 py-2.5 text-center">
+                          <span className="px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 font-bold border border-amber-200">
+                            {row.gradeB} ({row.gradeBPct}%)
+                          </span>
+                        </td>
+                        <td className="px-3 py-2.5 text-center">
+                          <span className="px-2 py-0.5 rounded-md bg-rose-50 text-rose-800 font-bold border border-rose-200">
+                            {row.gradeC} ({row.gradeCPct}%)
+                          </span>
+                        </td>
+                        <td className="px-3 py-2.5 text-center text-slate-600 font-semibold">
+                          {row.hodApproved + row.hoiApproved} / {row.total} ({row.hoiApproved} HOI)
+                        </td>
+                        <td className="px-4 py-2.5 text-right">
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => {
+                              const instCampus = row.institution.includes('Trichy') ? 'SRM Trichy Campus' : 'SRM Ramapuram Campus';
+                              handleSelectDepartment(instCampus, row.institution, 'ALL', row.department);
+                            }}
+                          >
+                            View
+                          </Button>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
           </div>
         ) : (
           <div className="space-y-4">
@@ -2364,7 +2544,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         <p className={`${typography.labelMicro} mt-1 truncate text-emerald-800 font-bold`}>
                           Grade A ({scopeMetrics.gradeAPct}%)
                         </p>
-                        <p className="text-[11px] text-emerald-700 font-medium mt-0.5 truncate">≥ 310 pts · Click to filter</p>
+                        <p className="text-[11px] text-emerald-700 font-medium mt-0.5 truncate" title={`Professor > ${gradingConfig.designationThresholds.Professor.gradeAMinExclusive} | Associate > ${gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} | Assistant > ${gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive}`}>
+                          Prof &gt;{gradingConfig.designationThresholds.Professor.gradeAMinExclusive} · Assoc &gt;{gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} · Asst &gt;{gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive}
+                        </p>
                       </div>
                       <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-200 flex items-center justify-center shrink-0 shadow-2xs">
                         <Award className="w-5 h-5 text-emerald-600" />
@@ -2387,7 +2569,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         <p className={`${typography.labelMicro} mt-1 truncate text-amber-800 font-bold`}>
                           Grade B ({scopeMetrics.gradeBPct}%)
                         </p>
-                        <p className="text-[11px] text-amber-700 font-medium mt-0.5 truncate">265–309 pts · Click to filter</p>
+                        <p className="text-[11px] text-amber-700 font-medium mt-0.5 truncate">
+                          Prof {gradingConfig.designationThresholds.Professor.gradeBMin}–{gradingConfig.designationThresholds.Professor.gradeAMinExclusive} · Assoc {gradingConfig.designationThresholds['Associate Professor'].gradeBMin}–{gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} · Asst {gradingConfig.designationThresholds['Assistant Professor'].gradeBMin}–{gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive}
+                        </p>
                       </div>
                       <div className="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center shrink-0 shadow-2xs">
                         <Award className="w-5 h-5 text-amber-600" />
@@ -2410,7 +2594,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         <p className={`${typography.labelMicro} mt-1 truncate text-rose-800 font-bold`}>
                           Grade C ({scopeMetrics.gradeCPct}%)
                         </p>
-                        <p className="text-[11px] text-rose-700 font-medium mt-0.5 truncate">&lt; 265 pts · Click to filter</p>
+                        <p className="text-[11px] text-rose-700 font-medium mt-0.5 truncate">
+                          Prof &lt;{gradingConfig.designationThresholds.Professor.gradeBMin} · Assoc &lt;{gradingConfig.designationThresholds['Associate Professor'].gradeBMin} · Asst &lt;{gradingConfig.designationThresholds['Assistant Professor'].gradeBMin}
+                        </p>
                       </div>
                       <div className="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 shadow-2xs">
                         <Award className="w-5 h-5 text-rose-600" />
@@ -2419,13 +2605,58 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                   </div>
                 )}
 
+                {/* ── DEPARTMENT-WISE GRADE COMPARISON (SCOPE VIEW) ── */}
+                {showDetailView && departmentComparisonRows.length > 1 && selectedDept === 'ALL' && (
+                  <details className="bg-white border border-slate-200 rounded-xl shadow-2xs overflow-hidden">
+                    <summary className="px-4 py-2.5 bg-slate-50 cursor-pointer flex items-center justify-between text-xs font-bold text-slate-800 select-none hover:bg-slate-100">
+                      <span>Department-Wise Grade Distribution &amp; HOD Overview ({departmentComparisonRows.length} Departments)</span>
+                      <span className="text-blue-600 font-semibold">Click to expand / collapse</span>
+                    </summary>
+                    <div className="overflow-x-auto max-h-64 border-t border-slate-200">
+                      <table className="w-full text-left text-xs min-w-[700px] border-collapse">
+                        <thead className="sticky top-0 bg-slate-50 border-b border-slate-200">
+                          <tr>
+                            <th className={tableTokens.th}>Department</th>
+                            <th className={tableTokens.th}>HOD</th>
+                            <th className={tableTokens.thCenter}>Total</th>
+                            <th className={tableTokens.thCenter}>Grade A</th>
+                            <th className={tableTokens.thCenter}>Grade B</th>
+                            <th className={tableTokens.thCenter}>Grade C</th>
+                            <th className={tableTokens.thRight}>Filter</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-100">
+                          {departmentComparisonRows.map((row) => (
+                            <tr key={row.key} className={tableTokens.tr}>
+                              <td className="px-4 py-2 font-bold text-slate-900">{row.department}</td>
+                              <td className="px-4 py-2 text-slate-700">{row.hodName}</td>
+                              <td className="px-3 py-2 text-center font-bold">{row.total}</td>
+                              <td className="px-3 py-2 text-center text-emerald-700 font-bold">{row.gradeA} ({row.gradeAPct}%)</td>
+                              <td className="px-3 py-2 text-center text-amber-700 font-bold">{row.gradeB} ({row.gradeBPct}%)</td>
+                              <td className="px-3 py-2 text-center text-rose-700 font-bold">{row.gradeC} ({row.gradeCPct}%)</td>
+                              <td className="px-4 py-2 text-right">
+                                <button
+                                  onClick={() => setSelectedDept(row.department)}
+                                  className="text-blue-600 hover:underline font-semibold cursor-pointer"
+                                >
+                                  Select Dept
+                                </button>
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </details>
+                )}
+
                 {/* ── HIGH-DENSITY DATA TABLE ── */}
                 {viewMode === 'TABLE' && showDetailView && (
                   <div className="bg-white border border-slate-200 rounded-xl shadow-2xs flex flex-col animate-in fade-in duration-150">
 
                     {/* Table Toolbar */}
                     <div className="px-4 py-2.5 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
-                      <div className="flex flex-wrap items-center gap-3">
+                      <div className="flex flex-wrap items-center gap-2.5">
                         <div className="relative">
                           <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                           <input
@@ -2433,13 +2664,43 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             value={searchTerm}
                             onChange={(e) => setSearchTerm(e.target.value)}
                             placeholder="Search faculty, ID, department..."
-                            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-7 py-2 text-slate-800 outline-none focus:ring-2 focus:ring-blue-500 w-60 shadow-2xs"
+                            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-7 py-2 text-slate-800 outline-none focus:ring-2 focus:ring-blue-500 w-52 shadow-2xs"
                           />
                           {searchTerm && (
                             <button onClick={() => setSearchTerm('')} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer">
                               <X className="w-3.5 h-3.5" />
                             </button>
                           )}
+                        </div>
+
+                        {/* Inline Department Filter */}
+                        <select
+                          value={selectedDept}
+                          onChange={(e) => setSelectedDept(e.target.value)}
+                          className="text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2 outline-none cursor-pointer max-w-[180px] truncate shadow-2xs"
+                          title="Filter by department"
+                        >
+                          <option value="ALL">All Departments ({scopeDepartmentsList.length - 1})</option>
+                          {scopeDepartmentsList.filter((d) => d !== 'ALL').map((d) => (
+                            <option key={d} value={d}>{d}</option>
+                          ))}
+                        </select>
+
+                        {/* Inline Grade Filter Pills */}
+                        <div className="flex items-center gap-1 bg-slate-100 border border-slate-200 rounded-xl p-0.5 shadow-2xs">
+                          {(['ALL', 'Grade A', 'Grade B', 'Grade C'] as const).map((g) => (
+                            <button
+                              key={g}
+                              onClick={() => setSelectedGrade(g)}
+                              className={`px-2 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
+                                selectedGrade === g
+                                  ? 'bg-blue-600 text-white shadow-2xs'
+                                  : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60'
+                              }`}
+                            >
+                              {g === 'ALL' ? 'All Grades' : g}
+                            </button>
+                          ))}
                         </div>
 
                         {/* Status Multi-select Popover Filter */}
@@ -2584,11 +2845,12 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             paginatedAppraisals.map((rec) => {
                               if (!rec) return null;
                               const isSelectedRow = selectedAppraisalIds.has(rec.id);
-
-                              const cat1Score = rec.cat1?.totalHodScore || rec.cat1?.totalSelfScore || 0;
-                              const cat2Score = rec.cat2?.totalHodScore || rec.cat2?.totalSelfScore || 0;
-                              const cat3Score = rec.cat3?.totalHodScore || rec.cat3?.totalSelfScore || 0;
-                              const totalScore = Math.min(cat1Score + cat2Score + cat3Score, 350);
+                              const evalRes = evaluateAppraisal(rec, gradingConfig);
+                              const isReviewed = rec.status === 'HOD_APPROVED' || rec.status === 'HOI_APPROVED' || rec.status === 'LOCKED';
+                              const cat1Score = isReviewed ? evalRes.cat1Hod : evalRes.cat1Self;
+                              const cat2Score = isReviewed ? evalRes.cat2Hod : evalRes.cat2Self;
+                              const cat3Score = isReviewed ? evalRes.cat3Hod : evalRes.cat3Self;
+                              const totalScore = evalRes.effectiveScore;
 
                               return (
                                 <tr
@@ -2651,9 +2913,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
                                   <td className="px-4 py-3 text-center align-middle">
                                     <GradeBadge
-                                      grade={rec.grade || 'Grade C'}
+                                      grade={evalRes.grade}
                                       size="sm"
-                                      onClick={() => setSelectedGradeModal((rec.grade || 'Grade C') as GradeType)}
+                                      onClick={() => setSelectedGradeModal(evalRes.grade)}
                                     />
                                   </td>
 
@@ -2730,24 +2992,120 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
         {/* VIEW MODE: SCHEMA MANAGER */}
         {viewMode === 'SCHEMA_MANAGER' && (
           <div className="bg-white border border-slate-200 rounded-2xl shadow-2xs p-5 space-y-5 animate-in fade-in duration-200 overflow-y-auto flex-1">
-            <div className="flex items-center justify-between border-b border-slate-200 pb-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3.5">
               <div>
                 <h2 className={`${typography.h2} flex items-center gap-2`}>
-                  <Sliders className="w-5 h-5 text-blue-600" /> Evaluation Criteria Management
+                  <Sliders className="w-5 h-5 text-blue-600" /> Universal Grading Policy &amp; Criteria Management
                 </h2>
                 <p className={typography.caption}>
-                  Manage Category I, II, and III scoring criteria parameters and maximum score thresholds.
+                  Authoritative grading thresholds &amp; criteria synchronized across Faculty, HOD, HOI, Chairman dashboards &amp; backend.
                 </p>
               </div>
 
-              <Button
-                variant="primary"
-                size="sm"
-                onClick={() => setShowAddCriteriaModal(true)}
-                icon={<Plus className="w-4 h-4" />}
-              >
-                Add Criteria Parameter
-              </Button>
+              <div className="flex items-center gap-2">
+                <Button
+                  variant="success"
+                  size="sm"
+                  disabled={isSavingConfig}
+                  onClick={async () => {
+                    setIsSavingConfig(true);
+                    try {
+                      const nextCfg: GradingConfig = {
+                        ...draftGradingConfig,
+                        criteria: schemaCriteria,
+                      };
+                      if (onUpdateGradingConfig) {
+                        const res = await onUpdateGradingConfig(nextCfg);
+                        triggerToast(`Universal grading config saved & applied (${res?.recalculatedCount ?? 0} DB records recalculated).`);
+                      } else {
+                        triggerToast('Updated local grading configuration.');
+                      }
+                    } catch {
+                      triggerToast('Failed to save universal grading configuration.', 'error');
+                    } finally {
+                      setIsSavingConfig(false);
+                    }
+                  }}
+                  icon={<CheckCircle2 className="w-4 h-4" />}
+                >
+                  <span>{isSavingConfig ? 'Saving & Recalculating...' : 'Save & Apply Universal Config'}</span>
+                </Button>
+                <Button
+                  variant="primary"
+                  size="sm"
+                  onClick={() => setShowAddCriteriaModal(true)}
+                  icon={<Plus className="w-4 h-4" />}
+                >
+                  Add Criteria Parameter
+                </Button>
+              </div>
+            </div>
+
+            {/* Authoritative Universal Designation Thresholds Editor */}
+            <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-xs font-bold text-slate-800 uppercase tracking-wider">
+                  Authoritative Designation-Tier Grade Thresholds (Max {draftGradingConfig.categoryMaxScores.total} Pts)
+                </h3>
+                <span className="text-[11px] text-slate-500 font-mono">
+                  Cat I: {draftGradingConfig.categoryMaxScores.cat1} | Cat II: {draftGradingConfig.categoryMaxScores.cat2} | Cat III: {draftGradingConfig.categoryMaxScores.cat3}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                {(['Professor', 'Associate Professor', 'Assistant Professor'] as const).map((tier) => {
+                  const tCfg = draftGradingConfig.designationThresholds[tier];
+                  return (
+                    <div key={tier} className="bg-white border border-slate-200 rounded-xl p-3 space-y-2 shadow-2xs">
+                      <p className="text-xs font-bold text-slate-900">{tCfg.label}</p>
+                      <div className="grid grid-cols-2 gap-2 text-[11px]">
+                        <div>
+                          <label className="text-slate-500 font-semibold block mb-1">Grade A (&gt; pts)</label>
+                          <input
+                            type="number"
+                            value={tCfg.gradeAMinExclusive}
+                            min={100}
+                            max={349}
+                            onChange={(e) => {
+                              const val = Number(e.target.value);
+                              setDraftGradingConfig((prev) => ({
+                                ...prev,
+                                designationThresholds: {
+                                  ...prev.designationThresholds,
+                                  [tier]: { ...prev.designationThresholds[tier], gradeAMinExclusive: val },
+                                },
+                              }));
+                            }}
+                            className="w-full border border-emerald-200 bg-emerald-50/40 rounded-lg px-2 py-1 font-bold text-emerald-800 outline-none focus:ring-2 focus:ring-emerald-500"
+                          />
+                        </div>
+                        <div>
+                          <label className="text-slate-500 font-semibold block mb-1">Grade B (&ge; pts)</label>
+                          <input
+                            type="number"
+                            value={tCfg.gradeBMin}
+                            min={50}
+                            max={340}
+                            onChange={(e) => {
+                              const val = Number(e.target.value);
+                              setDraftGradingConfig((prev) => ({
+                                ...prev,
+                                designationThresholds: {
+                                  ...prev.designationThresholds,
+                                  [tier]: { ...prev.designationThresholds[tier], gradeBMin: val },
+                                },
+                              }));
+                            }}
+                            className="w-full border border-amber-200 bg-amber-50/40 rounded-lg px-2 py-1 font-bold text-amber-800 outline-none focus:ring-2 focus:ring-amber-500"
+                          />
+                        </div>
+                      </div>
+                      <p className="text-[10px] text-slate-500">
+                        Grade A: &gt;{tCfg.gradeAMinExclusive} &bull; Grade B: {tCfg.gradeBMin}–{tCfg.gradeAMinExclusive} &bull; Grade C: &lt;{tCfg.gradeBMin}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
 
             <div className="border border-slate-200 rounded-xl overflow-hidden shadow-2xs">
@@ -3017,6 +3375,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
         <GradeDetailModal
           grade={selectedGradeModal}
           appraisals={filteredAppraisals}
+          gradingConfig={gradingConfig}
           onClose={() => setSelectedGradeModal(null)}
           onSelectRecord={(rec) => {
             setSelectedGradeModal(null);
@@ -3030,6 +3389,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
         <FullAppraisalModal
           record={viewRecord}
           autoPrint={isAutoPrintFullForm}
+          gradingConfig={gradingConfig}
           onClose={() => {
             setViewRecord(null);
             setIsAutoPrintFullForm(false);

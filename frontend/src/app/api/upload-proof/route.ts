@@ -25,11 +25,11 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Only PDF documents (.pdf) are allowed' }, { status: 400 });
     }
 
-    // Check size limit: 5MB (5 * 1024 * 1024 bytes)
-    const MAX_SIZE = 5 * 1024 * 1024;
+    // Check size limit: 1MB (1 * 1024 * 1024 bytes)
+    const MAX_SIZE = 1 * 1024 * 1024;
     if (file.size > MAX_SIZE) {
       return NextResponse.json(
-        { error: `File size exceeds 5MB limit (${(file.size / (1024 * 1024)).toFixed(1)}MB)` },
+        { error: `File size exceeds 1MB limit (${(file.size / (1024 * 1024)).toFixed(2)}MB). Please upload a PDF under 1MB.` },
         { status: 400 }
       );
     }

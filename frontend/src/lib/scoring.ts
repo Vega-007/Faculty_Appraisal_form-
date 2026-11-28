@@ -1,13 +1,90 @@
-import { CategoryIScores, CategoryIIScores, CategoryIIIScores, Designation, GradeType } from '@/types/appraisal';
+import {
+  AppraisalRecord,
+  CategoryIScores,
+  CategoryIIScores,
+  CategoryIIIScores,
+  Designation,
+  DesignationTier,
+  GradingConfig,
+  GradeType,
+} from '@/types/appraisal';
+
+/**
+ * Authoritative SRMIST API 2025 Universal Grading Configuration.
+ * Single source of truth shared across Faculty, HOD, HOI, Chairman dashboards and backend APIs.
+ */
+export const DEFAULT_GRADING_CONFIG: GradingConfig = {
+  version: '2025.1',
+  categoryMaxScores: {
+    cat1: 110,
+    cat2: 50,
+    cat3: 190,
+    total: 350,
+  },
+  designationThresholds: {
+    Professor: {
+      gradeAMinExclusive: 275,
+      gradeBMin: 210,
+      label: 'Professor / Professor & Head / HOD',
+    },
+    'Associate Professor': {
+      gradeAMinExclusive: 255,
+      gradeBMin: 190,
+      label: 'Associate Professor',
+    },
+    'Assistant Professor': {
+      gradeAMinExclusive: 240,
+      gradeBMin: 175,
+      label: 'Assistant Professor',
+    },
+  },
+  updatedBy: 'SRMIST Official API 2025 Policy',
+};
+
+/**
+ * Normalizes any real-world academic designation string into one of the three official SRMIST grading tiers.
+ */
+export function normalizeDesignationTier(designation?: Designation | string): DesignationTier {
+  const d = (designation || '').toLowerCase().trim();
+  if (d.includes('associate') || d.includes('assosiative')) {
+    return 'Associate Professor';
+  }
+  if (
+    (d.includes('professor') && !d.includes('assistant') && !d.includes('assistnat')) ||
+    d.includes('head of department') ||
+    d === 'hod' ||
+    d === 'hoi'
+  ) {
+    return 'Professor';
+  }
+  return 'Assistant Professor';
+}
+
+export function getTierThresholds(designation?: Designation | string, config: GradingConfig = DEFAULT_GRADING_CONFIG) {
+  const tier = normalizeDesignationTier(designation);
+  const cfg = config.designationThresholds[tier] || DEFAULT_GRADING_CONFIG.designationThresholds[tier];
+  const aMinExclusive = cfg.gradeAMinExclusive;
+  const bMin = cfg.gradeBMin;
+  return {
+    tier,
+    label: cfg.label,
+    gradeAMinExclusive: aMinExclusive,
+    gradeBMin: bMin,
+    gradeALabel: `> ${aMinExclusive} Pts`,
+    gradeBLabel: `${bMin} – ${aMinExclusive} Pts`,
+    gradeCLabel: `< ${bMin} Pts`,
+  };
+}
 
 /**
  * Calculates Category I self score and HOD score totals with max score caps.
  */
-export function calculateCategory1(cat1?: CategoryIScores) {
+export function calculateCategory1(cat1?: CategoryIScores, config: GradingConfig = DEFAULT_GRADING_CONFIG) {
   if (!cat1) return { selfTotal: 0, hodTotal: 0 };
+  const cap = config?.categoryMaxScores?.cat1 ?? 110;
 
   const selfTotal = Math.min(
-    110,
+    cap,
     (cat1.teachingLoad?.selfScore ?? 0) +
       (cat1.eContent?.selfScore ?? 0) +
       (cat1.innovativePedagogy?.selfScore ?? 0) +
@@ -24,7 +101,7 @@ export function calculateCategory1(cat1?: CategoryIScores) {
   );
 
   const hodTotal = Math.min(
-    110,
+    cap,
     (cat1.teachingLoad?.hodScore ?? 0) +
       (cat1.eContent?.hodScore ?? 0) +
       (cat1.innovativePedagogy?.hodScore ?? 0) +
@@ -40,17 +117,18 @@ export function calculateCategory1(cat1?: CategoryIScores) {
       (cat1.deptContribution?.hodScore ?? 0)
   );
 
-  return { selfTotal, hodTotal };
+  return { selfTotal: Number(selfTotal.toFixed(1)), hodTotal: Number(hodTotal.toFixed(1)) };
 }
 
 /**
  * Calculates Category II self score and HOD score totals with max score caps.
  */
-export function calculateCategory2(cat2?: CategoryIIScores) {
+export function calculateCategory2(cat2?: CategoryIIScores, config: GradingConfig = DEFAULT_GRADING_CONFIG) {
   if (!cat2) return { selfTotal: 0, hodTotal: 0 };
+  const cap = config?.categoryMaxScores?.cat2 ?? 50;
 
   const selfTotal = Math.min(
-    50,
+    cap,
     (cat2.communityService?.selfScore ?? 0) +
       (cat2.professionCommittees?.selfScore ?? 0) +
       (cat2.workshopsWebinars?.selfScore ?? 0) +
@@ -65,7 +143,7 @@ export function calculateCategory2(cat2?: CategoryIIScores) {
   );
 
   const hodTotal = Math.min(
-    50,
+    cap,
     (cat2.communityService?.hodScore ?? 0) +
       (cat2.professionCommittees?.hodScore ?? 0) +
       (cat2.workshopsWebinars?.hodScore ?? 0) +
@@ -79,33 +157,38 @@ export function calculateCategory2(cat2?: CategoryIIScores) {
       (cat2.conferencePapers?.hodScore ?? 0)
   );
 
-  return { selfTotal, hodTotal };
+  return { selfTotal: Number(selfTotal.toFixed(1)), hodTotal: Number(hodTotal.toFixed(1)) };
 }
 
 /**
  * Calculates Category III self score and HOD score totals with max score caps.
  */
-export function calculateCategory3(cat3?: CategoryIIIScores) {
+export function calculateCategory3(cat3?: CategoryIIIScores, config: GradingConfig = DEFAULT_GRADING_CONFIG) {
   if (!cat3) return { selfTotal: 0, hodTotal: 0 };
+  const cap = config?.categoryMaxScores?.cat3 ?? 190;
 
   // Journal calculation — only count rows with a paper title entered
   let journalScore = 0;
   (cat3.journals || []).forEach((j) => {
-    if (!j?.title?.trim()) return; // skip empty/default rows
+    if (!j?.title?.trim()) return;
+    const idxStr = (j.indexing || '').toLowerCase();
+    const qStr = (j.quartile || '').toUpperCase();
     let base = 5;
-    if (j.indexing === 'SCI') {
-      if (j.quartile === 'Q1') base = 15;
-      else if (j.quartile === 'Q2') base = 10;
-      else if (j.quartile === 'Q3' || j.quartile === 'Q4') base = 7.5;
+    if (idxStr === 'sci' || idxStr.includes('sci') || idxStr.includes('web of science')) {
+      if (qStr === 'Q1') base = 15;
+      else if (qStr === 'Q2') base = 10;
+      else if (qStr === 'Q3' || qStr === 'Q4') base = 7.5;
+      else base = 10;
+    } else if (idxStr.includes('scopus')) {
+      if (idxStr.includes('q1') || qStr === 'Q1') base = 10;
       else base = 5;
-    } else if (j.indexing === 'Scopus') {
-      base = 5;
     } else {
       base = 2;
     }
 
     let score = base;
-    if (j.authorPosition !== 'First' && j.authorPosition !== 'Corresponding' && j.authorPosition !== 'Supervisor') {
+    const ap = j.authorPosition || 'First';
+    if (ap !== 'First' && ap !== 'Corresponding' && ap !== 'Supervisor') {
       score = base / Math.max(1, j.numberOfAuthors || 1);
     }
     j.calculatedScore = Number(score.toFixed(2));
@@ -158,7 +241,7 @@ export function calculateCategory3(cat3?: CategoryIIIScores) {
   phdScore = Math.min(15, phdScore);
 
   // Research Awards — only count rows with an award title
-  const filledAwards = (cat3.researchAwardsTable || []).filter(a => a?.awardTitle?.trim()?.length > 0);
+  const filledAwards = (cat3.researchAwardsTable || []).filter((a) => a?.awardTitle?.trim()?.length > 0);
   const awardsScore = Math.min(5, filledAwards.length * 5);
 
   // Funded Projects — only count rows with a project title
@@ -190,30 +273,77 @@ export function calculateCategory3(cat3?: CategoryIIIScores) {
   });
   useCaseScore = Math.min(25, useCaseScore);
 
-  const selfTotal = Math.min(
-    190,
-    journalScore + citationScore + q1CitationScore + consultancyScore + patentScore + phdScore + awardsScore + fundedScore + useCaseScore
+  const selfTotal = Number(
+    Math.min(
+      cap,
+      journalScore +
+        citationScore +
+        q1CitationScore +
+        consultancyScore +
+        patentScore +
+        phdScore +
+        awardsScore +
+        fundedScore +
+        useCaseScore
+    ).toFixed(1)
   );
 
-  return { selfTotal, hodTotal: cat3.totalHodScore || selfTotal };
+  const hodTotalRaw =
+    typeof cat3.totalHodScore === 'number' && cat3.totalHodScore > 0 ? cat3.totalHodScore : selfTotal;
+
+  return { selfTotal, hodTotal: Number(Math.min(cap, hodTotalRaw).toFixed(1)) };
 }
 
 /**
- * Calculates grade based on designation and total score (out of 350).
+ * Calculates grade based on normalized designation tier and total score using the universal GradingConfig.
  */
-export function calculateGrade(designation: Designation, totalScore: number): GradeType {
-  if (designation === 'Professor') {
-    if (totalScore > 275) return 'Grade A';
-    if (totalScore >= 210) return 'Grade B';
-    return 'Grade C';
-  } else if (designation === 'Associate Professor') {
-    if (totalScore > 255) return 'Grade A';
-    if (totalScore >= 190) return 'Grade B';
-    return 'Grade C';
-  } else {
-    // Assistant Professor
-    if (totalScore > 240) return 'Grade A';
-    if (totalScore >= 175) return 'Grade B';
-    return 'Grade C';
-  }
+export function calculateGrade(
+  designation: Designation | string,
+  totalScore: number,
+  config: GradingConfig = DEFAULT_GRADING_CONFIG
+): GradeType {
+  const { gradeAMinExclusive, gradeBMin } = getTierThresholds(designation, config);
+  if (totalScore > gradeAMinExclusive) return 'Grade A';
+  if (totalScore >= gradeBMin) return 'Grade B';
+  return 'Grade C';
+}
+
+/**
+ * Single Authoritative Evaluation Engine used across Faculty, HOD, HOI, Chairman dashboards & Backend APIs.
+ * Guarantees that any appraisal produces the exact same score breakdown and Grade regardless of role/view.
+ */
+export function evaluateAppraisal(
+  record: AppraisalRecord,
+  config: GradingConfig = DEFAULT_GRADING_CONFIG
+) {
+  const totalCap = config?.categoryMaxScores?.total ?? 350;
+  const c1 = calculateCategory1(record?.cat1, config);
+  const c2 = calculateCategory2(record?.cat2, config);
+  const c3 = calculateCategory3(record?.cat3, config);
+
+  const selfScoreTotal = Number(Math.min(totalCap, c1.selfTotal + c2.selfTotal + c3.selfTotal).toFixed(1));
+  const hodScoreTotal = Number(Math.min(totalCap, c1.hodTotal + c2.hodTotal + c3.hodTotal).toFixed(1));
+
+  const isHodReviewed =
+    record?.status === 'HOD_APPROVED' ||
+    record?.status === 'HOI_APPROVED' ||
+    record?.status === 'LOCKED';
+
+  const effectiveScore = isHodReviewed ? hodScoreTotal : selfScoreTotal;
+  const grade = calculateGrade(record?.designation, effectiveScore, config);
+  const thresholds = getTierThresholds(record?.designation, config);
+
+  return {
+    cat1Self: c1.selfTotal,
+    cat1Hod: c1.hodTotal,
+    cat2Self: c2.selfTotal,
+    cat2Hod: c2.hodTotal,
+    cat3Self: c3.selfTotal,
+    cat3Hod: c3.hodTotal,
+    selfScoreTotal,
+    hodScoreTotal,
+    effectiveScore,
+    grade,
+    thresholds,
+  };
 }

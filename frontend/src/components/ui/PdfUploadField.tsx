@@ -18,7 +18,7 @@ export const PdfUploadField: React.FC<PdfUploadFieldProps> = ({
   facultyId = 'faculty',
   criterionKey = 'proof',
   disabled = false,
-  label = 'Document Proof (PDF ≤ 5MB)',
+  label = 'Document Proof (PDF ≤ 1MB)',
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isUploading, setIsUploading] = useState(false);
@@ -39,10 +39,14 @@ export const PdfUploadField: React.FC<PdfUploadFieldProps> = ({
       return;
     }
 
-    // Validate 5MB limit
-    const MAX_SIZE = 5 * 1024 * 1024;
+    // Validate 1MB limit
+    const MAX_SIZE = 1 * 1024 * 1024;
     if (file.size > MAX_SIZE) {
-      setErrorMsg(`File exceeds 5MB limit (${(file.size / (1024 * 1024)).toFixed(1)}MB).`);
+      const msg = `File exceeds 1MB limit (${(file.size / (1024 * 1024)).toFixed(2)}MB). Please upload a PDF under 1MB.`;
+      setErrorMsg(msg);
+      if (typeof window !== 'undefined') {
+        window.alert(msg);
+      }
       if (fileInputRef.current) fileInputRef.current.value = '';
       return;
     }
@@ -111,7 +115,7 @@ export const PdfUploadField: React.FC<PdfUploadFieldProps> = ({
               ? 'bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100/70'
               : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50 hover:border-blue-400'
           } disabled:opacity-50 disabled:cursor-not-allowed`}
-          title="Upload PDF Proof (Max 5MB)"
+          title="Upload PDF Proof (Max 1MB)"
         >
           {isUploading ? (
             <>

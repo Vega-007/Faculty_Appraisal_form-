@@ -1,8 +1,9 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
-import { UserRole, MockUser } from '@/types/appraisal';
+import { UserRole, MockUser, AppraisalRecord } from '@/types/appraisal';
 import { MOCK_USERS } from '@/lib/initialData';
+import { INITIAL_APPRAISALS } from '@/lib/mockSeedData';
 import {
   Eye,
   EyeOff,
@@ -18,9 +19,10 @@ import { typography, cardTokens } from '@/lib/design-tokens';
 
 interface LoginPageProps {
   onLogin: (user: MockUser) => void;
+  appraisals?: AppraisalRecord[];
 }
 
-export const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
+export const LoginPage: React.FC<LoginPageProps> = ({ onLogin, appraisals }) => {
   const [selectedRole, setSelectedRole] = useState<UserRole>('TEACHER');
   const [selectedUserEmpId, setSelectedUserEmpId] = useState<string>('T1037');
 
@@ -206,11 +208,39 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                   className="w-full text-xs font-medium text-slate-800 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 appearance-none outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer shadow-2xs"
                 >
                   {selectedRole === 'TEACHER'
-                    ? availableFaculty.map((f) => (
-                        <option key={f.empId} value={f.empId}>
-                          {f.name} ({f.empId}) — {f.department}
-                        </option>
-                      ))
+                    ? (() => {
+                        const source = appraisals && appraisals.length > 0 ? appraisals : INITIAL_APPRAISALS;
+                        const pending = availableFaculty.filter((f) => {
+                          const rec = source.find((a) => a.empId === f.empId);
+                          return !rec || rec.status === 'DRAFT';
+                        });
+                        const submitted = availableFaculty.filter((f) => {
+                          const rec = source.find((a) => a.empId === f.empId);
+                          return rec && rec.status !== 'DRAFT';
+                        });
+                        return (
+                          <>
+                            {pending.length > 0 && (
+                              <optgroup label={`★ Pending Submission (${pending.length})`}>
+                                {pending.map((f) => (
+                                  <option key={f.empId} value={f.empId}>
+                                    ★ {f.name} ({f.empId}) — {f.department}
+                                  </option>
+                                ))}
+                              </optgroup>
+                            )}
+                            {submitted.length > 0 && (
+                              <optgroup label={`✓ Submitted / Approved (${submitted.length})`}>
+                                {submitted.map((f) => (
+                                  <option key={f.empId} value={f.empId}>
+                                    {f.name} ({f.empId}) — {f.department}
+                                  </option>
+                                ))}
+                              </optgroup>
+                            )}
+                          </>
+                        );
+                      })()
                     : availableHods.map((h) => (
                         <option key={h.empId} value={h.empId}>
                           {h.name} ({h.empId}) — {h.department}
@@ -237,6 +267,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                 <span className="text-slate-400 block text-[11px]">Department:</span>
                 <span className="font-medium text-slate-800 truncate block">{currentUser.department}</span>
               </div>
+            </div>
+            <div className="flex items-center justify-between text-xs pt-0.5">
+              <span className="text-slate-400 text-[11px]">Designation:</span>
+              <span className="font-semibold text-slate-700 truncate max-w-[240px]">
+                {currentUser.role === 'HOI' ? 'HOI' : currentUser.designation}
+              </span>
             </div>
             {currentUser.reportingHodName && (
               <div className="bg-blue-50 border border-blue-200/80 rounded-lg px-2.5 py-1 flex items-center justify-between text-xs mt-1">

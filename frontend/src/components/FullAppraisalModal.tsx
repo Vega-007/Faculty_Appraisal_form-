@@ -1,8 +1,9 @@
 'use client';
 
 import React from 'react';
-import { AppraisalRecord } from '@/types/appraisal';
+import { AppraisalRecord, GradingConfig } from '@/types/appraisal';
 import { TeacherView } from '@/components/roles/TeacherView';
+import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from '@/lib/scoring';
 import { X, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { GradeBadge } from '@/components/ui/GradeBadge';
@@ -13,9 +14,16 @@ interface FullAppraisalModalProps {
   record: AppraisalRecord;
   onClose: () => void;
   autoPrint?: boolean;
+  gradingConfig?: GradingConfig;
 }
 
-export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({ record, onClose, autoPrint = false }) => {
+export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({
+  record,
+  onClose,
+  autoPrint = false,
+  gradingConfig = DEFAULT_GRADING_CONFIG,
+}) => {
+  const authoritativeGrade = evaluateAppraisal(record, gradingConfig).grade;
   const handlePrint = () => {
     window.print();
   };
@@ -45,7 +53,7 @@ export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({ record, 
                 <span className="px-2 py-0.5 rounded-full text-xs font-mono font-medium bg-slate-100 text-slate-700 border border-slate-200">
                   {record.empId}
                 </span>
-                <GradeBadge grade={record.grade} size="sm" />
+                <GradeBadge grade={authoritativeGrade} size="sm" />
                 <StatusPill status={record.status} size="sm" />
               </div>
               <p className={typography.caption}>
@@ -79,6 +87,7 @@ export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({ record, 
             appraisal={record}
             isWindowOpen={true}
             readOnly={true}
+            gradingConfig={gradingConfig}
           />
         </div>
 

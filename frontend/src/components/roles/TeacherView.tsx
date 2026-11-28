@@ -41,10 +41,15 @@ import {
   LastYearComplianceEntry,
   RevisionFlagItem,
   GradeType,
+  GradingConfig,
 } from '@/types/appraisal';
 import { SEED_APPRAISALS } from '@/lib/mockSeedData';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
-import { calculateCategory1, calculateCategory2, calculateCategory3, calculateGrade } from '@/lib/scoring';
+import {
+  DEFAULT_GRADING_CONFIG,
+  evaluateAppraisal,
+  getTierThresholds,
+} from '@/lib/scoring';
 import { PdfUploadField } from '@/components/ui/PdfUploadField';
 import {
   Lock,
@@ -1131,7 +1136,7 @@ function CriteriaRow({
           disabled={disabled}
           facultyId={id}
           criterionKey={number}
-          label="Document Proof (PDF ≤ 5MB)"
+          label="Document Proof (PDF ≤ 1MB)"
         />
       </div>
 
@@ -1264,6 +1269,8 @@ interface TeacherViewProps {
   onUpdateAppraisal?: (updated: AppraisalRecord) => void;
   isWindowOpen?: boolean;
   readOnly?: boolean;
+  gradingConfig?: GradingConfig;
+  allAppraisals?: AppraisalRecord[];
 }
 
 export const TeacherView: React.FC<TeacherViewProps> = ({
@@ -1271,6 +1278,8 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
   onUpdateAppraisal,
   isWindowOpen = true,
   readOnly = false,
+  gradingConfig = DEFAULT_GRADING_CONFIG,
+  allAppraisals,
 }) => {
   const normalizeAppraisal = (app: AppraisalRecord): AppraisalRecord => {
     if (!app) return {} as any;
@@ -1383,13 +1392,20 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
 
   const handleOpenGuide = (key: string) => setGuideKey(key);
 
-  const cat1Self = calculateCategory1(data.cat1).selfTotal;
-  const cat2Self = calculateCategory2(data.cat2).selfTotal;
-  const cat3Self = calculateCategory3(data.cat3).selfTotal;
-  const totalSelfScore = Number((cat1Self + cat2Self + cat3Self).toFixed(1));
+  const liveEval = evaluateAppraisal(data, gradingConfig);
+  const cat1Self = liveEval.cat1Self;
+  const cat2Self = liveEval.cat2Self;
+  const cat3Self = liveEval.cat3Self;
+  const totalSelfScore = liveEval.selfScoreTotal;
+  const displayedScore =
+    data.status === 'HOD_APPROVED' || data.status === 'HOI_APPROVED' || data.status === 'LOCKED'
+      ? liveEval.hodScoreTotal
+      : totalSelfScore;
+  const activeGrade = liveEval.grade;
+  const activeTier = getTierThresholds(data.designation, gradingConfig);
 
   const isAccessDisabled = data.appraisalAccessEnabled === false;
-  const isReadOnly = readOnly || !isWindowOpen || data.status === 'LOCKED' || data.status === 'HOD_APPROVED' || isAccessDisabled;
+  const isReadOnly = readOnly || !isWindowOpen || data.status === 'SUBMITTED' || data.status === 'LOCKED' || data.status === 'HOD_APPROVED' || data.status === 'HOI_APPROVED' || isAccessDisabled;
 
   const showToast = (msg: string, type: 'success' | 'error' = 'success') => {
     setToast({ msg, type });
@@ -1397,13 +1413,43 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
   };
 
   const recalcAndSave = (record: AppraisalRecord, newStatus?: typeof data.status) => {
-    const c1 = calculateCategory1(record.cat1).selfTotal;
-    const c2 = calculateCategory2(record.cat2).selfTotal;
-    const c3 = calculateCategory3(record.cat3).selfTotal;
+    const nextStatus = newStatus ?? record.status;
+    const draftRec = { ...record, status: nextStatus };
+    // While faculty is drafting/submitting, sync unverified HOD mirrors to self scores so all dashboards reflect latest submission
+    const syncedCat1: any = { ...(draftRec.cat1 || {}) };
+    Object.keys(syncedCat1).forEach((k) => {
+      if (syncedCat1[k] && typeof syncedCat1[k] === 'object' && 'selfScore' in syncedCat1[k]) {
+        syncedCat1[k] = { ...syncedCat1[k], hodScore: syncedCat1[k].selfScore };
+      }
+    });
+    const syncedCat2: any = { ...(draftRec.cat2 || {}) };
+    Object.keys(syncedCat2).forEach((k) => {
+      if (syncedCat2[k] && typeof syncedCat2[k] === 'object' && 'selfScore' in syncedCat2[k]) {
+        syncedCat2[k] = { ...syncedCat2[k], hodScore: syncedCat2[k].selfScore };
+      }
+    });
+    const evalPre = evaluateAppraisal(
+      { ...draftRec, cat1: syncedCat1, cat2: syncedCat2, cat3: { ...draftRec.cat3, totalHodScore: 0 } },
+      gradingConfig
+    );
+    syncedCat1.totalSelfScore = evalPre.cat1Self;
+    syncedCat1.totalHodScore = evalPre.cat1Self;
+    syncedCat2.totalSelfScore = evalPre.cat2Self;
+    syncedCat2.totalHodScore = evalPre.cat2Self;
+    const syncedCat3 = {
+      ...draftRec.cat3,
+      totalSelfScore: evalPre.cat3Self,
+      totalHodScore: evalPre.cat3Self,
+    };
     const updated: AppraisalRecord = {
-      ...record,
-      selfScoreTotal: Number((c1 + c2 + c3).toFixed(1)),
-      status: newStatus ?? record.status,
+      ...draftRec,
+      cat1: syncedCat1,
+      cat2: syncedCat2,
+      cat3: syncedCat3,
+      selfScoreTotal: evalPre.selfScoreTotal,
+      hodScoreTotal: evalPre.selfScoreTotal,
+      hoiScoreTotal: evalPre.selfScoreTotal,
+      grade: evalPre.grade,
       updatedAt: new Date().toISOString(),
     };
     setData(updated);
@@ -1793,6 +1839,9 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
               </Field>
               <Field label="7. Present Designation" hint="Current official academic rank">
                 <select value={data.designation} onChange={(e) => setData((d) => ({ ...d, designation: e.target.value as any }))} disabled={isReadOnly} className="w-full text-sm text-slate-800 border border-slate-200 rounded-md px-3 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  {!['Assistant Professor', 'Associate Professor', 'Professor'].includes(data.designation) && data.designation && (
+                    <option value={data.designation}>{data.designation}</option>
+                  )}
                   <option value="Assistant Professor">Assistant Professor</option>
                   <option value="Associate Professor">Associate Professor</option>
                   <option value="Professor">Professor</option>
@@ -2399,16 +2448,23 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
               <h3 className="text-sm font-bold tracking-wide uppercase">Faculty Performance Form 2025 — Grand Performance Summary</h3>
               <p className="text-xs text-slate-300 mt-0.5">Faculty Name: {data.facultyName} ({data.empId}) &bull; Dept: {data.department}</p>
             </div>
-            <button
-              onClick={() => setSelectedGradeModal(calculateGrade(data.designation, totalSelfScore))}
-              title="Click to view detailed Grade report & print"
-              className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 rounded-lg text-xs transition-all cursor-pointer hover:scale-105"
-            >
-              <span className="text-slate-400 font-medium">Assessment Grade:</span>
-              <span className="font-extrabold text-amber-400 text-sm">
-                {calculateGrade(data.designation, totalSelfScore)}
-              </span>
-            </button>
+            <div className="flex items-center gap-2">
+              {data.customFields?.isDemoData && (
+                <span className="px-2.5 py-1 rounded-md bg-amber-500/20 text-amber-300 border border-amber-400/40 text-[11px] font-bold tracking-wide">
+                  DEMO / MOCK DATA
+                </span>
+              )}
+              <button
+                onClick={() => setSelectedGradeModal(activeGrade)}
+                title="Click to view detailed Grade report & print"
+                className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 rounded-lg text-xs transition-all cursor-pointer hover:scale-105"
+              >
+                <span className="text-slate-400 font-medium">Assessment Grade:</span>
+                <span className="font-extrabold text-amber-400 text-sm">
+                  {activeGrade}
+                </span>
+              </button>
+            </div>
           </div>
 
           <div className="overflow-x-auto p-6">
@@ -2458,24 +2514,45 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
             </table>
           </div>
 
-          {/* Official Excel Grading Scale Box */}
+          {/* Official Universal Grading Scale Box */}
           <div className="px-6 pb-6 pt-2">
-            <div className="border border-slate-200 rounded-lg bg-slate-50 p-4 space-y-2">
-              <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wide">Official Faculty Performance Form 2025 Grade Qualification Parameters</h4>
+            <div className="border border-slate-200 rounded-lg bg-slate-50 p-4 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wide">
+                  Official SRMIST Universal Grade Qualification Parameters ({activeTier.tier} Tier Active)
+                </h4>
+                <span className="text-[11px] font-semibold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-full">
+                  Max {gradingConfig.categoryMaxScores.total} Pts (Cat I: {gradingConfig.categoryMaxScores.cat1} &bull; Cat II: {gradingConfig.categoryMaxScores.cat2} &bull; Cat III: {gradingConfig.categoryMaxScores.cat3})
+                </span>
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-                <div className={`p-3 rounded-xl border ${totalSelfScore >= 245 ? 'bg-emerald-50 border-emerald-200 text-emerald-900 font-bold shadow-2xs' : 'bg-white border-slate-200 text-slate-600'}`}>
-                  <p className="font-bold text-sm text-emerald-800">Grade A (&ge; 245 Pts)</p>
-                  <p className="text-[11px] font-normal mt-0.5 text-emerald-700">&ge; 70% Overall Score — Outstanding Performance</p>
+                <div className={`p-3 rounded-xl border ${activeGrade === 'Grade A' ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold shadow-2xs ring-2 ring-emerald-500/20' : 'bg-white border-slate-200 text-slate-600'}`}>
+                  <p className="font-bold text-sm text-emerald-800">Grade A ({activeTier.gradeALabel})</p>
+                  <p className="text-[11px] font-normal mt-0.5 text-emerald-700">Outstanding Performance ({activeTier.tier})</p>
                 </div>
-                <div className={`p-3 rounded-xl border ${totalSelfScore >= 175 && totalSelfScore < 245 ? 'bg-amber-50 border-amber-200 text-amber-900 font-bold shadow-2xs' : 'bg-white border-slate-200 text-slate-600'}`}>
-                  <p className="font-bold text-sm text-amber-800">Grade B (175 – 244 Pts)</p>
-                  <p className="text-[11px] font-normal mt-0.5 text-amber-700">50% – 69.9% Overall Score — Good / Satisfactory</p>
+                <div className={`p-3 rounded-xl border ${activeGrade === 'Grade B' ? 'bg-amber-50 border-amber-300 text-amber-900 font-bold shadow-2xs ring-2 ring-amber-500/20' : 'bg-white border-slate-200 text-slate-600'}`}>
+                  <p className="font-bold text-sm text-amber-800">Grade B ({activeTier.gradeBLabel})</p>
+                  <p className="text-[11px] font-normal mt-0.5 text-amber-700">Commendable / Satisfactory ({activeTier.tier})</p>
                 </div>
-                <div className={`p-3 rounded-xl border ${totalSelfScore < 175 ? 'bg-rose-50 border-rose-200 text-rose-900 font-bold shadow-2xs' : 'bg-white border-slate-200 text-slate-600'}`}>
-                  <p className="font-bold text-sm text-rose-800">Grade C (&lt; 175 Pts)</p>
-                  <p className="text-[11px] font-normal mt-0.5 text-rose-700">&lt; 50% Overall Score — Needs Improvement / Revision</p>
+                <div className={`p-3 rounded-xl border ${activeGrade === 'Grade C' ? 'bg-rose-50 border-rose-300 text-rose-900 font-bold shadow-2xs ring-2 ring-rose-500/20' : 'bg-white border-slate-200 text-slate-600'}`}>
+                  <p className="font-bold text-sm text-rose-800">Grade C ({activeTier.gradeCLabel})</p>
+                  <p className="text-[11px] font-normal mt-0.5 text-rose-700">Needs Improvement / Revision ({activeTier.tier})</p>
                 </div>
               </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-[11px] text-slate-500">
+                <div className="bg-white border border-slate-200/80 rounded-lg px-2.5 py-1.5">
+                  <strong className="text-slate-700">Professor / HOD:</strong> A &gt; {gradingConfig.designationThresholds.Professor.gradeAMinExclusive} &bull; B {gradingConfig.designationThresholds.Professor.gradeBMin}–{gradingConfig.designationThresholds.Professor.gradeAMinExclusive} &bull; C &lt; {gradingConfig.designationThresholds.Professor.gradeBMin}
+                </div>
+                <div className="bg-white border border-slate-200/80 rounded-lg px-2.5 py-1.5">
+                  <strong className="text-slate-700">Associate Prof:</strong> A &gt; {gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} &bull; B {gradingConfig.designationThresholds['Associate Professor'].gradeBMin}–{gradingConfig.designationThresholds['Associate Professor'].gradeAMinExclusive} &bull; C &lt; {gradingConfig.designationThresholds['Associate Professor'].gradeBMin}
+                </div>
+                <div className="bg-white border border-slate-200/80 rounded-lg px-2.5 py-1.5">
+                  <strong className="text-slate-700">Assistant Prof:</strong> A &gt; {gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive} &bull; B {gradingConfig.designationThresholds['Assistant Professor'].gradeBMin}–{gradingConfig.designationThresholds['Assistant Professor'].gradeAMinExclusive} &bull; C &lt; {gradingConfig.designationThresholds['Assistant Professor'].gradeBMin}
+                </div>
+              </div>
+              <p className="text-[11px] text-slate-500">
+                Evaluated Score Applied for Current Status ({data.status}): <strong className="text-slate-800">{displayedScore} / {gradingConfig.categoryMaxScores.total}</strong> &rarr; <strong className="text-slate-900">{activeGrade}</strong>
+              </p>
             </div>
           </div>
         </div>
@@ -2603,7 +2680,8 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
       {selectedGradeModal && (
         <GradeDetailModal
           grade={selectedGradeModal}
-          appraisals={SEED_APPRAISALS}
+          appraisals={allAppraisals || SEED_APPRAISALS}
+          gradingConfig={gradingConfig}
           onClose={() => setSelectedGradeModal(null)}
         />
       )}

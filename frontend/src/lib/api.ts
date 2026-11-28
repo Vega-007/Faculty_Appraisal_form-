@@ -1,5 +1,6 @@
 import { supabase, isSupabaseConfigured } from './supabaseClient';
-import { AppraisalRecord, MonthlyWindow, AuditLog, MockUser } from '@/types/appraisal';
+import { AppraisalRecord, MonthlyWindow, AuditLog, MockUser, GradingConfig } from '@/types/appraisal';
+import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from './scoring';
 import {
   MOCK_USERS,
   initialWindows,
@@ -154,19 +155,142 @@ export async function fetchAppraisalsApi(): Promise<AppraisalRecord[]> {
   return Array.from(appraisalMap.values());
 }
 
-export async function saveAppraisalApi(record: AppraisalRecord): Promise<void> {
+export async function fetchGradingConfigApi(): Promise<GradingConfig> {
+  if (typeof window !== 'undefined') {
+    try {
+      const res = await fetch('/api/grading-config', { cache: 'no-store' });
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.config) return data.config as GradingConfig;
+      }
+    } catch (e) {
+      console.warn('Failed to fetch grading config from API:', e);
+    }
+  }
+  return DEFAULT_GRADING_CONFIG;
+}
+
+export async function updateGradingConfigApi(
+  config: GradingConfig,
+  updatedBy: string = 'Chairman'
+): Promise<{ success: boolean; config?: GradingConfig; recalculatedCount?: number; error?: string }> {
+  try {
+    const res = await fetch('/api/grading-config', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ config, updatedBy }),
+    });
+    const data = await res.json();
+    return data;
+  } catch (e: any) {
+    return { success: false, error: e?.message || 'Failed to update grading config' };
+  }
+}
+
+export interface BulkSignoffResult {
+  success: boolean;
+  totalFound?: number;
+  succeededCount: number;
+  failedCount: number;
+  skippedCount?: number;
+  succeededIds: string[];
+  failedItems: { id: string; empId: string; facultyName: string; reason: string }[];
+  skippedItems?: { id: string; empId: string; facultyName: string; reason: string }[];
+  updatedRecords?: AppraisalRecord[];
+  signedOffAt?: string;
+  signedOffBy?: string;
+  error?: string;
+}
+
+export async function bulkSignOffHoiApi(params: {
+  hoiEmpId: string;
+  hoiName: string;
+  hoiRemarks?: string;
+  recordIds?: string[];
+  institution?: string;
+  monthYear?: string;
+}): Promise<BulkSignoffResult> {
+  try {
+    const res = await fetch('/api/hoi/bulk-signoff', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(params),
+    });
+    const data = await res.json();
+    return {
+      success: Boolean(data.success),
+      totalFound: data.totalFound ?? 0,
+      succeededCount: data.succeededCount ?? 0,
+      failedCount: data.failedCount ?? 0,
+      skippedCount: data.skippedCount ?? 0,
+      succeededIds: data.succeededIds || [],
+      failedItems: data.failedItems || [],
+      skippedItems: data.skippedItems || [],
+      updatedRecords: data.updatedRecords || [],
+      signedOffAt: data.signedOffAt,
+      signedOffBy: data.signedOffBy,
+      error: data.error,
+    };
+  } catch (e: any) {
+    return {
+      success: false,
+      succeededCount: 0,
+      failedCount: 0,
+      succeededIds: [],
+      failedItems: [],
+      error: e?.message || 'Network error during bulk sign-off',
+    };
+  }
+}
+
+export async function saveAppraisalApi(record: AppraisalRecord, config: GradingConfig = DEFAULT_GRADING_CONFIG): Promise<AppraisalRecord> {
+  const evalRes = evaluateAppraisal(record, config);
+  const authoritative: AppraisalRecord = {
+    ...record,
+    cat1: { ...record.cat1, totalSelfScore: evalRes.cat1Self, totalHodScore: evalRes.cat1Hod },
+    cat2: { ...record.cat2, totalSelfScore: evalRes.cat2Self, totalHodScore: evalRes.cat2Hod },
+    cat3: { ...record.cat3, totalSelfScore: evalRes.cat3Self, totalHodScore: evalRes.cat3Hod },
+    selfScoreTotal: evalRes.selfScoreTotal,
+    hodScoreTotal: evalRes.hodScoreTotal,
+    hoiScoreTotal: record.status === 'HOI_APPROVED' ? evalRes.hodScoreTotal : (record.hoiScoreTotal ?? evalRes.hodScoreTotal),
+    grade: evalRes.grade,
+  };
+
+  if (typeof window !== 'undefined') {
+    try {
+      const res = await fetch('/api/appraisals/save', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ record: authoritative }),
+      });
+      if (res.ok) {
+        const payload = await res.json();
+        if (payload?.record) {
+          return payload.record as AppraisalRecord;
+        }
+      }
+    } catch (e) {
+      console.warn('Backend /api/appraisals/save unreachable, falling back to direct Supabase:', e);
+    }
+  }
+
   if (isSupabaseConfigured && supabase) {
     try {
-      // 1. Ensure Profile exists in Supabase
+      const knownUser = MOCK_USERS.find(
+        (u) => u.empId.toUpperCase() === authoritative.empId.toUpperCase()
+      );
+      const trueRole = knownUser?.role || 'TEACHER';
+
+      // 1. Ensure Profile exists in Supabase without overwriting HOD role
       const { error: pErr } = await supabase.from('profiles').upsert(
         {
-          emp_id: record.empId,
-          name: record.facultyName,
-          role: 'TEACHER',
-          department: record.department,
-          institution: record.institution || 'SRM IST',
-          campus: record.campus || 'SRM Ramapuram Campus',
-          designation: record.designation,
+          emp_id: authoritative.empId,
+          name: authoritative.facultyName,
+          role: trueRole,
+          department: authoritative.department,
+          institution: authoritative.institution || 'SRM Institute of Science & Technology (SRMIST)',
+          campus: authoritative.campus || 'SRM Ramapuram Campus',
+          designation: authoritative.designation,
         },
         { onConflict: 'emp_id' }
       );
@@ -175,7 +299,7 @@ export async function saveAppraisalApi(record: AppraisalRecord): Promise<void> {
       // 2. Ensure Monthly Window exists in Supabase
       const { error: wErr } = await supabase.from('monthly_windows').upsert(
         {
-          month_year: record.monthYear,
+          month_year: authoritative.monthYear,
           is_open: true,
         },
         { onConflict: 'month_year' }
@@ -183,17 +307,19 @@ export async function saveAppraisalApi(record: AppraisalRecord): Promise<void> {
       if (wErr) console.error('Error upserting window in Supabase:', wErr);
 
       // 3. Save Appraisal Record
-      const dbPayload = appraisalToDbRecord(record);
+      const dbPayload = appraisalToDbRecord(authoritative);
       const { error: aErr } = await supabase.from('appraisals').upsert(dbPayload, { onConflict: 'id' });
       if (aErr) {
         console.error('Error saving appraisal to Supabase:', aErr);
       } else {
-        console.log(`✅ Successfully saved appraisal [${record.id}] to Supabase!`);
+        console.log(`✅ Successfully saved appraisal [${authoritative.id}] to Supabase!`);
       }
     } catch (e) {
       console.error('Supabase appraisal save exception:', e);
     }
   }
+
+  return authoritative;
 }
 
 /* ─── 4. AUDIT LOGS ───────────────────────────────────────── */
@@ -203,6 +329,7 @@ export async function fetchAuditLogsApi(): Promise<AuditLog[]> {
       const { data, error } = await supabase
         .from('audit_logs')
         .select('*')
+        .neq('id', 'SYSTEM_GRADING_CONFIG')
         .order('timestamp', { ascending: false });
 
       if (!error && data) {
@@ -336,23 +463,23 @@ function dbRecordToAppraisal(db: any): AppraisalRecord {
     cat3: mergedCat3,
     duties: mergedDuties,
     undertaking: mergedUndertaking,
-    selfScoreTotal: Number(db.self_score_total || mergedCat1.totalSelfScore + mergedCat2.totalSelfScore + mergedCat3.totalSelfScore || 268),
-    hodScoreTotal: Number(db.hod_score_total || mergedCat1.totalHodScore + mergedCat2.totalHodScore + mergedCat3.totalHodScore || 268),
-    hoiScoreTotal: Number(db.hoi_score_total || db.hod_score_total || 268),
-    grade: db.grade || 'Grade A',
-    hodRemarks: db.hod_remarks || 'Verified all academic and research metrics.',
-    hoiRemarks: db.hoi_remarks || 'Approved for Grade A performance.',
+    selfScoreTotal: Number(db.self_score_total ?? (mergedCat1.totalSelfScore + mergedCat2.totalSelfScore + mergedCat3.totalSelfScore)),
+    hodScoreTotal: Number(db.hod_score_total ?? (mergedCat1.totalHodScore + mergedCat2.totalHodScore + mergedCat3.totalHodScore)),
+    hoiScoreTotal: Number(db.hoi_score_total ?? db.hod_score_total ?? 0),
+    grade: db.grade || 'Grade C',
+    hodRemarks: db.hod_remarks || '',
+    hoiRemarks: db.hoi_remarks || '',
     revisionFlags: db.revision_flags || [],
     revisionRemarks: db.revision_remarks || '',
     revisionHistory: (db.custom_fields && db.custom_fields._revisionHistory) ? db.custom_fields._revisionHistory : [],
     appraisalAccessEnabled: db.appraisal_access_enabled !== undefined ? db.appraisal_access_enabled : true,
-    customFields: db.custom_fields || { naac_score: 92, nirf_weightage: 18, scopus_h_index: 8 },
+    customFields: db.custom_fields || {},
     updatedAt: db.updated_at,
   };
 }
 
 function appraisalToDbRecord(rec: AppraisalRecord): any {
-  const safeDesignation = (rec.designation && rec.designation.includes('HOD')) ? 'Professor' : (rec.designation || 'Assistant Professor');
+  const safeDesignation = rec.designation || 'Assistant Professor';
 
   return {
     id: rec.id,

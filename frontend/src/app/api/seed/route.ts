@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import { SEED_APPRAISALS } from '@/lib/initialData';
 import { saveAppraisalApi } from '@/lib/api';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET() {
   try {
     let successCount = 0;

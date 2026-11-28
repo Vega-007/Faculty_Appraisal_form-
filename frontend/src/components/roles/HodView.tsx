@@ -1,8 +1,15 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { AppraisalRecord, GradeType } from '@/types/appraisal';
-import { calculateCategory1, calculateCategory2, calculateCategory3, calculateGrade } from '@/lib/scoring';
+import { AppraisalRecord, GradeType, GradingConfig, MockUser } from '@/types/appraisal';
+import {
+  DEFAULT_GRADING_CONFIG,
+  calculateCategory1,
+  calculateCategory2,
+  calculateCategory3,
+  calculateGrade,
+  evaluateAppraisal,
+} from '@/lib/scoring';
 import {
   CheckCircle2,
   ExternalLink,
@@ -33,6 +40,10 @@ interface HodViewProps {
   appraisals?: AppraisalRecord[];
   onUpdateAppraisal: (updated: AppraisalRecord) => void;
   onRefreshData?: () => Promise<boolean>;
+  currentUser?: MockUser;
+  gradingConfig?: GradingConfig;
+  focusedRecordId?: string | null;
+  onClearFocusRecord?: () => void;
 }
 
 const ALL_CRITERIA_KEYS = [
@@ -67,7 +78,15 @@ const ALL_CRITERIA_KEYS = [
   'cat3.industryUseCases',
 ];
 
-export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppraisal, onRefreshData }) => {
+export const HodView: React.FC<HodViewProps> = ({
+  appraisals = [],
+  onUpdateAppraisal,
+  onRefreshData,
+  currentUser,
+  gradingConfig = DEFAULT_GRADING_CONFIG,
+  focusedRecordId,
+  onClearFocusRecord,
+}) => {
   // Filter & Search states
   const [gradeFilter, setGradeFilter] = useState<'ALL' | GradeType>('ALL');
   const [selectedGradeModal, setSelectedGradeModal] = useState<GradeType | null>(null);
@@ -101,6 +120,17 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
     }
   }, [selectedRecordId, selectedRecord]);
 
+  React.useEffect(() => {
+    if (focusedRecordId) {
+      const target = safeAppraisals.find((a) => a.id === focusedRecordId);
+      if (target) {
+        setSelectedRecordId(target.id);
+        setIsVerificationOpen(true);
+      }
+      if (onClearFocusRecord) onClearFocusRecord();
+    }
+  }, [focusedRecordId, safeAppraisals, onClearFocusRecord]);
+
   // Refresh handler
   const handleRefresh = async () => {
     if (isRefreshing) return;
@@ -126,14 +156,10 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
     setTimeout(() => setToast(null), 3500);
   };
 
-  // Grade calculate helper
+  // Grade calculate helper — always uses universal grading engine
   const getCalculatedGrade = (rec: AppraisalRecord): GradeType => {
     if (!rec) return 'Grade C';
-    if (rec.grade) return rec.grade as GradeType;
-    const c1 = calculateCategory1(rec.cat1 || ({} as any)).hodTotal;
-    const c2 = calculateCategory2(rec.cat2 || ({} as any)).hodTotal;
-    const c3 = calculateCategory3(rec.cat3 || ({} as any)).hodTotal;
-    return calculateGrade(rec.designation, c1 + c2 + c3);
+    return evaluateAppraisal(rec, gradingConfig).grade;
   };
 
   // Filtered appraisals list
@@ -205,26 +231,41 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
   };
 
   const updateHodScore = (category: 'cat1' | 'cat2', field: string, val: number) => {
-    if (!recordData) return;
-    setRecordData({
-      ...recordData,
-      [category]: {
-        ...recordData[category],
-        [field]: { ...(recordData[category] as any)[field], hodScore: val },
-      },
+    setRecordData((prev) => {
+      if (!prev) return prev;
+      const nextCat = {
+        ...prev[category],
+        [field]: { ...(prev[category] as any)[field], hodScore: val },
+      };
+      const nextRecord = { ...prev, [category]: nextCat };
+      const c1 = calculateCategory1(nextRecord.cat1, gradingConfig).hodTotal;
+      const c2 = calculateCategory2(nextRecord.cat2, gradingConfig).hodTotal;
+      const c3 = calculateCategory3(nextRecord.cat3, gradingConfig).hodTotal;
+      const newHodTotal = Number(Math.min(gradingConfig.categoryMaxScores.total, c1 + c2 + c3).toFixed(1));
+      return {
+        ...nextRecord,
+        cat1: { ...nextRecord.cat1, totalHodScore: c1 },
+        cat2: { ...nextRecord.cat2, totalHodScore: c2 },
+        cat3: { ...nextRecord.cat3, totalHodScore: c3 },
+        hodScoreTotal: newHodTotal,
+        grade: calculateGrade(nextRecord.designation, newHodTotal, gradingConfig),
+      };
     });
   };
 
   const handleApprove = () => {
     if (!recordData) return;
-    const c1 = calculateCategory1(recordData.cat1).hodTotal;
-    const c2 = calculateCategory2(recordData.cat2).hodTotal;
-    const c3 = calculateCategory3(recordData.cat3).hodTotal;
-    const totalHod = Number((c1 + c2 + c3).toFixed(1));
-    const grade = calculateGrade(recordData.designation, totalHod);
+    const c1 = calculateCategory1(recordData.cat1, gradingConfig).hodTotal;
+    const c2 = calculateCategory2(recordData.cat2, gradingConfig).hodTotal;
+    const c3 = calculateCategory3(recordData.cat3, gradingConfig).hodTotal;
+    const totalHod = Number(Math.min(gradingConfig.categoryMaxScores.total, c1 + c2 + c3).toFixed(1));
+    const grade = calculateGrade(recordData.designation, totalHod, gradingConfig);
 
     const updated: AppraisalRecord = {
       ...recordData,
+      cat1: { ...recordData.cat1, totalHodScore: c1 },
+      cat2: { ...recordData.cat2, totalHodScore: c2 },
+      cat3: { ...recordData.cat3, totalHodScore: c3 },
       hodScoreTotal: totalHod,
       grade,
       status: 'HOD_APPROVED',
@@ -252,7 +293,7 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
       id: `rev-${Date.now()}`,
       timestamp: nowIso,
       senderRole: 'HOD' as const,
-      senderName: 'HOD Reviewer',
+      senderName: currentUser?.name || 'HOD Reviewer',
       recipientRole: 'TEACHER' as const,
       remarks: remarks || 'HOD requested revisions on your appraisal.',
       flaggedCount: flaggedKeys.length,
@@ -300,8 +341,14 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
             <ClipboardCheck className="w-5 h-5" />
           </div>
           <div className="min-w-0">
-            <h1 className={typography.h1}>HOD Verification Console</h1>
-            <p className={typography.caption}>Verify scores, manage access, and audit department faculty appraisals.</p>
+            <h1 className={typography.h1}>
+              HOD Verification Console{currentUser?.department ? ` — ${currentUser.department}` : ''}
+            </h1>
+            <p className={typography.caption}>
+              {currentUser
+                ? `${currentUser.name} (${currentUser.designation}) · Verify scores, manage access, and audit department faculty appraisals.`
+                : 'Verify scores, manage access, and audit department faculty appraisals.'}
+            </p>
           </div>
         </div>
 
@@ -360,20 +407,24 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
           label="Total Faculty"
           value={totalCount}
           iconBg="bg-blue-50 text-blue-600 border border-blue-100"
-          onClick={() => setGradeFilter('ALL')}
-          className={gradeFilter === 'ALL' ? 'border-blue-400 ring-2 ring-blue-500/20 bg-blue-50/30' : ''}
+          onClick={() => { setGradeFilter('ALL'); setStatusFilter('ALL'); }}
+          className={gradeFilter === 'ALL' && statusFilter === 'ALL' ? 'border-blue-400 ring-2 ring-blue-500/20 bg-blue-50/30' : ''}
         />
         <StatCard
           icon={<FileCheck className="w-5 h-5 text-emerald-600" />}
           label="HOD Approved"
           value={approvedCount}
           iconBg="bg-emerald-50 text-emerald-600 border border-emerald-100"
+          onClick={() => setStatusFilter(statusFilter === 'HOD_APPROVED' ? 'ALL' : 'HOD_APPROVED')}
+          className={statusFilter === 'HOD_APPROVED' ? 'border-emerald-500 ring-2 ring-emerald-500/25 bg-emerald-50/50' : 'hover:border-emerald-300'}
         />
         <StatCard
           icon={<Clock className="w-5 h-5 text-blue-600" />}
           label="Pending Review"
           value={pendingReviewCount}
           iconBg="bg-blue-50 text-blue-600 border border-blue-100"
+          onClick={() => setStatusFilter(statusFilter === 'SUBMITTED' ? 'ALL' : 'SUBMITTED')}
+          className={statusFilter === 'SUBMITTED' ? 'border-blue-500 ring-2 ring-blue-500/25 bg-blue-50/50' : 'hover:border-blue-300'}
         />
         <StatCard
           icon={<Award className="w-5 h-5 text-emerald-600" />}
@@ -620,7 +671,7 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
                 <div>
                   <span className={typography.labelMicro}>Projected Grade</span>
                   <span className="mt-1 block">
-                    <GradeBadge grade={recordData.grade} size="sm" />
+                    <GradeBadge grade={calculateGrade(recordData.designation, recordData.hodScoreTotal, gradingConfig)} size="sm" />
                   </span>
                   <span className="text-[11px] text-slate-400 font-medium mt-0.5 block">Threshold evaluated</span>
                 </div>
@@ -806,16 +857,19 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
                                 max={190}
                                 placeholder="0"
                                 onChange={(e) => {
-                                  const newCat3Hod = Math.min(190, Number(e.target.value));
+                                  const maxC3 = gradingConfig.categoryMaxScores.cat3;
+                                  const newCat3Hod = Math.min(maxC3, Math.max(0, Number(e.target.value)));
                                   setRecordData((prev) => {
                                     if (!prev) return prev;
                                     const updatedCat3 = { ...prev.cat3, totalHodScore: newCat3Hod };
-                                    const newHodTotal = Math.min(prev.cat1.totalHodScore + prev.cat2.totalHodScore + newCat3Hod, 350);
+                                    const c1 = calculateCategory1(prev.cat1, gradingConfig).hodTotal;
+                                    const c2 = calculateCategory2(prev.cat2, gradingConfig).hodTotal;
+                                    const newHodTotal = Number(Math.min(gradingConfig.categoryMaxScores.total, c1 + c2 + newCat3Hod).toFixed(1));
                                     return {
                                       ...prev,
                                       cat3: updatedCat3,
                                       hodScoreTotal: newHodTotal,
-                                      grade: newHodTotal >= 310 ? 'Grade A' : newHodTotal >= 265 ? 'Grade B' : 'Grade C',
+                                      grade: calculateGrade(prev.designation, newHodTotal, gradingConfig),
                                     };
                                   });
                                 }}
@@ -934,6 +988,7 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
         <GradeDetailModal
           grade={selectedGradeModal}
           appraisals={appraisals}
+          gradingConfig={gradingConfig}
           onClose={() => setSelectedGradeModal(null)}
           onSelectRecord={(rec) => setViewFullModalRecord(rec)}
         />
@@ -943,6 +998,7 @@ export const HodView: React.FC<HodViewProps> = ({ appraisals = [], onUpdateAppra
       {viewFullModalRecord && (
         <FullAppraisalModal
           record={viewFullModalRecord}
+          gradingConfig={gradingConfig}
           onClose={() => setViewFullModalRecord(null)}
         />
       )}

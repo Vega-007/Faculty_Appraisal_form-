@@ -72,9 +72,14 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
     }
 
     if (user.role === 'HOD') {
-      // HOD sees revisions sent back from HOI to HOD, or faculty pending review
+      // HOD sees revisions sent back from HOI to HOD within their institution & department
       const revisionsFromHoi = appraisals.filter((a) => {
         if (a.department !== user.department) return false;
+        if (user.institution && a.institution && a.institution !== user.institution) {
+          const sameDental = a.institution.includes('Dental') && user.institution.includes('Dental');
+          const sameSrmist = a.institution.includes('SRMIST') && (user.institution.includes('SRMIST') || user.institution === 'SRM IST');
+          if (!sameDental && !sameSrmist) return false;
+        }
         const lastHist = a.revisionHistory?.[0];
         return lastHist && lastHist.recipientRole === 'HOD' && a.status === 'SUBMITTED';
       });
@@ -106,7 +111,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
   const roleLabel = (role: UserRole) => {
     if (role === 'TEACHER') return 'Faculty Member';
     if (role === 'HOD') return 'HOD Reviewer';
-    if (role === 'HOI') return 'Head of Institution';
+    if (role === 'HOI') return 'HOI';
     return 'Chairman';
   };
 

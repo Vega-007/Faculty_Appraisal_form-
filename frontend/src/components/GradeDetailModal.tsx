@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { AppraisalRecord, GradeType } from '@/types/appraisal';
+import { AppraisalRecord, GradeType, GradingConfig } from '@/types/appraisal';
+import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from '@/lib/scoring';
 import {
   X,
   Printer,
@@ -20,6 +21,7 @@ interface GradeDetailModalProps {
   appraisals: AppraisalRecord[];
   onClose: () => void;
   onSelectRecord?: (record: AppraisalRecord) => void;
+  gradingConfig?: GradingConfig;
 }
 
 export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
@@ -27,14 +29,15 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
   appraisals,
   onClose,
   onSelectRecord,
+  gradingConfig = DEFAULT_GRADING_CONFIG,
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDeptFilter, setSelectedDeptFilter] = useState('ALL');
 
-  // Filter appraisals by selected grade
+  // Filter appraisals by selected grade using the Universal Grading Engine
   const gradeAppraisals = useMemo(() => {
-    return (appraisals || []).filter((a) => a && a.grade === grade);
-  }, [appraisals, grade]);
+    return (appraisals || []).filter((a) => a && evaluateAppraisal(a, gradingConfig).grade === grade);
+  }, [appraisals, grade, gradingConfig]);
 
   // Total count in dataset
   const totalInstitutionFaculty = appraisals.length || 1;
@@ -68,15 +71,18 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
 
 
 
-  // Grade color theme parameters using strict semantic tokens
+  // Grade color theme parameters using strict semantic tokens and authoritative GradingConfig
   const theme = useMemo(() => {
+    const prof = gradingConfig.designationThresholds.Professor;
+    const assoc = gradingConfig.designationThresholds['Associate Professor'];
+    const asst = gradingConfig.designationThresholds['Assistant Professor'];
     if (grade === 'Grade A') {
       return {
         title: 'Grade A — Exemplary Performance',
         badgeColor: colors.semantic.success.badge,
         iconBg: 'bg-emerald-50 text-emerald-600 border border-emerald-200',
         cardBg: 'bg-emerald-50/50 border-emerald-200',
-        rangeText: 'Score Threshold: ≥ 310 Pts (Executive) / ≥ 245 Pts (Standard)',
+        rangeText: `Thresholds: Prof > ${prof.gradeAMinExclusive} | Assoc > ${assoc.gradeAMinExclusive} | Asst > ${asst.gradeAMinExclusive} Pts`,
       };
     } else if (grade === 'Grade B') {
       return {
@@ -84,7 +90,7 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
         badgeColor: colors.semantic.warning.badge,
         iconBg: 'bg-amber-50 text-amber-600 border border-amber-200',
         cardBg: 'bg-amber-50/50 border-amber-200',
-        rangeText: 'Score Threshold: 265 – 309 Pts (Executive) / 175 – 244 Pts (Standard)',
+        rangeText: `Thresholds: Prof ${prof.gradeBMin}–${prof.gradeAMinExclusive} | Assoc ${assoc.gradeBMin}–${assoc.gradeAMinExclusive} | Asst ${asst.gradeBMin}–${asst.gradeAMinExclusive} Pts`,
       };
     } else {
       return {
@@ -92,10 +98,10 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
         badgeColor: colors.semantic.danger.badge,
         iconBg: 'bg-rose-50 text-rose-600 border border-rose-200',
         cardBg: 'bg-rose-50/50 border-rose-200',
-        rangeText: 'Score Threshold: < 265 Pts (Executive) / < 175 Pts (Standard)',
+        rangeText: `Thresholds: Prof < ${prof.gradeBMin} | Assoc < ${assoc.gradeBMin} | Asst < ${asst.gradeBMin} Pts`,
       };
     }
-  }, [grade]);
+  }, [grade, gradingConfig]);
 
   const handlePrint = () => {
     window.print();

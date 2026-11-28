@@ -4,6 +4,30 @@ export type Designation = 'Assistant Professor' | 'Associate Professor' | 'Profe
 
 export type GradeType = 'Grade A' | 'Grade B' | 'Grade C';
 
+export type DesignationTier = 'Professor' | 'Associate Professor' | 'Assistant Professor';
+
+export interface DesignationThresholdConfig {
+  gradeAMinExclusive: number;
+  gradeBMin: number;
+  label: string;
+}
+
+export interface CategoryMaxScores {
+  cat1: number;
+  cat2: number;
+  cat3: number;
+  total: number;
+}
+
+export interface GradingConfig {
+  version: string;
+  categoryMaxScores: CategoryMaxScores;
+  designationThresholds: Record<DesignationTier, DesignationThresholdConfig>;
+  criteria?: SchemaCriterion[];
+  updatedBy?: string;
+  updatedAt?: string;
+}
+
 export type AppraisalStatus = 'DRAFT' | 'SUBMITTED' | 'HOD_APPROVED' | 'HOI_APPROVED' | 'LOCKED';
 
 export interface MonthlyWindow {
@@ -832,7 +856,7 @@ export interface AppraisalRecord {
   revisionRemarks?: string;
   revisionHistory?: RevisionHistoryEntry[];
   appraisalAccessEnabled?: boolean; // HOD Access Control Switchboard state
-  customFields?: Record<string, string | number>; // Dynamic Custom Matrix fields
+  customFields?: Record<string, string | number | boolean | any>; // Dynamic Custom Matrix fields & metadata
   updatedAt: string;
 }
 
