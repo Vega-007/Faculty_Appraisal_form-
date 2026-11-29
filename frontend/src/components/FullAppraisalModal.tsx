@@ -4,7 +4,7 @@ import React from 'react';
 import { AppraisalRecord, GradingConfig } from '@/types/appraisal';
 import { TeacherView } from '@/components/roles/TeacherView';
 import { DEFAULT_GRADING_CONFIG, evaluateAppraisal } from '@/lib/scoring';
-import { X, Printer } from 'lucide-react';
+import { X, Printer, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { GradeBadge } from '@/components/ui/GradeBadge';
 import { StatusPill } from '@/components/ui/StatusPill';
@@ -66,6 +66,15 @@ export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({
             <Button
               variant="secondary"
               size="sm"
+              onClick={onClose}
+              icon={<ArrowLeft className="w-4 h-4 text-slate-700" />}
+              className="bg-white hover:bg-slate-100 border-slate-300 font-semibold shadow-2xs"
+            >
+              <span>Back to Dashboard</span>
+            </Button>
+            <Button
+              variant="secondary"
+              size="sm"
               onClick={handlePrint}
               icon={<Printer className="w-4 h-4 text-blue-600" />}
             >
@@ -96,13 +105,23 @@ export const FullAppraisalModal: React.FC<FullAppraisalModalProps> = ({
           <span className="text-xs text-slate-500 font-medium">
             Full Appraisal View for <strong className="text-slate-900 font-semibold">{record.facultyName}</strong> ({record.empId})
           </span>
-          <Button
-            variant="primary"
-            size="sm"
-            onClick={onClose}
-          >
-            Close Full Appraisal View
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={onClose}
+              icon={<ArrowLeft className="w-4 h-4" />}
+            >
+              Back to Dashboard
+            </Button>
+            <Button
+              variant="primary"
+              size="sm"
+              onClick={onClose}
+            >
+              Close
+            </Button>
+          </div>
         </div>
 
       </div>

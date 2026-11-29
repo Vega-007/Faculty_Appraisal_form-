@@ -18,6 +18,7 @@ import {
   BarChart3,
   CheckCircle2,
   Clock,
+  ArrowLeft,
 } from 'lucide-react';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
@@ -339,10 +340,21 @@ export const HoiView: React.FC<HoiViewProps> = ({
         {activeTab === 'DEPARTMENTS' ? (
           /* Department-wise Grade A / B / C Comparison Table */
           <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
-            <div className="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
-              <div>
-                <h2 className={typography.h3}>Department-Wise Grade Distribution</h2>
-                <p className="text-xs text-slate-500">Click any department to view its faculty records</p>
+            <div className="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setActiveTab('ALL')}
+                  icon={<ArrowLeft className="w-4 h-4 text-slate-700" />}
+                  className="bg-white border-slate-300 hover:bg-slate-100 font-semibold shadow-2xs"
+                >
+                  <span>Back to Overview</span>
+                </Button>
+                <div>
+                  <h2 className={typography.h3}>Department-Wise Grade Distribution</h2>
+                  <p className="text-xs text-slate-500">Click any department to view its faculty records</p>
+                </div>
               </div>
               <span className="text-xs font-semibold text-slate-500">{departmentStats.length} Departments</span>
             </div>
@@ -400,6 +412,19 @@ export const HoiView: React.FC<HoiViewProps> = ({
                     </option>
                   ))}
                 </select>
+
+                {selectedDept !== 'ALL' && (
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    onClick={() => setSelectedDept('ALL')}
+                    icon={<ArrowLeft className="w-3.5 h-3.5" />}
+                    className="bg-blue-50 text-blue-700 border-blue-200 hover:bg-blue-100 font-semibold"
+                    title="Clear department filter"
+                  >
+                    <span>Back to All Depts</span>
+                  </Button>
+                )}
 
                 <select
                   value={gradeFilter}

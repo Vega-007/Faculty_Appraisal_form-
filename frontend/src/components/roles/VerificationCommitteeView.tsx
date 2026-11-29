@@ -16,6 +16,7 @@ import {
   Flag,
   ExternalLink,
   ChevronRight,
+  ArrowLeft,
 } from 'lucide-react';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { Button } from '@/components/ui/Button';
@@ -547,6 +548,15 @@ export const VerificationCommitteeView: React.FC<VerificationCommitteeViewProps>
             {/* Modal Header */}
             <div className="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-3">
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setInspectRecord(null)}
+                  icon={<ArrowLeft className="w-4 h-4 text-slate-700" />}
+                  className="bg-white border-slate-300 hover:bg-slate-100 font-semibold shadow-2xs"
+                >
+                  <span>Back to List</span>
+                </Button>
                 <div className="w-9 h-9 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center font-bold">
                   <ClipboardCheck className="w-5 h-5" />
                 </div>
@@ -562,7 +572,8 @@ export const VerificationCommitteeView: React.FC<VerificationCommitteeViewProps>
               <button
                 type="button"
                 onClick={() => setInspectRecord(null)}
-                className="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-400 hover:text-slate-700 hover:bg-slate-100 flex items-center justify-center transition-colors"
+                className="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-400 hover:text-slate-700 hover:bg-slate-100 flex items-center justify-center transition-colors cursor-pointer"
+                title="Back to Verification List"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -709,6 +720,14 @@ export const VerificationCommitteeView: React.FC<VerificationCommitteeViewProps>
               </Button>
 
               <div className="flex items-center gap-2">
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setInspectRecord(null)}
+                  icon={<ArrowLeft className="w-4 h-4" />}
+                >
+                  Back to List
+                </Button>
                 {flaggedKeys.length > 0 ? (
                   <Button
                     variant="danger"
@@ -762,8 +781,8 @@ export const VerificationCommitteeView: React.FC<VerificationCommitteeViewProps>
               </p>
             )}
             <div className="flex justify-end gap-2">
-              <Button variant="secondary" size="sm" onClick={() => setIsBulkOpen(false)}>
-                Close
+              <Button variant="secondary" size="sm" onClick={() => setIsBulkOpen(false)} icon={<ArrowLeft className="w-3.5 h-3.5" />}>
+                Back
               </Button>
               {!bulkResult && (
                 <Button variant="primary" size="sm" onClick={handleBulkVerify} disabled={isBulkRunning}>

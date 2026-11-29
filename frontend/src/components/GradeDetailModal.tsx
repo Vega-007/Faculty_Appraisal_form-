@@ -11,6 +11,7 @@ import {
   Search,
   ChevronRight,
   Building2,
+  ArrowLeft,
 } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { StatusPill } from '@/components/ui/StatusPill';
@@ -136,6 +137,15 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
           </div>
 
           <div className="flex items-center gap-2 self-end sm:self-center shrink-0 no-print">
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={onClose}
+              icon={<ArrowLeft className="w-4 h-4 text-slate-700" />}
+              className="bg-white hover:bg-slate-100 border-slate-300 font-semibold shadow-2xs"
+            >
+              <span>Back to Dashboard</span>
+            </Button>
             <Button
               variant="secondary"
               size="sm"
@@ -304,6 +314,14 @@ export const GradeDetailModal: React.FC<GradeDetailModalProps> = ({
             {selectedDeptFilter !== 'ALL' && <span className="ml-2 text-blue-600 font-medium">· {selectedDeptFilter}</span>}
           </div>
           <div className="flex items-center gap-2">
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={onClose}
+              icon={<ArrowLeft className="w-3.5 h-3.5" />}
+            >
+              Back to Dashboard
+            </Button>
             <Button
               variant="secondary"
               size="sm"

@@ -2921,13 +2921,24 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
         {viewMode === 'SCHEMA_MANAGER' && (
           <div className="bg-white border border-slate-200 rounded-2xl shadow-2xs p-5 space-y-5 animate-in fade-in duration-200 overflow-y-auto flex-1">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3.5">
-              <div>
-                <h2 className={`${typography.h2} flex items-center gap-2`}>
-                  <Sliders className="w-5 h-5 text-blue-600" /> Universal Grading Policy &amp; Criteria Management
-                </h2>
-                <p className={typography.caption}>
-                  Authoritative grading thresholds &amp; criteria synchronized across Faculty, HOD, HOI, Chairman dashboards &amp; backend.
-                </p>
+              <div className="flex items-center gap-3">
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setViewMode('TABLE')}
+                  icon={<ArrowLeft className="w-4 h-4 text-blue-600" />}
+                  className="font-bold border-slate-300 bg-white hover:bg-slate-100 shadow-2xs"
+                >
+                  <span>Back to Analytics</span>
+                </Button>
+                <div>
+                  <h2 className={`${typography.h2} flex items-center gap-2`}>
+                    <Sliders className="w-5 h-5 text-blue-600" /> Universal Grading Policy &amp; Criteria Management
+                  </h2>
+                  <p className={typography.caption}>
+                    Authoritative grading thresholds &amp; criteria synchronized across Faculty, HOD, HOI, Chairman dashboards &amp; backend.
+                  </p>
+                </div>
               </div>
 
               <div className="flex items-center gap-2">

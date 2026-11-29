@@ -654,6 +654,15 @@ export const HodView: React.FC<HodViewProps> = ({
                 <Button
                   variant="secondary"
                   size="sm"
+                  onClick={() => setIsVerificationOpen(false)}
+                  icon={<ArrowLeft className="w-4 h-4 text-slate-700" />}
+                  className="bg-white border-slate-300 hover:bg-slate-100 font-semibold shadow-2xs"
+                >
+                  <span>Back to List</span>
+                </Button>
+                <Button
+                  variant="secondary"
+                  size="sm"
                   onClick={() => setViewFullModalRecord(recordData)}
                   icon={<Eye className="w-3.5 h-3.5 text-blue-600" />}
                 >
@@ -662,6 +671,7 @@ export const HodView: React.FC<HodViewProps> = ({
                 <button
                   onClick={() => setIsVerificationOpen(false)}
                   className="p-2 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-xl transition-colors cursor-pointer"
+                  title="Close and Back to List"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -971,8 +981,9 @@ export const HodView: React.FC<HodViewProps> = ({
                 variant="secondary"
                 size="sm"
                 onClick={() => setIsVerificationOpen(false)}
+                icon={<ArrowLeft className="w-3.5 h-3.5" />}
               >
-                Cancel
+                Back to Department List
               </Button>
 
               <div className="flex items-center gap-2">
