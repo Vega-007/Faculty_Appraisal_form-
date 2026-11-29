@@ -2703,73 +2703,6 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                           ))}
                         </div>
 
-                        {/* Status Multi-select Popover Filter */}
-                        <div className="relative shrink-0">
-                          <button
-                            onClick={() => setShowStatusPopover(!showStatusPopover)}
-                            className="flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 rounded-xl hover:bg-slate-50 transition-all text-xs font-semibold text-slate-700 shadow-2xs cursor-pointer h-[34px]"
-                          >
-                            <span>Status Filter</span>
-                            {selectedStatus.length > 0 && (
-                              <span className="bg-blue-600 text-white rounded-full w-4 h-4 flex items-center justify-center text-[10px] font-bold">
-                                {selectedStatus.length}
-                              </span>
-                            )}
-                            <span className="text-[9px] text-slate-400">▼</span>
-                          </button>
-
-                          {showStatusPopover && (
-                            <>
-                              {/* Backdrop to close the popover */}
-                              <div
-                                className="fixed inset-0 z-10"
-                                onClick={() => setShowStatusPopover(false)}
-                              />
-                              {/* Popover content */}
-                              <div className="absolute left-0 mt-1.5 w-48 bg-white border border-slate-200 rounded-xl shadow-lg p-2.5 z-20 space-y-2 animate-in fade-in slide-in-from-top-1 duration-100">
-                                <p className="font-bold text-[10px] text-slate-400 uppercase tracking-wider px-1">Filter by Status</p>
-                                <div className="flex flex-col gap-1">
-                                  {['HOD_APPROVED', 'HOI_APPROVED', 'SUBMITTED', 'DRAFT'].map((st) => (
-                                    <label
-                                      key={st}
-                                      className="flex items-center gap-2 cursor-pointer p-1.5 hover:bg-slate-50 rounded-lg transition-colors"
-                                    >
-                                      <input
-                                        type="checkbox"
-                                        checked={selectedStatus.includes(st)}
-                                        onChange={(e) => {
-                                          if (e.target.checked) setSelectedStatus((prev) => [...prev, st]);
-                                          else setSelectedStatus((prev) => prev.filter((s) => s !== st));
-                                        }}
-                                        className="w-3.5 h-3.5 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
-                                      />
-                                      <span className="text-xs font-semibold text-slate-700">
-                                        {st.replace('_', ' ')}
-                                      </span>
-                                    </label>
-                                  ))}
-                                </div>
-                                {selectedStatus.length > 0 && (
-                                  <div className="border-t border-slate-100 pt-1.5 flex justify-between items-center px-1">
-                                    <button
-                                      onClick={() => setSelectedStatus([])}
-                                      className="text-[10px] font-bold text-rose-600 hover:underline"
-                                    >
-                                      Clear All
-                                    </button>
-                                    <button
-                                      onClick={() => setShowStatusPopover(false)}
-                                      className="text-[10px] font-bold text-blue-600 hover:underline"
-                                    >
-                                      Done
-                                    </button>
-                                  </div>
-                                )}
-                              </div>
-                            </>
-                          )}
-                        </div>
-
                         {/* Page size selector */}
                         <div className="flex items-center gap-1">
                           <span className="text-xs text-slate-500 font-medium shrink-0">Show:</span>
@@ -2830,14 +2763,13 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             <th className={`${tableTokens.thCenter} whitespace-nowrap`} title="Category 3: Research & Publications (Max 190)">CAT 3</th>
                             <th className={`${tableTokens.thCenter} whitespace-nowrap`}>Total /350</th>
                             <th className={tableTokens.thCenter}>Grade</th>
-                            <th className={tableTokens.thCenter}>Status</th>
                             <th className={tableTokens.thRight}>Actions</th>
                           </tr>
                         </thead>
                         <tbody className="divide-y divide-slate-100 bg-white">
                           {paginatedAppraisals.length === 0 ? (
                             <tr>
-                              <td colSpan={10} className="px-4 py-14 text-center text-slate-400 font-medium text-sm">
+                              <td colSpan={9} className="px-4 py-14 text-center text-slate-400 font-medium text-sm">
                                 No faculty performance records match your selected evaluation criteria.
                               </td>
                             </tr>
@@ -2917,10 +2849,6 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                                       size="sm"
                                       onClick={() => setSelectedGradeModal(evalRes.grade)}
                                     />
-                                  </td>
-
-                                  <td className="px-4 py-3 text-center align-middle">
-                                    <StatusPill status={rec.status} size="sm" />
                                   </td>
 
                                   <td className="px-4 py-3 text-right align-middle">

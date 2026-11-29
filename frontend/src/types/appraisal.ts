@@ -1,4 +1,4 @@
-export type UserRole = 'ADMIN_CHAIRMAN' | 'HOI' | 'HOD' | 'TEACHER';
+export type UserRole = 'ADMIN_CHAIRMAN' | 'HOI' | 'VERIFICATION_COMMITTEE' | 'HOD' | 'TEACHER';
 
 export type Designation = 'Assistant Professor' | 'Associate Professor' | 'Professor' | 'Head of Department(HOD)' | 'HOI' | 'Professor & Head' | 'Associate Professor & Head' | 'Associate Professor & HoD' | 'Assistant Professor and Head' | 'Professor and Head, Media Studies' | (string & {});
 
@@ -883,12 +883,13 @@ export interface SchemaCriterion {
 export interface MockUser {
   empId: string;
   name: string;
+  email?: string;
   role: UserRole;
   department: string;
   institution?: InstitutionName | string;
   campus?: CampusName | string;
   designation: Designation;
-  password: string;
+  password?: string;
   reportingHodName?: string;
   appraisalAccessEnabled?: boolean;
 }

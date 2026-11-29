@@ -314,6 +314,23 @@ export const HodView: React.FC<HodViewProps> = ({
     };
     setRecordData(updated);
     onUpdateAppraisal(updated);
+
+    // Dispatch institutional email notification for revision
+    fetch('/api/notifications/revision', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        appraisalId: updated.id,
+        facultyEmpId: updated.empId,
+        facultyName: updated.facultyName,
+        department: updated.department,
+        initiatingUserName: currentUser?.name || 'HOD',
+        initiatingUserRole: 'HOD',
+        revisionReason: remarks || 'Correction or missing document proof required.',
+        flaggedItemsCount: flaggedKeys.length,
+      }),
+    }).catch(console.error);
+
     setIsVerificationOpen(false);
     triggerToast(`Revision requested for ${updated.facultyName} with timestamp recorded. Returned to Faculty.`, 'error');
   };

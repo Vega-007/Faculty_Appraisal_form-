@@ -20,6 +20,7 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { TeacherView } from '@/components/roles/TeacherView';
 import { HodView } from '@/components/roles/HodView';
 import { HoiView } from '@/components/roles/HoiView';
+import { VerificationCommitteeView } from '@/components/roles/VerificationCommitteeView';
 import { AdminChairmanView } from '@/components/roles/AdminChairmanView';
 
 export default function Home() {
@@ -408,6 +409,20 @@ export default function Home() {
               gradingConfig={gradingConfig}
               focusedRecordId={focusedRecordId}
               onClearFocusRecord={() => setFocusedRecordId(null)}
+            />
+          </ErrorBoundary>
+        )}
+
+        {/* VERIFICATION COMMITTEE VIEW */}
+        {loggedInUser.role === 'VERIFICATION_COMMITTEE' && (
+          <ErrorBoundary portalName="Verification Committee Portal">
+            <VerificationCommitteeView
+              appraisals={hoiAppraisals}
+              onUpdateAppraisal={handleUpdateAppraisal}
+              onBulkRecordsUpdate={handleBulkRecordsUpdate}
+              onRefreshData={handleRefreshData}
+              currentUser={loggedInUser}
+              gradingConfig={gradingConfig}
             />
           </ErrorBoundary>
         )}

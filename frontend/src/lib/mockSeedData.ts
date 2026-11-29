@@ -4489,7 +4489,751 @@ export const MOCK_USERS: MockUser[] = [
     "password": "teacher123",
     "reportingHodName": "Dr. V. BHANU REKHA",
     "appraisalAccessEnabled": true
-  }
+  },
+{
+  "empId": "DEMO001",
+  "name": "Dr. Rajesh Sharma (DEMO)",
+  "role": "TEACHER",
+  "department": "Anaesthesiology",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Sriram Bhat",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO002",
+  "name": "Dr. Arvind Kumar (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence & Data Science (AI & DS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ananya Sharma",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO003",
+  "name": "Dr. Sneha Verma (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Rohan Patel",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO004",
+  "name": "Dr. Deepak Iyer (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence (AI)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ashok Chawla",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO005",
+  "name": "Dr. Vikram Nair (DEMO)",
+  "role": "TEACHER",
+  "department": "Automobile Engineering",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Prashanth Chawla",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO006",
+  "name": "Dr. Ananya Das (DEMO)",
+  "role": "TEACHER",
+  "department": "Biomedical Engineering (BME)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Anusha Gopalan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO007",
+  "name": "Dr. Karthik Rao (DEMO)",
+  "role": "TEACHER",
+  "department": "Civil Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Murali Sundaram",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO008",
+  "name": "Dr. Pooja Joshi (DEMO)",
+  "role": "TEACHER",
+  "department": "Computer Science & Business Systems (CSBS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Divya Deshmukh",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO009",
+  "name": "Dr. Amit Patel (DEMO)",
+  "role": "TEACHER",
+  "department": "Computer Science & Engineering (CSE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Reddy",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO010",
+  "name": "Dr. Meera Nambiar (DEMO)",
+  "role": "TEACHER",
+  "department": "Conservative Dentistry & Endodontics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Joshi",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO011",
+  "name": "Dr. Sanjay Menon (DEMO)",
+  "role": "TEACHER",
+  "department": "Cyber Security",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Nisha Menon",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO012",
+  "name": "Dr. Divya Pillai (DEMO)",
+  "role": "TEACHER",
+  "department": "Electrical & Electronics Engineering (EEE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Archana Swaminathan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO013",
+  "name": "Dr. Rohan Kulkarni (DEMO)",
+  "role": "TEACHER",
+  "department": "Electronics & Communication Engineering (ECE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Prashanth Swaminathan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO014",
+  "name": "Dr. Sangeetha Swamy (DEMO)",
+  "role": "TEACHER",
+  "department": "Electronics & Instrumentation Engineering (EIE)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vijay Rao",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO015",
+  "name": "Dr. Harish Bhatt (DEMO)",
+  "role": "TEACHER",
+  "department": "General Medicine",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ashok Krishnan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO016",
+  "name": "Dr. Kavita Reddy (DEMO)",
+  "role": "TEACHER",
+  "department": "General Surgery",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Balaji Chaudhary",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO017",
+  "name": "Dr. Suresh Krishnan (DEMO)",
+  "role": "TEACHER",
+  "department": "Information Technology (IT)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Anusha Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO018",
+  "name": "Dr. Sunita Gupta (DEMO)",
+  "role": "TEACHER",
+  "department": "LCS (Hindi)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. P. PADMAVATHI",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO019",
+  "name": "Dr. Manoj Venkatesh (DEMO)",
+  "role": "TEACHER",
+  "department": "Management Studies",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Preeti Natarajan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO020",
+  "name": "Dr. Preeti Deshmukh (DEMO)",
+  "role": "TEACHER",
+  "department": "Mechanical Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Swati Mukherjee",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO021",
+  "name": "Dr. Naveen Choudhury (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral & Maxillofacial Surgery",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Shruti Venkataraman",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO022",
+  "name": "Dr. Vandana Saxena (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral Medicine & Radiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Madhavan Joshi",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO023",
+  "name": "Dr. Alok Sen (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral Pathology & Microbiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ramesh Gopalan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO024",
+  "name": "Dr. Ritu Chawla (DEMO)",
+  "role": "TEACHER",
+  "department": "Orthodontics & Dentofacial Orthopaedics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Archana Banerjee",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO025",
+  "name": "Dr. Sandeep Mishra (DEMO)",
+  "role": "TEACHER",
+  "department": "Paediatrics",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Yamuna Deshmukh",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO026",
+  "name": "Dr. Gayatri Hegde (DEMO)",
+  "role": "TEACHER",
+  "department": "Pediatric & Preventive Dentistry",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Balakrishnan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO027",
+  "name": "Dr. Mahesh Somani (DEMO)",
+  "role": "TEACHER",
+  "department": "Periodontology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Preeti Bhat",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO028",
+  "name": "Dr. Rekha Srinivasan (DEMO)",
+  "role": "TEACHER",
+  "department": "Prosthodontics & Crown & Bridge",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Sanjay Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO029",
+  "name": "Dr. Tarun Verma (DEMO)",
+  "role": "TEACHER",
+  "department": "Public Health Dentistry",
+  "institution": "SRM Dental College (SRMDC)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Raghav Venkataraman",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO030",
+  "name": "Dr. Priya Sundaram (DEMO)",
+  "role": "TEACHER",
+  "department": "Robotics & Automation",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Divya Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO031",
+  "name": "Dr. Anand Kothari (DEMO)",
+  "role": "TEACHER",
+  "department": "SEAD",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Madhavan Subramanian",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO001",
+  "name": "Dr. Rajesh Sharma (DEMO)",
+  "role": "TEACHER",
+  "department": "Anaesthesiology",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Sriram Bhat",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO002",
+  "name": "Dr. Arvind Kumar (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence & Data Science (AI & DS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ananya Sharma",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO003",
+  "name": "Dr. Sneha Verma (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Rohan Patel",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO004",
+  "name": "Dr. Deepak Iyer (DEMO)",
+  "role": "TEACHER",
+  "department": "Artificial Intelligence (AI)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ashok Chawla",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO005",
+  "name": "Dr. Vikram Nair (DEMO)",
+  "role": "TEACHER",
+  "department": "Automobile Engineering",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Prashanth Chawla",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO006",
+  "name": "Dr. Ananya Das (DEMO)",
+  "role": "TEACHER",
+  "department": "Biomedical Engineering (BME)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Anusha Gopalan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO007",
+  "name": "Dr. Karthik Rao (DEMO)",
+  "role": "TEACHER",
+  "department": "Civil Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Murali Sundaram",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO008",
+  "name": "Dr. Pooja Joshi (DEMO)",
+  "role": "TEACHER",
+  "department": "Computer Science & Business Systems (CSBS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Divya Deshmukh",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO009",
+  "name": "Dr. Amit Patel (DEMO)",
+  "role": "TEACHER",
+  "department": "Computer Science & Engineering (CSE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Reddy",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO010",
+  "name": "Dr. Meera Nambiar (DEMO)",
+  "role": "TEACHER",
+  "department": "Conservative Dentistry & Endodontics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Joshi",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO011",
+  "name": "Dr. Sanjay Menon (DEMO)",
+  "role": "TEACHER",
+  "department": "Cyber Security",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Nisha Menon",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO012",
+  "name": "Dr. Divya Pillai (DEMO)",
+  "role": "TEACHER",
+  "department": "Electrical & Electronics Engineering (EEE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Archana Swaminathan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO013",
+  "name": "Dr. Rohan Kulkarni (DEMO)",
+  "role": "TEACHER",
+  "department": "Electronics & Communication Engineering (ECE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Prashanth Swaminathan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO014",
+  "name": "Dr. Sangeetha Swamy (DEMO)",
+  "role": "TEACHER",
+  "department": "Electronics & Instrumentation Engineering (EIE)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vijay Rao",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO015",
+  "name": "Dr. Harish Bhatt (DEMO)",
+  "role": "TEACHER",
+  "department": "General Medicine",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ashok Krishnan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO016",
+  "name": "Dr. Kavita Reddy (DEMO)",
+  "role": "TEACHER",
+  "department": "General Surgery",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Balaji Chaudhary",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO017",
+  "name": "Dr. Suresh Krishnan (DEMO)",
+  "role": "TEACHER",
+  "department": "Information Technology (IT)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Anusha Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO018",
+  "name": "Dr. Sunita Gupta (DEMO)",
+  "role": "TEACHER",
+  "department": "LCS (Hindi)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. P. PADMAVATHI",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO019",
+  "name": "Dr. Manoj Venkatesh (DEMO)",
+  "role": "TEACHER",
+  "department": "Management Studies",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Preeti Natarajan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO020",
+  "name": "Dr. Preeti Deshmukh (DEMO)",
+  "role": "TEACHER",
+  "department": "Mechanical Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Swati Mukherjee",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO021",
+  "name": "Dr. Naveen Choudhury (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral & Maxillofacial Surgery",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Shruti Venkataraman",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO022",
+  "name": "Dr. Vandana Saxena (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral Medicine & Radiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Madhavan Joshi",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO023",
+  "name": "Dr. Alok Sen (DEMO)",
+  "role": "TEACHER",
+  "department": "Oral Pathology & Microbiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Ramesh Gopalan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO024",
+  "name": "Dr. Ritu Chawla (DEMO)",
+  "role": "TEACHER",
+  "department": "Orthodontics & Dentofacial Orthopaedics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Archana Banerjee",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO025",
+  "name": "Dr. Sandeep Mishra (DEMO)",
+  "role": "TEACHER",
+  "department": "Paediatrics",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Yamuna Deshmukh",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO026",
+  "name": "Dr. Gayatri Hegde (DEMO)",
+  "role": "TEACHER",
+  "department": "Pediatric & Preventive Dentistry",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Vidya Balakrishnan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO027",
+  "name": "Dr. Mahesh Somani (DEMO)",
+  "role": "TEACHER",
+  "department": "Periodontology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Preeti Bhat",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO028",
+  "name": "Dr. Rekha Srinivasan (DEMO)",
+  "role": "TEACHER",
+  "department": "Prosthodontics & Crown & Bridge",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Sanjay Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO029",
+  "name": "Dr. Tarun Verma (DEMO)",
+  "role": "TEACHER",
+  "department": "Public Health Dentistry",
+  "institution": "SRM Dental College (SRMDC)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Raghav Venkataraman",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO030",
+  "name": "Dr. Priya Sundaram (DEMO)",
+  "role": "TEACHER",
+  "department": "Robotics & Automation",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Divya Srinivasan",
+  "appraisalAccessEnabled": true
+},
+{
+  "empId": "DEMO031",
+  "name": "Dr. Anand Kothari (DEMO)",
+  "role": "TEACHER",
+  "department": "SEAD",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "password": "teacher123",
+  "reportingHodName": "Dr. Madhavan Subramanian",
+  "appraisalAccessEnabled": true
+}
 ];
 
 /* ─── MOCK APPRAISAL RECORDS (418 POPULATED FACULTY RECORDS) ─── */
@@ -151968,7 +152712,25551 @@ export const INITIAL_APPRAISALS: AppraisalRecord[] = [
       "isDemoData": true,
       "demoLabel": "DEMO / MOCK DATA"
     }
-  }
+  },
+{
+  "id": "APR-DEMO001",
+  "facultyId": "DEMO001",
+  "facultyName": "Dr. Rajesh Sharma (DEMO)",
+  "empId": "DEMO001",
+  "department": "Anaesthesiology",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Rajesh Sharma (DEMO)",
+    "facultyId": "DEMO001",
+    "qualifications": "Ph.D in Computer",
+    "department": "Anaesthesiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo001@srmist.edu.in",
+    "personalEmail": "demo001@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Sriram Bhat",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO002",
+  "facultyId": "DEMO002",
+  "facultyName": "Dr. Arvind Kumar (DEMO)",
+  "empId": "DEMO002",
+  "department": "Artificial Intelligence & Data Science (AI & DS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Arvind Kumar (DEMO)",
+    "facultyId": "DEMO002",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence & Data Science (AI & DS)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo002@srmist.edu.in",
+    "personalEmail": "demo002@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ananya Sharma",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO003",
+  "facultyId": "DEMO003",
+  "facultyName": "Dr. Sneha Verma (DEMO)",
+  "empId": "DEMO003",
+  "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sneha Verma (DEMO)",
+    "facultyId": "DEMO003",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo003@srmist.edu.in",
+    "personalEmail": "demo003@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Rohan Patel",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO004",
+  "facultyId": "DEMO004",
+  "facultyName": "Dr. Deepak Iyer (DEMO)",
+  "empId": "DEMO004",
+  "department": "Artificial Intelligence (AI)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Deepak Iyer (DEMO)",
+    "facultyId": "DEMO004",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence (AI)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo004@srmist.edu.in",
+    "personalEmail": "demo004@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ashok Chawla",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO005",
+  "facultyId": "DEMO005",
+  "facultyName": "Dr. Vikram Nair (DEMO)",
+  "empId": "DEMO005",
+  "department": "Automobile Engineering",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Vikram Nair (DEMO)",
+    "facultyId": "DEMO005",
+    "qualifications": "Ph.D in Computer",
+    "department": "Automobile Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo005@srmist.edu.in",
+    "personalEmail": "demo005@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Prashanth Chawla",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO006",
+  "facultyId": "DEMO006",
+  "facultyName": "Dr. Ananya Das (DEMO)",
+  "empId": "DEMO006",
+  "department": "Biomedical Engineering (BME)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Ananya Das (DEMO)",
+    "facultyId": "DEMO006",
+    "qualifications": "Ph.D in Computer",
+    "department": "Biomedical Engineering (BME)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo006@srmist.edu.in",
+    "personalEmail": "demo006@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Anusha Gopalan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO007",
+  "facultyId": "DEMO007",
+  "facultyName": "Dr. Karthik Rao (DEMO)",
+  "empId": "DEMO007",
+  "department": "Civil Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Karthik Rao (DEMO)",
+    "facultyId": "DEMO007",
+    "qualifications": "Ph.D in Computer",
+    "department": "Civil Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo007@srmist.edu.in",
+    "personalEmail": "demo007@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Murali Sundaram",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO008",
+  "facultyId": "DEMO008",
+  "facultyName": "Dr. Pooja Joshi (DEMO)",
+  "empId": "DEMO008",
+  "department": "Computer Science & Business Systems (CSBS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Pooja Joshi (DEMO)",
+    "facultyId": "DEMO008",
+    "qualifications": "Ph.D in Computer",
+    "department": "Computer Science & Business Systems (CSBS)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo008@srmist.edu.in",
+    "personalEmail": "demo008@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Divya Deshmukh",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO009",
+  "facultyId": "DEMO009",
+  "facultyName": "Dr. Amit Patel (DEMO)",
+  "empId": "DEMO009",
+  "department": "Computer Science & Engineering (CSE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Amit Patel (DEMO)",
+    "facultyId": "DEMO009",
+    "qualifications": "Ph.D in Computer",
+    "department": "Computer Science & Engineering (CSE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo009@srmist.edu.in",
+    "personalEmail": "demo009@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Reddy",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO010",
+  "facultyId": "DEMO010",
+  "facultyName": "Dr. Meera Nambiar (DEMO)",
+  "empId": "DEMO010",
+  "department": "Conservative Dentistry & Endodontics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Meera Nambiar (DEMO)",
+    "facultyId": "DEMO010",
+    "qualifications": "Ph.D in Computer",
+    "department": "Conservative Dentistry & Endodontics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo010@srmist.edu.in",
+    "personalEmail": "demo010@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Joshi",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO011",
+  "facultyId": "DEMO011",
+  "facultyName": "Dr. Sanjay Menon (DEMO)",
+  "empId": "DEMO011",
+  "department": "Cyber Security",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sanjay Menon (DEMO)",
+    "facultyId": "DEMO011",
+    "qualifications": "Ph.D in Computer",
+    "department": "Cyber Security",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo011@srmist.edu.in",
+    "personalEmail": "demo011@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Nisha Menon",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO012",
+  "facultyId": "DEMO012",
+  "facultyName": "Dr. Divya Pillai (DEMO)",
+  "empId": "DEMO012",
+  "department": "Electrical & Electronics Engineering (EEE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Divya Pillai (DEMO)",
+    "facultyId": "DEMO012",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electrical & Electronics Engineering (EEE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo012@srmist.edu.in",
+    "personalEmail": "demo012@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Archana Swaminathan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO013",
+  "facultyId": "DEMO013",
+  "facultyName": "Dr. Rohan Kulkarni (DEMO)",
+  "empId": "DEMO013",
+  "department": "Electronics & Communication Engineering (ECE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Rohan Kulkarni (DEMO)",
+    "facultyId": "DEMO013",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electronics & Communication Engineering (ECE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo013@srmist.edu.in",
+    "personalEmail": "demo013@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Prashanth Swaminathan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO014",
+  "facultyId": "DEMO014",
+  "facultyName": "Dr. Sangeetha Swamy (DEMO)",
+  "empId": "DEMO014",
+  "department": "Electronics & Instrumentation Engineering (EIE)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sangeetha Swamy (DEMO)",
+    "facultyId": "DEMO014",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electronics & Instrumentation Engineering (EIE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo014@srmist.edu.in",
+    "personalEmail": "demo014@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vijay Rao",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO015",
+  "facultyId": "DEMO015",
+  "facultyName": "Dr. Harish Bhatt (DEMO)",
+  "empId": "DEMO015",
+  "department": "General Medicine",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Harish Bhatt (DEMO)",
+    "facultyId": "DEMO015",
+    "qualifications": "Ph.D in Computer",
+    "department": "General Medicine",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo015@srmist.edu.in",
+    "personalEmail": "demo015@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ashok Krishnan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO016",
+  "facultyId": "DEMO016",
+  "facultyName": "Dr. Kavita Reddy (DEMO)",
+  "empId": "DEMO016",
+  "department": "General Surgery",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Kavita Reddy (DEMO)",
+    "facultyId": "DEMO016",
+    "qualifications": "Ph.D in Computer",
+    "department": "General Surgery",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo016@srmist.edu.in",
+    "personalEmail": "demo016@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Balaji Chaudhary",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO017",
+  "facultyId": "DEMO017",
+  "facultyName": "Dr. Suresh Krishnan (DEMO)",
+  "empId": "DEMO017",
+  "department": "Information Technology (IT)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Suresh Krishnan (DEMO)",
+    "facultyId": "DEMO017",
+    "qualifications": "Ph.D in Computer",
+    "department": "Information Technology (IT)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo017@srmist.edu.in",
+    "personalEmail": "demo017@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Anusha Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO018",
+  "facultyId": "DEMO018",
+  "facultyName": "Dr. Sunita Gupta (DEMO)",
+  "empId": "DEMO018",
+  "department": "LCS (Hindi)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Sunita Gupta (DEMO)",
+    "facultyId": "DEMO018",
+    "qualifications": "Ph.D in Computer",
+    "department": "LCS (Hindi)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo018@srmist.edu.in",
+    "personalEmail": "demo018@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. P. PADMAVATHI",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO019",
+  "facultyId": "DEMO019",
+  "facultyName": "Dr. Manoj Venkatesh (DEMO)",
+  "empId": "DEMO019",
+  "department": "Management Studies",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Manoj Venkatesh (DEMO)",
+    "facultyId": "DEMO019",
+    "qualifications": "Ph.D in Computer",
+    "department": "Management Studies",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo019@srmist.edu.in",
+    "personalEmail": "demo019@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Preeti Natarajan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO020",
+  "facultyId": "DEMO020",
+  "facultyName": "Dr. Preeti Deshmukh (DEMO)",
+  "empId": "DEMO020",
+  "department": "Mechanical Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Preeti Deshmukh (DEMO)",
+    "facultyId": "DEMO020",
+    "qualifications": "Ph.D in Computer",
+    "department": "Mechanical Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo020@srmist.edu.in",
+    "personalEmail": "demo020@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Swati Mukherjee",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO021",
+  "facultyId": "DEMO021",
+  "facultyName": "Dr. Naveen Choudhury (DEMO)",
+  "empId": "DEMO021",
+  "department": "Oral & Maxillofacial Surgery",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Naveen Choudhury (DEMO)",
+    "facultyId": "DEMO021",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral & Maxillofacial Surgery",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo021@srmist.edu.in",
+    "personalEmail": "demo021@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Shruti Venkataraman",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO022",
+  "facultyId": "DEMO022",
+  "facultyName": "Dr. Vandana Saxena (DEMO)",
+  "empId": "DEMO022",
+  "department": "Oral Medicine & Radiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Vandana Saxena (DEMO)",
+    "facultyId": "DEMO022",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral Medicine & Radiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo022@srmist.edu.in",
+    "personalEmail": "demo022@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Madhavan Joshi",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO023",
+  "facultyId": "DEMO023",
+  "facultyName": "Dr. Alok Sen (DEMO)",
+  "empId": "DEMO023",
+  "department": "Oral Pathology & Microbiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Alok Sen (DEMO)",
+    "facultyId": "DEMO023",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral Pathology & Microbiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo023@srmist.edu.in",
+    "personalEmail": "demo023@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ramesh Gopalan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO024",
+  "facultyId": "DEMO024",
+  "facultyName": "Dr. Ritu Chawla (DEMO)",
+  "empId": "DEMO024",
+  "department": "Orthodontics & Dentofacial Orthopaedics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Ritu Chawla (DEMO)",
+    "facultyId": "DEMO024",
+    "qualifications": "Ph.D in Computer",
+    "department": "Orthodontics & Dentofacial Orthopaedics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo024@srmist.edu.in",
+    "personalEmail": "demo024@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Archana Banerjee",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO025",
+  "facultyId": "DEMO025",
+  "facultyName": "Dr. Sandeep Mishra (DEMO)",
+  "empId": "DEMO025",
+  "department": "Paediatrics",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Sandeep Mishra (DEMO)",
+    "facultyId": "DEMO025",
+    "qualifications": "Ph.D in Computer",
+    "department": "Paediatrics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo025@srmist.edu.in",
+    "personalEmail": "demo025@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Yamuna Deshmukh",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO026",
+  "facultyId": "DEMO026",
+  "facultyName": "Dr. Gayatri Hegde (DEMO)",
+  "empId": "DEMO026",
+  "department": "Pediatric & Preventive Dentistry",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Gayatri Hegde (DEMO)",
+    "facultyId": "DEMO026",
+    "qualifications": "Ph.D in Computer",
+    "department": "Pediatric & Preventive Dentistry",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo026@srmist.edu.in",
+    "personalEmail": "demo026@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Balakrishnan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO027",
+  "facultyId": "DEMO027",
+  "facultyName": "Dr. Mahesh Somani (DEMO)",
+  "empId": "DEMO027",
+  "department": "Periodontology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Mahesh Somani (DEMO)",
+    "facultyId": "DEMO027",
+    "qualifications": "Ph.D in Computer",
+    "department": "Periodontology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo027@srmist.edu.in",
+    "personalEmail": "demo027@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Preeti Bhat",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO028",
+  "facultyId": "DEMO028",
+  "facultyName": "Dr. Rekha Srinivasan (DEMO)",
+  "empId": "DEMO028",
+  "department": "Prosthodontics & Crown & Bridge",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Rekha Srinivasan (DEMO)",
+    "facultyId": "DEMO028",
+    "qualifications": "Ph.D in Computer",
+    "department": "Prosthodontics & Crown & Bridge",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo028@srmist.edu.in",
+    "personalEmail": "demo028@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Sanjay Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO029",
+  "facultyId": "DEMO029",
+  "facultyName": "Dr. Tarun Verma (DEMO)",
+  "empId": "DEMO029",
+  "department": "Public Health Dentistry",
+  "institution": "SRM Dental College (SRMDC)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College (SRMDC)",
+    "facultyName": "Dr. Tarun Verma (DEMO)",
+    "facultyId": "DEMO029",
+    "qualifications": "Ph.D in Computer",
+    "department": "Public Health Dentistry",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo029@srmist.edu.in",
+    "personalEmail": "demo029@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Raghav Venkataraman",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO030",
+  "facultyId": "DEMO030",
+  "facultyName": "Dr. Priya Sundaram (DEMO)",
+  "empId": "DEMO030",
+  "department": "Robotics & Automation",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Priya Sundaram (DEMO)",
+    "facultyId": "DEMO030",
+    "qualifications": "Ph.D in Computer",
+    "department": "Robotics & Automation",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo030@srmist.edu.in",
+    "personalEmail": "demo030@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Divya Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO031",
+  "facultyId": "DEMO031",
+  "facultyName": "Dr. Anand Kothari (DEMO)",
+  "empId": "DEMO031",
+  "department": "SEAD",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Anand Kothari (DEMO)",
+    "facultyId": "DEMO031",
+    "qualifications": "Ph.D in Computer",
+    "department": "SEAD",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo031@srmist.edu.in",
+    "personalEmail": "demo031@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Madhavan Subramanian",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO001",
+  "facultyId": "DEMO001",
+  "facultyName": "Dr. Rajesh Sharma (DEMO)",
+  "empId": "DEMO001",
+  "department": "Anaesthesiology",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Rajesh Sharma (DEMO)",
+    "facultyId": "DEMO001",
+    "qualifications": "Ph.D in Computer",
+    "department": "Anaesthesiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo001@srmist.edu.in",
+    "personalEmail": "demo001@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Sriram Bhat",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO002",
+  "facultyId": "DEMO002",
+  "facultyName": "Dr. Arvind Kumar (DEMO)",
+  "empId": "DEMO002",
+  "department": "Artificial Intelligence & Data Science (AI & DS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Arvind Kumar (DEMO)",
+    "facultyId": "DEMO002",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence & Data Science (AI & DS)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo002@srmist.edu.in",
+    "personalEmail": "demo002@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ananya Sharma",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO003",
+  "facultyId": "DEMO003",
+  "facultyName": "Dr. Sneha Verma (DEMO)",
+  "empId": "DEMO003",
+  "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sneha Verma (DEMO)",
+    "facultyId": "DEMO003",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence & Machine Learning (AI & ML)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo003@srmist.edu.in",
+    "personalEmail": "demo003@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Rohan Patel",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO004",
+  "facultyId": "DEMO004",
+  "facultyName": "Dr. Deepak Iyer (DEMO)",
+  "empId": "DEMO004",
+  "department": "Artificial Intelligence (AI)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Deepak Iyer (DEMO)",
+    "facultyId": "DEMO004",
+    "qualifications": "Ph.D in Computer",
+    "department": "Artificial Intelligence (AI)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo004@srmist.edu.in",
+    "personalEmail": "demo004@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ashok Chawla",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO005",
+  "facultyId": "DEMO005",
+  "facultyName": "Dr. Vikram Nair (DEMO)",
+  "empId": "DEMO005",
+  "department": "Automobile Engineering",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Vikram Nair (DEMO)",
+    "facultyId": "DEMO005",
+    "qualifications": "Ph.D in Computer",
+    "department": "Automobile Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo005@srmist.edu.in",
+    "personalEmail": "demo005@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Prashanth Chawla",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO006",
+  "facultyId": "DEMO006",
+  "facultyName": "Dr. Ananya Das (DEMO)",
+  "empId": "DEMO006",
+  "department": "Biomedical Engineering (BME)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Ananya Das (DEMO)",
+    "facultyId": "DEMO006",
+    "qualifications": "Ph.D in Computer",
+    "department": "Biomedical Engineering (BME)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo006@srmist.edu.in",
+    "personalEmail": "demo006@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Anusha Gopalan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO007",
+  "facultyId": "DEMO007",
+  "facultyName": "Dr. Karthik Rao (DEMO)",
+  "empId": "DEMO007",
+  "department": "Civil Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Karthik Rao (DEMO)",
+    "facultyId": "DEMO007",
+    "qualifications": "Ph.D in Computer",
+    "department": "Civil Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo007@srmist.edu.in",
+    "personalEmail": "demo007@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Murali Sundaram",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO008",
+  "facultyId": "DEMO008",
+  "facultyName": "Dr. Pooja Joshi (DEMO)",
+  "empId": "DEMO008",
+  "department": "Computer Science & Business Systems (CSBS)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Pooja Joshi (DEMO)",
+    "facultyId": "DEMO008",
+    "qualifications": "Ph.D in Computer",
+    "department": "Computer Science & Business Systems (CSBS)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo008@srmist.edu.in",
+    "personalEmail": "demo008@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Divya Deshmukh",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO009",
+  "facultyId": "DEMO009",
+  "facultyName": "Dr. Amit Patel (DEMO)",
+  "empId": "DEMO009",
+  "department": "Computer Science & Engineering (CSE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Amit Patel (DEMO)",
+    "facultyId": "DEMO009",
+    "qualifications": "Ph.D in Computer",
+    "department": "Computer Science & Engineering (CSE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo009@srmist.edu.in",
+    "personalEmail": "demo009@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Reddy",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO010",
+  "facultyId": "DEMO010",
+  "facultyName": "Dr. Meera Nambiar (DEMO)",
+  "empId": "DEMO010",
+  "department": "Conservative Dentistry & Endodontics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Meera Nambiar (DEMO)",
+    "facultyId": "DEMO010",
+    "qualifications": "Ph.D in Computer",
+    "department": "Conservative Dentistry & Endodontics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo010@srmist.edu.in",
+    "personalEmail": "demo010@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Joshi",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO011",
+  "facultyId": "DEMO011",
+  "facultyName": "Dr. Sanjay Menon (DEMO)",
+  "empId": "DEMO011",
+  "department": "Cyber Security",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sanjay Menon (DEMO)",
+    "facultyId": "DEMO011",
+    "qualifications": "Ph.D in Computer",
+    "department": "Cyber Security",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo011@srmist.edu.in",
+    "personalEmail": "demo011@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Nisha Menon",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO012",
+  "facultyId": "DEMO012",
+  "facultyName": "Dr. Divya Pillai (DEMO)",
+  "empId": "DEMO012",
+  "department": "Electrical & Electronics Engineering (EEE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Divya Pillai (DEMO)",
+    "facultyId": "DEMO012",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electrical & Electronics Engineering (EEE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo012@srmist.edu.in",
+    "personalEmail": "demo012@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Archana Swaminathan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO013",
+  "facultyId": "DEMO013",
+  "facultyName": "Dr. Rohan Kulkarni (DEMO)",
+  "empId": "DEMO013",
+  "department": "Electronics & Communication Engineering (ECE)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Rohan Kulkarni (DEMO)",
+    "facultyId": "DEMO013",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electronics & Communication Engineering (ECE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo013@srmist.edu.in",
+    "personalEmail": "demo013@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Prashanth Swaminathan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO014",
+  "facultyId": "DEMO014",
+  "facultyName": "Dr. Sangeetha Swamy (DEMO)",
+  "empId": "DEMO014",
+  "department": "Electronics & Instrumentation Engineering (EIE)",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Sangeetha Swamy (DEMO)",
+    "facultyId": "DEMO014",
+    "qualifications": "Ph.D in Computer",
+    "department": "Electronics & Instrumentation Engineering (EIE)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo014@srmist.edu.in",
+    "personalEmail": "demo014@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vijay Rao",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO015",
+  "facultyId": "DEMO015",
+  "facultyName": "Dr. Harish Bhatt (DEMO)",
+  "empId": "DEMO015",
+  "department": "General Medicine",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Harish Bhatt (DEMO)",
+    "facultyId": "DEMO015",
+    "qualifications": "Ph.D in Computer",
+    "department": "General Medicine",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo015@srmist.edu.in",
+    "personalEmail": "demo015@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ashok Krishnan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO016",
+  "facultyId": "DEMO016",
+  "facultyName": "Dr. Kavita Reddy (DEMO)",
+  "empId": "DEMO016",
+  "department": "General Surgery",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Kavita Reddy (DEMO)",
+    "facultyId": "DEMO016",
+    "qualifications": "Ph.D in Computer",
+    "department": "General Surgery",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo016@srmist.edu.in",
+    "personalEmail": "demo016@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Balaji Chaudhary",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO017",
+  "facultyId": "DEMO017",
+  "facultyName": "Dr. Suresh Krishnan (DEMO)",
+  "empId": "DEMO017",
+  "department": "Information Technology (IT)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Suresh Krishnan (DEMO)",
+    "facultyId": "DEMO017",
+    "qualifications": "Ph.D in Computer",
+    "department": "Information Technology (IT)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo017@srmist.edu.in",
+    "personalEmail": "demo017@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Anusha Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO018",
+  "facultyId": "DEMO018",
+  "facultyName": "Dr. Sunita Gupta (DEMO)",
+  "empId": "DEMO018",
+  "department": "LCS (Hindi)",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Sunita Gupta (DEMO)",
+    "facultyId": "DEMO018",
+    "qualifications": "Ph.D in Computer",
+    "department": "LCS (Hindi)",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo018@srmist.edu.in",
+    "personalEmail": "demo018@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. P. PADMAVATHI",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO019",
+  "facultyId": "DEMO019",
+  "facultyName": "Dr. Manoj Venkatesh (DEMO)",
+  "empId": "DEMO019",
+  "department": "Management Studies",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Manoj Venkatesh (DEMO)",
+    "facultyId": "DEMO019",
+    "qualifications": "Ph.D in Computer",
+    "department": "Management Studies",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo019@srmist.edu.in",
+    "personalEmail": "demo019@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Preeti Natarajan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO020",
+  "facultyId": "DEMO020",
+  "facultyName": "Dr. Preeti Deshmukh (DEMO)",
+  "empId": "DEMO020",
+  "department": "Mechanical Engineering",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Preeti Deshmukh (DEMO)",
+    "facultyId": "DEMO020",
+    "qualifications": "Ph.D in Computer",
+    "department": "Mechanical Engineering",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo020@srmist.edu.in",
+    "personalEmail": "demo020@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Swati Mukherjee",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO021",
+  "facultyId": "DEMO021",
+  "facultyName": "Dr. Naveen Choudhury (DEMO)",
+  "empId": "DEMO021",
+  "department": "Oral & Maxillofacial Surgery",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Naveen Choudhury (DEMO)",
+    "facultyId": "DEMO021",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral & Maxillofacial Surgery",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo021@srmist.edu.in",
+    "personalEmail": "demo021@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Shruti Venkataraman",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO022",
+  "facultyId": "DEMO022",
+  "facultyName": "Dr. Vandana Saxena (DEMO)",
+  "empId": "DEMO022",
+  "department": "Oral Medicine & Radiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Vandana Saxena (DEMO)",
+    "facultyId": "DEMO022",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral Medicine & Radiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo022@srmist.edu.in",
+    "personalEmail": "demo022@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Madhavan Joshi",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO023",
+  "facultyId": "DEMO023",
+  "facultyName": "Dr. Alok Sen (DEMO)",
+  "empId": "DEMO023",
+  "department": "Oral Pathology & Microbiology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Alok Sen (DEMO)",
+    "facultyId": "DEMO023",
+    "qualifications": "Ph.D in Computer",
+    "department": "Oral Pathology & Microbiology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo023@srmist.edu.in",
+    "personalEmail": "demo023@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Ramesh Gopalan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO024",
+  "facultyId": "DEMO024",
+  "facultyName": "Dr. Ritu Chawla (DEMO)",
+  "empId": "DEMO024",
+  "department": "Orthodontics & Dentofacial Orthopaedics",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Ritu Chawla (DEMO)",
+    "facultyId": "DEMO024",
+    "qualifications": "Ph.D in Computer",
+    "department": "Orthodontics & Dentofacial Orthopaedics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo024@srmist.edu.in",
+    "personalEmail": "demo024@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Archana Banerjee",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO025",
+  "facultyId": "DEMO025",
+  "facultyName": "Dr. Sandeep Mishra (DEMO)",
+  "empId": "DEMO025",
+  "department": "Paediatrics",
+  "institution": "SRM Trichy Medical College",
+  "campus": "SRM Trichy Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Trichy Medical College",
+    "facultyName": "Dr. Sandeep Mishra (DEMO)",
+    "facultyId": "DEMO025",
+    "qualifications": "Ph.D in Computer",
+    "department": "Paediatrics",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo025@srmist.edu.in",
+    "personalEmail": "demo025@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Yamuna Deshmukh",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO026",
+  "facultyId": "DEMO026",
+  "facultyName": "Dr. Gayatri Hegde (DEMO)",
+  "empId": "DEMO026",
+  "department": "Pediatric & Preventive Dentistry",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Gayatri Hegde (DEMO)",
+    "facultyId": "DEMO026",
+    "qualifications": "Ph.D in Computer",
+    "department": "Pediatric & Preventive Dentistry",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo026@srmist.edu.in",
+    "personalEmail": "demo026@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Vidya Balakrishnan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO027",
+  "facultyId": "DEMO027",
+  "facultyName": "Dr. Mahesh Somani (DEMO)",
+  "empId": "DEMO027",
+  "department": "Periodontology",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Mahesh Somani (DEMO)",
+    "facultyId": "DEMO027",
+    "qualifications": "Ph.D in Computer",
+    "department": "Periodontology",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo027@srmist.edu.in",
+    "personalEmail": "demo027@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Preeti Bhat",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO028",
+  "facultyId": "DEMO028",
+  "facultyName": "Dr. Rekha Srinivasan (DEMO)",
+  "empId": "DEMO028",
+  "department": "Prosthodontics & Crown & Bridge",
+  "institution": "SRM Dental College",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College",
+    "facultyName": "Dr. Rekha Srinivasan (DEMO)",
+    "facultyId": "DEMO028",
+    "qualifications": "Ph.D in Computer",
+    "department": "Prosthodontics & Crown & Bridge",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo028@srmist.edu.in",
+    "personalEmail": "demo028@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Sanjay Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO029",
+  "facultyId": "DEMO029",
+  "facultyName": "Dr. Tarun Verma (DEMO)",
+  "empId": "DEMO029",
+  "department": "Public Health Dentistry",
+  "institution": "SRM Dental College (SRMDC)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Dental College (SRMDC)",
+    "facultyName": "Dr. Tarun Verma (DEMO)",
+    "facultyId": "DEMO029",
+    "qualifications": "Ph.D in Computer",
+    "department": "Public Health Dentistry",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo029@srmist.edu.in",
+    "personalEmail": "demo029@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Raghav Venkataraman",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO030",
+  "facultyId": "DEMO030",
+  "facultyName": "Dr. Priya Sundaram (DEMO)",
+  "empId": "DEMO030",
+  "department": "Robotics & Automation",
+  "institution": "Easwari Engineering College (EEC)",
+  "campus": "EEC Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "Easwari Engineering College (EEC)",
+    "facultyName": "Dr. Priya Sundaram (DEMO)",
+    "facultyId": "DEMO030",
+    "qualifications": "Ph.D in Computer",
+    "department": "Robotics & Automation",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo030@srmist.edu.in",
+    "personalEmail": "demo030@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Divya Srinivasan",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+},
+{
+  "id": "APR-DEMO031",
+  "facultyId": "DEMO031",
+  "facultyName": "Dr. Anand Kothari (DEMO)",
+  "empId": "DEMO031",
+  "department": "SEAD",
+  "institution": "SRM Institute of Science & Technology (SRMIST)",
+  "campus": "SRM Ramapuram Campus",
+  "designation": "Assistant Professor",
+  "monthYear": "January 2026",
+  "status": "DRAFT",
+  "generalDetails": {
+    "institutionName": "SRM Institute of Science & Technology (SRMIST)",
+    "facultyName": "Dr. Anand Kothari (DEMO)",
+    "facultyId": "DEMO031",
+    "qualifications": "Ph.D in Computer",
+    "department": "SEAD",
+    "dateOfJoining": "2018-06-15",
+    "designationAtJoining": "Assistant Professor",
+    "presentDesignation": "Assistant Professor",
+    "mobileNumber": "9876543210",
+    "officialEmail": "demo031@srmist.edu.in",
+    "personalEmail": "demo031@gmail.com",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=EMP1001",
+    "scopusAuthorId": "SCOPUS-EMP1001",
+    "orcidId": "0000-0002-1825-1001",
+    "reportingHodName": "Dr. Madhavan Subramanian",
+    "reportingDeanName": "Dr. Institutional Dean",
+    "residentialAddress": "Ramapuram, Chennai",
+    "communicationAddress": "SRM Campus, Chennai",
+    "teachingExperience": [],
+    "industryExperience": [],
+    "leaveDetails": {
+      "calendarYear": "2024",
+      "workingDays": 220,
+      "cl": 12,
+      "el": 5,
+      "ml": 0,
+      "lop": 0,
+      "vl": 10,
+      "totalLeaveAvailed": 27,
+      "onDutyAvailed": 10,
+      "effectiveAttendance": 193,
+      "attendancePercentage": 87.7
+    },
+    "academicCourseResults": [],
+    "mentoring": {
+      "studentsAllotted": 20,
+      "slowLearnersIdentified": 3,
+      "top10Performers": 4,
+      "nilArrears": 15,
+      "moreThan2Arrears": 2,
+      "coachingClassAllotted": 10,
+      "coachingAvgAttendancePct": 85,
+      "eligiblePlacement": 18,
+      "participatedCompetitions": 5,
+      "wonPrizeCompetitions": 2,
+      "placedAsOnDate": 16,
+      "higherStudiesOrEntrepreneur": 2,
+      "counselingSessionsNos": 8,
+      "parentCommunicationCount": 12,
+      "outcomeOfMentoring": "Improved student pass percentage and project submissions.",
+      "actionPlanAcademicImprovement": "Conduct extra tutorial classes for struggling students.",
+      "actionPlanPlacementImprovement": "Provide mock technical interviews."
+    },
+    "phdProfile": {
+      "status": "Completed",
+      "universityOrInstitution": "SRM Institute of Science and Technology",
+      "probableCompletionYear": "2020",
+      "guideshipRecognized": true,
+      "universityRecognizedBy": "SRMIST",
+      "specializationArea": "Computer Science & Engineering (CSE)",
+      "ongoingScholarsPT": 2,
+      "ongoingScholarsFT": 1,
+      "completedScholars": 3
+    },
+    "industryCollab": {
+      "industriesIdentified": 5,
+      "industriesContacted": 4,
+      "convertedToCollaboration": 2,
+      "studentsPlacedConnect": 8,
+      "internshipsWithStipend": 4,
+      "internshipsWithoutStipend": 6,
+      "liveProjectsInvolved": 2
+    }
+  },
+  "cat1": {
+    "teachingLoad": {
+      "selfScore": 10,
+      "hodScore": 8,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "eContent": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "innovativePedagogy": {
+      "selfScore": 15,
+      "hodScore": 15,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "remedialTeaching": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examDuties": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "moocDevelopment": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "nptelCompletion": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "certifications": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "examResults": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "copoAttainment": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "industryConnect": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "studentGuiding": {
+      "selfScore": 10,
+      "hodScore": 10,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "deptContribution": {
+      "selfScore": 9,
+      "hodScore": 9,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "teachingLoadTable": [],
+    "learningMaterialsTable": [],
+    "innovativePedagogyTable": [],
+    "slowLearnersTable": [],
+    "examDutiesTable": [],
+    "moocTable": [],
+    "nptelTable": [],
+    "certificationsTable": [],
+    "examResultsTable": [],
+    "copoTable": [],
+    "industryConnectTable": [],
+    "studentCompetitionsTable": [],
+    "studentStartupsTable": [],
+    "deptContributionsTable": [],
+    "totalSelfScore": 106,
+    "totalHodScore": 104
+  },
+  "cat2": {
+    "communityService": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionCommittees": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "workshopsWebinars": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "fdpAttended": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "professionalMemberships": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "intlEventsOrganized": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "natlEventsOrganized": {
+      "selfScore": 3,
+      "hodScore": 3,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "stateEventsOrganized": {
+      "selfScore": 2,
+      "hodScore": 2,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "lecturesChaired": {
+      "selfScore": 4,
+      "hodScore": 4,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "brandBuilding": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "conferencePapers": {
+      "selfScore": 5,
+      "hodScore": 5,
+      "proofUrl": "https://example.com/proof.pdf"
+    },
+    "communityServiceTable": [],
+    "professionCommitteesTable": [],
+    "workshopsWebinarsTable": [],
+    "fdpAttendedTable": [],
+    "professionalMembershipsTable": [],
+    "eventsOrganizedTable": [],
+    "deliveredLecturesTable": [],
+    "brandBuildingTable": [],
+    "conferencePapersTable": [],
+    "totalSelfScore": 46,
+    "totalHodScore": 46
+  },
+  "cat3": {
+    "journals": [
+      {
+        "id": "j-EMP1001-1",
+        "title": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journalName": "Journal of Network and Computer Applications",
+        "indexing": "SCI",
+        "quartile": "Q1",
+        "authorPosition": "First",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.1",
+        "proofUrl": "",
+        "calculatedScore": 15.0
+      },
+      {
+        "id": "j-EMP1001-2",
+        "title": "DEMO: Empirical Analysis of Quantum Algorithms",
+        "journalName": "Applied Soft Computing",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.2",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      },
+      {
+        "id": "j-EMP1001-3",
+        "title": "DEMO: Empirical Analysis of Deep Edge Inference",
+        "journalName": "Multimedia Tools and Applications",
+        "indexing": "SCI",
+        "quartile": "Q2",
+        "authorPosition": "Corresponding",
+        "numberOfAuthors": 4,
+        "doiLink": "https://doi.org/10.1007/s.demo.emp1001.3",
+        "proofUrl": "",
+        "calculatedScore": 10.0
+      }
+    ],
+    "citationsScopus": [
+      {
+        "id": "cs-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "citationCount": 159,
+        "selfCitationsRemoved": true,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "citationsQ1": [
+      {
+        "id": "cq1-EMP1001-1",
+        "paperTitle": "DEMO: Empirical Analysis of Distributed Consensus",
+        "journal": "Journal of Network and Computer Applications",
+        "year": 2024,
+        "quartile": "Q1",
+        "q1CitationCount": 45,
+        "hasInstitutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "consultancy": [
+      {
+        "id": "con-EMP1001-1",
+        "projectTitle": "Department Technical Training \u2014 Distributed Consensus",
+        "clientName": "Regional Tech Partner",
+        "consultancyPeriod": "2025",
+        "amountReceived": 110000,
+        "institutionalAccountReceived": true,
+        "sanctionNo": "CON/EMP1001/2025",
+        "proofUrl": ""
+      }
+    ],
+    "patents": [
+      {
+        "id": "pat-EMP1001-1",
+        "title": "Novel Distributed Consensus Method",
+        "appNumber": "202541062442",
+        "status": "Published",
+        "inventorPosition": "First Inventor",
+        "institutionalAffiliation": true,
+        "proofUrl": ""
+      }
+    ],
+    "phdSupervisionTable": [
+      {
+        "id": "phd-EMP1001-1",
+        "scholarName": "Scholar EMP1001-A",
+        "researchTitle": "Applied Distributed Consensus Investigation",
+        "role": "Guide",
+        "status": "Registered",
+        "mode": "Part-Time",
+        "yearRegGrad": "2023",
+        "yearCompletion": "2025",
+        "proofUrl": ""
+      }
+    ],
+    "researchAwardsTable": [],
+    "fundedProjects": [
+      {
+        "id": "fp-EMP1001-1",
+        "projectTitle": "Seed Grant Proposal on Quantum Algorithms",
+        "agency": "SRM Selective Excellence / TNSCST",
+        "role": "PI",
+        "status": "Sanctioned",
+        "amountSanctioned": 250000,
+        "sanctionNoDate": "TNSCST/2025/112",
+        "duration": "12 Months",
+        "institutionalApproval": true,
+        "proofUrl": ""
+      }
+    ],
+    "industryUseCases": [
+      {
+        "id": "uc-EMP1001-1",
+        "title": "Collaborative Use Case on Distributed Consensus",
+        "partnerName": "Industry Partner Lab",
+        "role": "Team Member",
+        "deliverableType": "Technical Implementation",
+        "implementationPeriod": "2025",
+        "status": "Implemented",
+        "proofUrl": ""
+      }
+    ],
+    "totalSelfScore": 86.0,
+    "totalHodScore": 86.0
+  },
+  "duties": {
+    "assignedDuties": [
+      "Departmental NAAC Coordinator",
+      "Timetable In-charge"
+    ],
+    "pastDeptContributions": "Supported curriculum design and lab maintenance",
+    "pastInstContributions": "Active Member in NAAC Steering Committee",
+    "futureDeptRolesWished": "Research & Consultancy Coordinator",
+    "futureInstRolesWished": "Academic Audit Cell Member"
+  },
+  "undertaking": {
+    "publicationsSci": 2,
+    "publicationsScopus": 3,
+    "proposalsToSubmit": 1,
+    "proposalsToGet": 1,
+    "consultancyMinAmount": 50000,
+    "patentsPublish": 1,
+    "patentsGrant": 0,
+    "citationsTarget": 25,
+    "q1CitationsTarget": 10,
+    "workshopsToOrganize": 2,
+    "mouOutcomes": 1,
+    "nptelTarget": 1,
+    "pursuingPhdTarget": "On Track",
+    "phdGuideshipTarget": "Active",
+    "scholarsPtTarget": 2,
+    "scholarsFtTarget": 1,
+    "admissionHelpTarget": 5,
+    "memosIssued": false,
+    "disciplinaryAction": false,
+    "lastYearCompliance": []
+  },
+  "selfScoreTotal": 78.0,
+  "hodScoreTotal": 78.0,
+  "hoiScoreTotal": 78.0,
+  "grade": "Grade B",
+  "updatedAt": "2025-01-15T10:00:00Z",
+  "revisionFlags": [],
+  "revisionRemarks": "",
+  "hodRemarks": "[DEMO DATA] Appraisal in draft stage, ready for demonstration.",
+  "customFields": {
+    "isDemoData": true,
+    "demoLabel": "DEMO / MOCK DATA"
+  },
+  "hoiRemarks": ""
+}
 ];
 
 export const SEED_APPRAISALS: AppraisalRecord[] = INITIAL_APPRAISALS;
