@@ -1,5 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
+import {
+  buildStandardizedFileName,
+  deriveAcademicYear,
+  isSupportedDocumentFile,
+  MAX_UPLOAD_SIZE_BYTES,
+} from '@/lib/fileNaming';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
 const supabaseSecretKey = process.env.NEXT_PUBLIC_SUPABASE_SECRET_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
@@ -12,51 +18,65 @@ export async function POST(req: NextRequest) {
   try {
     const formData = await req.formData();
     const file = formData.get('file') as File | null;
-    const facultyId = (formData.get('facultyId') as string) || 'general';
-    const criterionKey = (formData.get('criterionKey') as string) || 'proof';
+    const facultyId = (formData.get('facultyId') as string) || 'EMP000';
+    const facultyName = (formData.get('facultyName') as string) || 'Faculty';
+    const department = (formData.get('department') as string) || 'Department';
+    const documentType = (formData.get('documentType') as string) || (formData.get('criterionKey') as string) || 'SupportingDocument';
+    const academicYear = (formData.get('academicYear') as string) || deriveAcademicYear();
 
     if (!file) {
       return NextResponse.json({ error: 'No file provided' }, { status: 400 });
     }
 
-    // Check file type: only PDF allowed
-    const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
-    if (!isPdf) {
-      return NextResponse.json({ error: 'Only PDF documents (.pdf) are allowed' }, { status: 400 });
+    // Validate supported formats: PDF, DOC, DOCX, JPG, PNG
+    if (!isSupportedDocumentFile(file.name, file.type)) {
+      return NextResponse.json(
+        { error: 'Unsupported file format. Allowed formats: PDF, DOC, DOCX, JPG, PNG.' },
+        { status: 400 }
+      );
     }
 
     // Check size limit: 1MB (1 * 1024 * 1024 bytes)
-    const MAX_SIZE = 1 * 1024 * 1024;
-    if (file.size > MAX_SIZE) {
+    if (file.size > MAX_UPLOAD_SIZE_BYTES) {
       return NextResponse.json(
-        { error: `File size exceeds 1MB limit (${(file.size / (1024 * 1024)).toFixed(2)}MB). Please upload a PDF under 1MB.` },
+        { error: `File size exceeds 1MB limit (${(file.size / (1024 * 1024)).toFixed(2)}MB). Please upload a file under 1MB.` },
         { status: 400 }
       );
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
-    const sanitizedKey = criterionKey.replace(/[^a-zA-Z0-9_-]/g, '_');
-    const timestamp = Date.now();
-    const cleanFileName = `${facultyId}/${sanitizedKey}_${timestamp}.pdf`;
+    const standardizedFileName = buildStandardizedFileName({
+      empId: facultyId,
+      facultyName,
+      department,
+      documentType,
+      academicYear,
+      originalFileName: file.name,
+    });
+
+    // Ensure unique storage path to avoid duplicate overwrite while preserving standardized filename
+    const uniqueFolder = `${facultyId}/${Date.now()}`;
+    const storagePath = `${uniqueFolder}/${standardizedFileName}`;
 
     // Upload to Supabase Storage bucket 'proof-documents'
     if (supabaseAdmin) {
       const { data: uploadData, error: uploadError } = await supabaseAdmin.storage
         .from('proof-documents')
-        .upload(cleanFileName, buffer, {
-          contentType: 'application/pdf',
-          upsert: true,
+        .upload(storagePath, buffer, {
+          contentType: file.type || 'application/octet-stream',
+          upsert: false,
         });
 
       if (!uploadError && uploadData) {
         const { data: pubData } = supabaseAdmin.storage
           .from('proof-documents')
-          .getPublicUrl(cleanFileName);
+          .getPublicUrl(storagePath);
 
         return NextResponse.json({
           success: true,
           url: pubData.publicUrl,
-          fileName: file.name,
+          fileName: standardizedFileName,
+          originalFileName: file.name,
           size: file.size,
         });
       }
@@ -66,11 +86,13 @@ export async function POST(req: NextRequest) {
 
     // Fallback: Data URL if storage unavailable
     const base64 = buffer.toString('base64');
-    const dataUrl = `data:application/pdf;base64,${base64}`;
+    const mime = file.type || 'application/pdf';
+    const dataUrl = `data:${mime};base64,${base64}`;
     return NextResponse.json({
       success: true,
       url: dataUrl,
-      fileName: file.name,
+      fileName: standardizedFileName,
+      originalFileName: file.name,
       size: file.size,
     });
   } catch (error: any) {

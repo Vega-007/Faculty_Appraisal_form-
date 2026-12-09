@@ -2,10 +2,10 @@
  * SRMIST Institutional Faculty Definitions and Department Mappings
  * 
  * 4 Institutional Faculty Units:
- * 1. Faculty of Science and Humanities (FSH)
+ * 1. Faculty of Liberal Arts and Business Studies (FLABS)
  * 2. Faculty of Engineering & Technology (E&T)
  * 3. Faculty of Management
- * 4. B.Arch
+ * 4. SEAD (School of Environment, Architecture & Design)
  */
 
 export type InstitutionalFacultyKey = 'FSH' | 'ET' | 'MANAGEMENT' | 'BARCH';
@@ -29,11 +29,11 @@ export interface InstitutionalFacultyOption {
 export const INSTITUTIONAL_FACULTIES: InstitutionalFacultyOption[] = [
   {
     key: 'FSH',
-    code: 'FSH',
-    name: 'Faculty of Science and Humanities',
-    shortName: 'FSH',
-    description: 'Sciences, Humanities, Computer Applications, Commerce, Media & Arts',
-    badge: 'Science & Humanities',
+    code: 'FLABS',
+    name: 'Faculty of Liberal Arts and Business Studies (FLABS)',
+    shortName: 'FLABS',
+    description: 'Liberal Arts, Sciences, Computer Applications, Commerce, Media & Business Studies',
+    badge: 'FLABS • Liberal Arts & Business',
     colorScheme: {
       primary: 'blue',
       border: 'border-blue-200 hover:border-blue-500',
@@ -74,11 +74,11 @@ export const INSTITUTIONAL_FACULTIES: InstitutionalFacultyOption[] = [
   },
   {
     key: 'BARCH',
-    code: 'B.Arch',
-    name: 'B.Arch (Architecture & Design)',
-    shortName: 'B.Arch',
+    code: 'SEAD',
+    name: 'SEAD (School of Environment, Architecture & Design)',
+    shortName: 'SEAD',
     description: 'School of Environment, Architecture, Interior Design & Urban Planning',
-    badge: 'Architecture & Design',
+    badge: 'SEAD • Architecture & Design',
     colorScheme: {
       primary: 'amber',
       border: 'border-amber-200 hover:border-amber-500',

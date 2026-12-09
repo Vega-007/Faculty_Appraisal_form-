@@ -44,6 +44,7 @@ import {
   ArrowLeft,
   GripVertical,
   ChevronRight,
+  Clock,
 } from 'lucide-react';
 
 import * as XLSX from 'xlsx';
@@ -191,6 +192,27 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
   const [draggedItemIdx, setDraggedItemIdx] = useState<number | null>(null);
   const [isRowDraggable, setIsRowDraggable] = useState<number | null>(null);
   const [showStatusPopover, setShowStatusPopover] = useState<boolean>(false);
+  const [showPendingModal, setShowPendingModal] = useState<boolean>(false);
+  const [pendingDeptFilter, setPendingDeptFilter] = useState<string>('ALL');
+  const [pendingStatusFilter, setPendingStatusFilter] = useState<'ALL' | 'DRAFT' | 'SUBMITTED'>('ALL');
+
+  const pendingSubmissionsData = useMemo(() => {
+    const seen = new Set<string>();
+    const list: AppraisalRecord[] = [];
+    for (const a of appraisals) {
+      if (!a) continue;
+      const key = a.empId || a.id;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      if (a.status === 'DRAFT' || a.status === 'SUBMITTED') {
+        list.push(a);
+      }
+    }
+    const notSubmitted = list.filter((a) => a.status === 'DRAFT').length;
+    const awaitingHod = list.filter((a) => a.status === 'SUBMITTED').length;
+    const depts = Array.from(new Set(list.map((a) => a.department).filter(Boolean))).sort();
+    return { list, notSubmitted, awaitingHod, total: list.length, depts };
+  }, [appraisals]);
 
   const triggerToast = (msg: string, type: 'success' | 'error' = 'success') => {
     setToast({ msg, type });
@@ -1570,7 +1592,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                       </div>
                       <div className="min-w-0">
                         <h4 className="font-bold text-sm text-slate-900 truncate">SRMIST</h4>
-                        <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FSH, Management, B.Arch</p>
+                        <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FLABS, Management, SEAD</p>
                       </div>
                     </div>
                     <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
@@ -2034,7 +2056,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                               </div>
                               <div className="min-w-0">
                                 <h4 className="font-bold text-sm text-slate-900 truncate">SRMIST</h4>
-                                <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FSH, Management, B.Arch</p>
+                                <p className="text-[11px] text-slate-500 font-medium truncate">E&amp;T, FLABS, Management, SEAD</p>
                               </div>
                             </div>
                             <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shrink-0">
@@ -2375,7 +2397,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             <Building2 className="w-3.5 h-3.5" />
                           </div>
                           <div className="min-w-0">
-                            <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FSH</p>
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'FLABS' ? 'text-indigo-800' : 'text-slate-800'}`}>FLABS</p>
                             <p className="text-[10px] text-slate-500 truncate">Science &amp; Humanities</p>
                           </div>
                         </div>
@@ -2408,7 +2430,7 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                             className="w-full sm:w-auto text-xs py-1.5 px-3"
                             icon={<ChevronRight className="w-3.5 h-3.5" />}
                           >
-                            <span>{selectedSchool === 'FLABS' ? 'Viewing FSH' : 'Explore FSH'}</span>
+                            <span>{selectedSchool === 'FLABS' ? 'Viewing FLABS' : 'Explore FLABS'}</span>
                           </Button>
                         </div>
                       </div>
@@ -2459,16 +2481,16 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                         </div>
                       </div>
 
-                      {/* Row 4: B.Arch */}
-                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'B.Arch' ? 'bg-amber-50/50' : 'hover:bg-slate-50'
+                      {/* Row 4: SEAD */}
+                      <div className={`p-4 flex flex-col sm:flex-row sm:items-center gap-4 transition-colors ${selectedSchool === 'SEAD' ? 'bg-amber-50/50' : 'hover:bg-slate-50'
                         }`}>
                         <div className="flex items-center gap-3 w-48 shrink-0">
                           <div className="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 border border-amber-200 shadow-2xs">
                             <Award className="w-3.5 h-3.5" />
                           </div>
                           <div className="min-w-0">
-                            <p className={`text-xs font-bold truncate ${selectedSchool === 'B.Arch' ? 'text-amber-800' : 'text-slate-800'}`}>B.Arch</p>
-                            <p className="text-[10px] text-slate-500 truncate">SEAD Architecture</p>
+                            <p className={`text-xs font-bold truncate ${selectedSchool === 'SEAD' ? 'text-amber-800' : 'text-slate-800'}`}>SEAD</p>
+                            <p className="text-[10px] text-slate-500 truncate">SEAD Architecture &amp; Design</p>
                           </div>
                         </div>
 
@@ -2494,13 +2516,13 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
 
                         <div className="shrink-0">
                           <Button
-                            variant={selectedSchool === 'B.Arch' ? 'primary' : 'secondary'}
+                            variant={selectedSchool === 'SEAD' ? 'primary' : 'secondary'}
                             size="sm"
-                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'B.Arch')}
+                            onClick={() => handleSelectSchool('SRM Ramapuram Campus', 'SRM Institute of Science & Technology (SRMIST)', 'SEAD')}
                             className="w-full sm:w-auto text-xs py-1.5 px-3"
                             icon={<ChevronRight className="w-3.5 h-3.5" />}
                           >
-                            <span>{selectedSchool === 'B.Arch' ? 'Viewing B.Arch' : 'Explore B.Arch'}</span>
+                            <span>{selectedSchool === 'SEAD' ? 'Viewing SEAD' : 'Explore SEAD'}</span>
                           </Button>
                         </div>
                       </div>
@@ -2508,9 +2530,9 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                   </div>
                 )}
 
-                {/* ── PERFORMANCE STATISTICS (4 CARDS) ── */}
+                {/* ── PERFORMANCE STATISTICS (5 CARDS) ── */}
                 {showDetailView && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 shrink-0">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 shrink-0">
 
                     {/* Card 1: Total Faculty */}
                     <div
@@ -2600,6 +2622,28 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
                       </div>
                       <div className="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 shadow-2xs">
                         <Award className="w-5 h-5 text-rose-600" />
+                      </div>
+                    </div>
+
+                    {/* Card 5: Pending Submissions */}
+                    <div
+                      onClick={() => setShowPendingModal(true)}
+                      className="bg-white border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/20 rounded-xl p-3.5 sm:p-4 shadow-xs flex items-center justify-between gap-3.5 cursor-pointer transition-all hover:scale-[1.01]"
+                      title="Click to view detailed pending faculty submissions"
+                    >
+                      <div className="min-w-0">
+                        <p className={`${typography.displayStat} text-indigo-900`}>
+                          {pendingSubmissionsData.total}
+                        </p>
+                        <p className={`${typography.labelMicro} mt-1 truncate text-indigo-800 font-bold`}>
+                          Pending Submissions
+                        </p>
+                        <p className="text-[11px] text-indigo-700 font-medium mt-0.5 truncate">
+                          {pendingSubmissionsData.notSubmitted} Not Submitted · {pendingSubmissionsData.awaitingHod} Awaiting HOD
+                        </p>
+                      </div>
+                      <div className="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 border border-indigo-200 flex items-center justify-center shrink-0 shadow-2xs">
+                        <Clock className="w-5 h-5 text-indigo-600" />
                       </div>
                     </div>
                   </div>
@@ -3334,6 +3378,96 @@ export const AdminChairmanView: React.FC<AdminChairmanViewProps> = ({
             setIsAutoPrintFullForm(false);
           }}
         />
+      )}
+
+      {/* ── PENDING SUBMISSIONS DETAILED MODAL ── */}
+      {showPendingModal && (
+        <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-4xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+            <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <h3 className={typography.h3}>Pending Faculty Submissions ({pendingSubmissionsData.total})</h3>
+                <p className="text-xs text-slate-500">
+                  {pendingSubmissionsData.notSubmitted} Not Submitted (Draft) &bull; {pendingSubmissionsData.awaitingHod} Submitted (Awaiting HOD Review)
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowPendingModal(false)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="px-5 py-2.5 border-b border-slate-200 flex items-center gap-2 flex-wrap bg-white">
+              <select
+                value={pendingDeptFilter}
+                onChange={(e) => setPendingDeptFilter(e.target.value)}
+                className="text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 outline-none"
+              >
+                <option value="ALL">All Departments ({pendingSubmissionsData.depts.length})</option>
+                {pendingSubmissionsData.depts.map((d) => <option key={d} value={d}>{d}</option>)}
+              </select>
+              <select
+                value={pendingStatusFilter}
+                onChange={(e) => setPendingStatusFilter(e.target.value as any)}
+                className="text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 outline-none"
+              >
+                <option value="ALL">All Pending (Draft + Submitted)</option>
+                <option value="DRAFT">Not Submitted (Draft)</option>
+                <option value="SUBMITTED">Awaiting HOD (Submitted)</option>
+              </select>
+            </div>
+            <div className="overflow-y-auto flex-1">
+              <table className="w-full text-left text-xs border-collapse">
+                <thead className="bg-slate-50 border-b border-slate-200 sticky top-0">
+                  <tr>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Faculty</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Department</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Designation</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Status</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600 text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {pendingSubmissionsData.list
+                    .filter((a) => {
+                      if (pendingDeptFilter !== 'ALL' && a.department !== pendingDeptFilter) return false;
+                      if (pendingStatusFilter !== 'ALL' && a.status !== pendingStatusFilter) return false;
+                      return true;
+                    })
+                    .map((a) => (
+                      <tr key={a.id} className="hover:bg-slate-50">
+                        <td className="px-4 py-2.5 font-semibold text-slate-800">
+                          {a.facultyName} <span className="text-slate-400 font-mono">({a.empId})</span>
+                        </td>
+                        <td className="px-4 py-2.5 text-slate-600">{a.department}</td>
+                        <td className="px-4 py-2.5 text-slate-600">{a.designation}</td>
+                        <td className="px-4 py-2.5">
+                          <StatusPill status={a.status} size="sm" />
+                        </td>
+                        <td className="px-4 py-2.5 text-right">
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => {
+                              setShowPendingModal(false);
+                              setViewRecord(a);
+                            }}
+                          >
+                            View Record
+                          </Button>
+                        </td>
+                      </tr>
+                    ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="px-5 py-3 bg-slate-50 border-t border-slate-200 flex justify-end">
+              <Button variant="secondary" size="sm" onClick={() => setShowPendingModal(false)}>Close</Button>
+            </div>
+          </div>
+        </div>
       )}
 
     </div>

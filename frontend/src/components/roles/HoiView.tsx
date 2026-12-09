@@ -19,6 +19,7 @@ import {
   CheckCircle2,
   Clock,
   ArrowLeft,
+  X,
 } from 'lucide-react';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
@@ -54,6 +55,8 @@ export const HoiView: React.FC<HoiViewProps> = ({
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
   const [selectedGradeModal, setSelectedGradeModal] = useState<GradeType | null>(null);
   const [viewFullModalRecord, setViewFullModalRecord] = useState<AppraisalRecord | null>(null);
+  const [showPendingModal, setShowPendingModal] = useState<boolean>(false);
+  const [pendingStatusFilter, setPendingStatusFilter] = useState<'ALL' | 'DRAFT' | 'SUBMITTED'>('ALL');
 
   const safeAppraisals = useMemo(() => (Array.isArray(appraisals) ? appraisals : []), [appraisals]);
 
@@ -89,16 +92,20 @@ export const HoiView: React.FC<HoiViewProps> = ({
     );
   }, [evaluatedRecords, selectedDept]);
 
-  // Consolidated Chairman-style statistics
+  // Consolidated Chairman-style statistics + Pending Submissions counts
   const stats = useMemo(() => {
     const total = deptScopedRecords.length;
     let gradeA = 0;
     let gradeB = 0;
     let gradeC = 0;
-    for (const { evalRes } of deptScopedRecords) {
+    let notSubmitted = 0;
+    let awaitingHod = 0;
+    for (const { record, evalRes } of deptScopedRecords) {
       if (evalRes.grade === 'Grade A') gradeA++;
       else if (evalRes.grade === 'Grade B') gradeB++;
       else gradeC++;
+      if (record.status === 'DRAFT') notSubmitted++;
+      else if (record.status === 'SUBMITTED') awaitingHod++;
     }
     const pct = (n: number) => (total > 0 ? ((n / total) * 100).toFixed(1) : '0.0');
     return {
@@ -109,6 +116,9 @@ export const HoiView: React.FC<HoiViewProps> = ({
       pctA: pct(gradeA),
       pctB: pct(gradeB),
       pctC: pct(gradeC),
+      notSubmitted,
+      awaitingHod,
+      totalPending: notSubmitted + awaitingHod,
     };
   }, [deptScopedRecords]);
 
@@ -252,8 +262,8 @@ export const HoiView: React.FC<HoiViewProps> = ({
           </div>
         </div>
 
-        {/* Chairman-Style KPI Summary Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {/* Chairman-Style KPI Summary Cards + Pending Submissions */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           <StatCard
             label="Total Faculty"
             value={stats.total}
@@ -289,6 +299,15 @@ export const HoiView: React.FC<HoiViewProps> = ({
             iconBg="bg-rose-50 text-rose-600 border border-rose-100"
             onClick={() => setSelectedGradeModal('Grade C')}
             className={gradeFilter === 'Grade C' ? 'ring-2 ring-rose-500' : ''}
+          />
+          <StatCard
+            label="Pending Submissions"
+            value={stats.totalPending}
+            subtext={`${stats.notSubmitted} Not Submitted · ${stats.awaitingHod} Awaiting HOD`}
+            icon={<Clock className="w-5 h-5" />}
+            iconBg="bg-indigo-50 text-indigo-600 border border-indigo-100"
+            onClick={() => setShowPendingModal(true)}
+            className="cursor-pointer hover:ring-2 hover:ring-indigo-400"
           />
         </div>
 
@@ -457,7 +476,9 @@ export const HoiView: React.FC<HoiViewProps> = ({
                     <th className={tableTokens.th}>Faculty</th>
                     <th className={tableTokens.th}>Department</th>
                     <th className={tableTokens.th}>Designation</th>
-                    <th className={`${tableTokens.th} text-center`}>Self / HOD Score</th>
+                    <th className={`${tableTokens.th} text-center`}>Self Score</th>
+                    <th className={`${tableTokens.th} text-center`}>HOD Score</th>
+                    <th className={`${tableTokens.th} text-center`}>Verification Committee Score</th>
                     <th className={`${tableTokens.th} text-center`}>Grade</th>
                     <th className={`${tableTokens.th} text-right`}>Action</th>
                   </tr>
@@ -465,38 +486,75 @@ export const HoiView: React.FC<HoiViewProps> = ({
                 <tbody className="divide-y divide-slate-100">
                   {filteredRecords.length === 0 ? (
                     <tr>
-                      <td colSpan={6} className="py-10 text-center text-xs text-slate-500">
+                      <td colSpan={8} className="py-10 text-center text-xs text-slate-500">
                         No faculty appraisal records match the selected filters.
                       </td>
                     </tr>
                   ) : (
-                    filteredRecords.map(({ record, evalRes }) => (
-                      <tr key={record.id} className="hover:bg-slate-50/80 transition-colors">
-                        <td className={tableTokens.td}>
-                          <div className="font-semibold text-slate-800">{record.facultyName}</div>
-                          <div className="text-[11px] text-slate-500">{record.empId}</div>
-                        </td>
-                        <td className={`${tableTokens.td} text-slate-700`}>{record.department}</td>
-                        <td className={`${tableTokens.td} text-slate-600`}>{record.designation}</td>
-                        <td className={`${tableTokens.td} text-center font-semibold text-slate-800`}>
-                          {evalRes.selfScoreTotal} / {evalRes.hodScoreTotal}
-                        </td>
-                        <td className={`${tableTokens.td} text-center`}>
-                          <GradeBadge grade={evalRes.grade} />
-                        </td>
-                        <td className={`${tableTokens.td} text-right`}>
-                          <Button
-                            variant="secondary"
-                            size="sm"
-                            onClick={() => setViewFullModalRecord(record)}
-                            className="gap-1.5"
-                          >
-                            <Eye className="w-3.5 h-3.5" />
-                            View Details
-                          </Button>
-                        </td>
-                      </tr>
-                    ))
+                    filteredRecords.map(({ record, evalRes }) => {
+                      const hasSelf = record.status !== 'DRAFT' || evalRes.selfScoreTotal > 0;
+                      const hasHod =
+                        record.status === 'HOD_APPROVED' ||
+                        record.status === 'HOI_APPROVED' ||
+                        record.status === 'LOCKED' ||
+                        Boolean(record.customFields?.hodEvaluatedAt);
+                      const hasVc =
+                        record.status === 'HOI_APPROVED' ||
+                        record.status === 'LOCKED' ||
+                        record.vcScoreTotal !== undefined ||
+                        record.customFields?.vcScoreTotal !== undefined ||
+                        record.customFields?.verificationStatus === 'VERIFIED';
+                      const vcScoreVal =
+                        record.vcScoreTotal ??
+                        record.customFields?.vcScoreTotal ??
+                        record.hoiScoreTotal;
+
+                      return (
+                        <tr key={record.id} className="hover:bg-slate-50/80 transition-colors">
+                          <td className={tableTokens.td}>
+                            <div className="font-semibold text-slate-800">{record.facultyName}</div>
+                            <div className="text-[11px] text-slate-500">{record.empId}</div>
+                          </td>
+                          <td className={`${tableTokens.td} text-slate-700`}>{record.department}</td>
+                          <td className={`${tableTokens.td} text-slate-600`}>{record.designation}</td>
+                          <td className={`${tableTokens.td} text-center font-semibold text-slate-800`}>
+                            {hasSelf ? (
+                              <span>{evalRes.selfScoreTotal}</span>
+                            ) : (
+                              <span className="text-[11px] text-slate-400 italic">Not Submitted</span>
+                            )}
+                          </td>
+                          <td className={`${tableTokens.td} text-center font-semibold text-blue-700`}>
+                            {hasHod ? (
+                              <span>{evalRes.hodScoreTotal}</span>
+                            ) : (
+                              <span className="text-[11px] text-slate-400 italic">Pending HOD</span>
+                            )}
+                          </td>
+                          <td className={`${tableTokens.td} text-center font-semibold text-teal-700`}>
+                            {hasVc && vcScoreVal !== undefined ? (
+                              <span>{vcScoreVal}</span>
+                            ) : (
+                              <span className="text-[11px] text-slate-400 italic">Pending VC</span>
+                            )}
+                          </td>
+                          <td className={`${tableTokens.td} text-center`}>
+                            <GradeBadge grade={evalRes.grade} />
+                          </td>
+                          <td className={`${tableTokens.td} text-right`}>
+                            <Button
+                              variant="secondary"
+                              size="sm"
+                              onClick={() => setViewFullModalRecord(record)}
+                              className="gap-1.5"
+                            >
+                              <Eye className="w-3.5 h-3.5" />
+                              View Details
+                            </Button>
+                          </td>
+                        </tr>
+                      );
+                    })
                   )}
                 </tbody>
               </table>
@@ -521,6 +579,84 @@ export const HoiView: React.FC<HoiViewProps> = ({
           record={viewFullModalRecord}
           onClose={() => setViewFullModalRecord(null)}
         />
+      )}
+
+      {/* Pending Submissions Detailed Modal */}
+      {showPendingModal && (
+        <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-4xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+            <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <h3 className={typography.h3}>Pending Faculty Submissions ({stats.totalPending})</h3>
+                <p className="text-xs text-slate-500">
+                  {stats.notSubmitted} Not Submitted (Draft) &bull; {stats.awaitingHod} Submitted (Awaiting HOD Review)
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowPendingModal(false)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="px-5 py-2.5 border-b border-slate-200 flex items-center gap-2 flex-wrap bg-white">
+              <select
+                value={selectedDept}
+                onChange={(e) => setSelectedDept(e.target.value)}
+                className="text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 outline-none"
+              >
+                <option value="ALL">All Departments ({departments.length})</option>
+                {departments.map((d) => <option key={d} value={d}>{d}</option>)}
+              </select>
+              <select
+                value={pendingStatusFilter}
+                onChange={(e) => setPendingStatusFilter(e.target.value as any)}
+                className="text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 outline-none"
+              >
+                <option value="ALL">All Pending (Draft + Submitted)</option>
+                <option value="DRAFT">Not Submitted (Draft)</option>
+                <option value="SUBMITTED">Awaiting HOD (Submitted)</option>
+              </select>
+            </div>
+            <div className="overflow-y-auto flex-1">
+              <table className="w-full text-left text-xs border-collapse">
+                <thead className="bg-slate-50 border-b border-slate-200 sticky top-0">
+                  <tr>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Faculty</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Department</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Designation</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Status</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {deptScopedRecords
+                    .filter(({ record }) => {
+                      if (pendingStatusFilter === 'ALL') {
+                        return record.status === 'DRAFT' || record.status === 'SUBMITTED';
+                      }
+                      return record.status === pendingStatusFilter;
+                    })
+                    .map(({ record }) => (
+                      <tr key={record.id} className="hover:bg-slate-50">
+                        <td className="px-4 py-2.5 font-semibold text-slate-800">
+                          {record.facultyName} <span className="text-slate-400 font-mono">({record.empId})</span>
+                        </td>
+                        <td className="px-4 py-2.5 text-slate-600">{record.department}</td>
+                        <td className="px-4 py-2.5 text-slate-600">{record.designation}</td>
+                        <td className="px-4 py-2.5">
+                          <StatusPill status={record.status} size="sm" />
+                        </td>
+                      </tr>
+                    ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="px-5 py-3 bg-slate-50 border-t border-slate-200 flex justify-end">
+              <Button variant="secondary" size="sm" onClick={() => setShowPendingModal(false)}>Close</Button>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );

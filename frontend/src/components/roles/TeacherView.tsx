@@ -51,6 +51,7 @@ import {
   getTierThresholds,
 } from '@/lib/scoring';
 import { PdfUploadField } from '@/components/ui/PdfUploadField';
+import { deriveAcademicYear } from '@/lib/fileNaming';
 import {
   Lock,
   Save,
@@ -75,6 +76,7 @@ import {
   Info,
   AlertTriangle,
   ArrowDown,
+  ShieldCheck,
 } from 'lucide-react';
 import { StatusPill } from '@/components/ui/StatusPill';
 import { Button } from '@/components/ui/Button';
@@ -1034,6 +1036,18 @@ function RevisionHistoryModal({
   );
 }
 
+const UploadMetaContext = React.createContext<{
+  empId: string;
+  facultyName: string;
+  department: string;
+  academicYear: string;
+}>({
+  empId: 'EMP000',
+  facultyName: 'Faculty',
+  department: 'Dept',
+  academicYear: '2026-27',
+});
+
 interface CriteriaRowProps {
   id?: string;
   number: string;
@@ -1056,6 +1070,7 @@ function CriteriaRow({
   id, number, title, description, maxScore, selfScore, onSelfScoreChange, proofUrl, onProofUrlChange, disabled, isFlagged, flagReason, flagItem, scoringGuideKey, onOpenGuide
 }: CriteriaRowProps) {
   const [showHistoryModal, setShowHistoryModal] = useState(false);
+  const uploadMeta = React.useContext(UploadMetaContext);
   const elementId = id || (scoringGuideKey ? `crit-${scoringGuideKey}` : undefined);
   return (
     <div id={elementId} className={`grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-4 p-3 sm:py-3.5 border rounded-lg transition-all duration-300 items-start ${isFlagged ? 'bg-red-50/70 border-2 border-red-400 shadow-md my-2 ring-2 ring-red-400/30' : 'border-slate-100 hover:border-slate-200 bg-white'}`}>
@@ -1134,9 +1149,13 @@ function CriteriaRow({
           value={proofUrl}
           onChange={(v) => !disabled && onProofUrlChange(v)}
           disabled={disabled}
-          facultyId={id}
+          facultyId={uploadMeta.empId}
+          facultyName={uploadMeta.facultyName}
+          department={uploadMeta.department}
+          documentType={`Criterion_${number}_${title.slice(0, 24)}`}
+          academicYear={uploadMeta.academicYear}
           criterionKey={number}
-          label="Document Proof (PDF ≤ 1MB)"
+          label="Document Proof (PDF/DOC/JPG/PNG ≤ 1MB)"
         />
       </div>
 
@@ -1377,6 +1396,9 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
         industryUseCases: app.cat3?.industryUseCases || [],
       } as any,
       revisionFlags: app.revisionFlags || [],
+      additionalAchievements: app.additionalAchievements || [],
+      facultySelfDeclaration: app.facultySelfDeclaration,
+      hodSelfDeclaration: app.hodSelfDeclaration,
     };
   };
 
@@ -1496,6 +1518,12 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
       } else if (firstMissing.includes('Duties')) {
         document.getElementById('sec-duties')?.scrollIntoView({ behavior: 'smooth' });
       }
+      return;
+    }
+
+    if (!data.facultySelfDeclaration?.accepted) {
+      showToast('Please accept the Faculty Self-Declaration before submitting your appraisal.', 'error');
+      document.getElementById('sec-faculty-declaration')?.scrollIntoView({ behavior: 'smooth' });
       return;
     }
 
@@ -1666,6 +1694,14 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
   };
 
   return (
+    <UploadMetaContext.Provider
+      value={{
+        empId: data.empId,
+        facultyName: data.facultyName,
+        department: data.department,
+        academicYear: deriveAcademicYear(data.monthYear),
+      }}
+    >
     <div className="flex flex-col h-full overflow-hidden bg-slate-50">
       {/* Toast Notification */}
       {toast && (
@@ -1817,7 +1853,7 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
             <SubHeader title="1.1 Basic & Institutional Information" />
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <Field label="1. Name of Institution" required hint="e.g. SRMIST, Faculty of Science & Humanities / Engineering">
-                <TextInput value={data.generalDetails.institutionName} onChange={(v) => patchGeneral({ institutionName: v })} disabled={isReadOnly} placeholder="SRMIST, Faculty of Science and Humanities" />
+                <TextInput value={data.generalDetails.institutionName} onChange={(v) => patchGeneral({ institutionName: v })} disabled={isReadOnly} placeholder="SRMIST, Faculty of Liberal Arts and Business Studies (FLABS)" />
               </Field>
               <Field label="2. Name of Faculty" required hint="Full official name as per University appointment letter">
                 <TextInput value={data.facultyName} onChange={(v) => setData((d) => ({ ...d, facultyName: v }))} disabled={isReadOnly} placeholder="Full Name" />
@@ -2248,8 +2284,8 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
             isReadOnly={isReadOnly}
             isFlagged={getFlagInfo('journals').isFlagged}
             flagReason={getFlagInfo('journals').reason}
-            onAdd={() => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: [...d.cat3.journals, { id: `j-${Date.now()}`, title: '', journalName: '', indexing: 'Scopus', quartile: 'Q1', authorPosition: 'First', numberOfAuthors: 2, doiLink: '', proofUrl: '', calculatedScore: 0 }] } }))}
-            headers={['Paper Title', 'Journal Name', 'Indexing', 'Quartile', 'Author Position', 'Authors', 'DOI / Link', 'Proof URL']}
+            onAdd={() => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: [...d.cat3.journals, { id: `j-${Date.now()}`, title: '', journalName: '', indexing: 'Scopus', quartile: 'Q1', impactFactor: 0, authorPosition: 'First', numberOfAuthors: 2, doiLink: '', proofUrl: '', calculatedScore: 0 }] } }))}
+            headers={['Paper Title', 'Journal Name', 'Indexing', 'Quartile', 'Impact Factor', 'Author Position', 'Authors', 'DOI / Link', 'Proof Document']}
             emptyText="No journal publications added."
             rows={data.cat3.journals.map((j) => (
               <tr key={j.id}>
@@ -2257,13 +2293,45 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
                 <td><TextInput value={j.journalName} onChange={(v) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, journalName: v } : x) } }))} disabled={isReadOnly} placeholder="Journal name" /></td>
                 <td><select value={j.indexing} onChange={(e) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, indexing: e.target.value as any } : x) } }))} disabled={isReadOnly} className="text-xs border rounded p-1"><option>SCI</option><option>Scopus</option><option>Other</option></select></td>
                 <td><select value={j.quartile || 'None'} onChange={(e) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, quartile: e.target.value as any } : x) } }))} disabled={isReadOnly} className="text-xs border rounded p-1"><option>Q1</option><option>Q2</option><option>Q3</option><option>Q4</option><option>None</option></select></td>
+                <td>
+                  <input
+                    type="number"
+                    min={0}
+                    step="0.01"
+                    value={j.impactFactor ?? ''}
+                    disabled={isReadOnly}
+                    placeholder="0.00"
+                    onChange={(e) => {
+                      const raw = e.target.value;
+                      if (raw === '') {
+                        setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, impactFactor: undefined } : x) } }));
+                        return;
+                      }
+                      const num = Number(raw);
+                      if (!Number.isNaN(num) && num >= 0) {
+                        setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, impactFactor: num } : x) } }));
+                      }
+                    }}
+                    className="w-20 text-xs text-center font-semibold border border-slate-200 rounded px-2 py-1 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400 disabled:bg-slate-50"
+                  />
+                </td>
                 <td><select value={j.authorPosition || 'Other'} onChange={(e) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, authorPosition: e.target.value as any } : x) } }))} disabled={isReadOnly} className="text-xs border rounded p-1"><option value="First">First</option><option value="Corresponding">Corresponding</option><option value="Supervisor">Supervisor</option><option value="Other">Other</option></select></td>
                 <td><NumberInput value={j.numberOfAuthors ?? 1} onChange={(v) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, numberOfAuthors: v } : x) } }))} disabled={isReadOnly} /></td>
                 <td><TextInput value={j.doiLink || ''} onChange={(v) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, doiLink: v } : x) } }))} disabled={isReadOnly} placeholder="DOI link" /></td>
                 <td>
-                  <div className="flex items-center gap-1">
-                    <TextInput value={j.proofUrl || ''} onChange={(v) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, proofUrl: v } : x) } }))} disabled={isReadOnly} placeholder="Drive link / NA" />
-                    {!isReadOnly && <button onClick={() => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.filter((x) => x.id !== j.id) } }))} className="text-slate-300 hover:text-red-500"><Trash2 className="w-3.5 h-3.5" /></button>}
+                  <div className="flex items-center gap-1.5 min-w-[180px]">
+                    <PdfUploadField
+                      value={j.proofUrl || ''}
+                      onChange={(v) => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.map((x) => x.id === j.id ? { ...x, proofUrl: v } : x) } }))}
+                      disabled={isReadOnly}
+                      facultyId={data.empId}
+                      facultyName={data.facultyName}
+                      department={data.department}
+                      documentType="ResearchPublication"
+                      academicYear={deriveAcademicYear(data.monthYear)}
+                      label=""
+                    />
+                    {!isReadOnly && <button onClick={() => setData((d) => ({ ...d, cat3: { ...d.cat3, journals: d.cat3.journals.filter((x) => x.id !== j.id) } }))} className="text-slate-300 hover:text-red-500 shrink-0"><Trash2 className="w-3.5 h-3.5" /></button>}
                   </div>
                 </td>
               </tr>
@@ -2430,6 +2498,144 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
               <TextInput value={data.duties.futureInstRolesWished} onChange={(v) => setData((d) => ({ ...d, duties: { ...d.duties, futureInstRolesWished: v } }))} disabled={isReadOnly} placeholder="e.g. IIC Cell Lead or NA" />
             </Field>
           </div>
+        </div>
+
+        {/* ════════════════════════════════════════════════════════════
+            ADDITIONAL NOTES / ACHIEVEMENTS (DYNAMIC MULTI-ENTRY)
+        ════════════════════════════════════════════════════════════ */}
+        <SectionHeader
+          id="sec-achievements"
+          icon={<Award className="w-4 h-4 text-blue-600" />}
+          title="6. Additional Notes & Special Achievements"
+          subtitle="Add any additional academic, research, or institutional achievements with supporting proof"
+        />
+
+        <div className="bg-white border border-slate-200 rounded-lg shadow-sm p-6 mb-8 space-y-4">
+          <div className="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <h4 className="text-sm font-bold text-slate-800">Additional Achievements &amp; Notes</h4>
+              <p className="text-xs text-slate-500">
+                Add as many achievements as needed. Each entry supports an optional supporting document.
+              </p>
+            </div>
+            {!isReadOnly && (
+              <Button
+                type="button"
+                variant="secondary"
+                size="sm"
+                onClick={() =>
+                  setData((d) => ({
+                    ...d,
+                    additionalAchievements: [
+                      ...(d.additionalAchievements || []),
+                      {
+                        id: `ach-${Date.now()}`,
+                        title: '',
+                        description: '',
+                        proofUrl: '',
+                        createdAt: new Date().toISOString(),
+                      },
+                    ],
+                  }))
+                }
+                icon={<Plus className="w-3.5 h-3.5 text-blue-600" />}
+                className="border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100 font-semibold"
+              >
+                Add Another
+              </Button>
+            )}
+          </div>
+
+          {(!data.additionalAchievements || data.additionalAchievements.length === 0) ? (
+            <div className="text-xs text-slate-400 italic py-4 text-center border border-dashed border-slate-200 rounded-lg bg-slate-50/50">
+              No additional achievements added yet.
+              {!isReadOnly && ' Click "Add Another" above to add an achievement or note.'}
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {data.additionalAchievements.map((ach, idx) => (
+                <div
+                  key={ach.id}
+                  className="p-4 border border-slate-200 rounded-xl bg-slate-50/60 space-y-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-slate-700 uppercase tracking-wide">
+                      Achievement #{idx + 1}
+                    </span>
+                    {!isReadOnly && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setData((d) => ({
+                            ...d,
+                            additionalAchievements: (d.additionalAchievements || []).filter((x) => x.id !== ach.id),
+                          }))
+                        }
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-rose-600 hover:text-rose-800 cursor-pointer"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                        <span>Remove</span>
+                      </button>
+                    )}
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <Field label="Achievement / Note Title" required>
+                      <TextInput
+                        value={ach.title}
+                        onChange={(v) =>
+                          setData((d) => ({
+                            ...d,
+                            additionalAchievements: (d.additionalAchievements || []).map((x) =>
+                              x.id === ach.id ? { ...x, title: v } : x
+                            ),
+                          }))
+                        }
+                        disabled={isReadOnly}
+                        placeholder="e.g. Best Paper Award, Keynote Speaker, Patent Milestone..."
+                      />
+                    </Field>
+                    <div className="flex flex-col justify-end">
+                      <PdfUploadField
+                        value={ach.proofUrl || ''}
+                        storedFileName={ach.fileName}
+                        onChange={(url, stdName) =>
+                          setData((d) => ({
+                            ...d,
+                            additionalAchievements: (d.additionalAchievements || []).map((x) =>
+                              x.id === ach.id ? { ...x, proofUrl: url, fileName: stdName } : x
+                            ),
+                          }))
+                        }
+                        disabled={isReadOnly}
+                        facultyId={data.empId}
+                        facultyName={data.facultyName}
+                        department={data.department}
+                        documentType={`Achievement_${idx + 1}`}
+                        academicYear={deriveAcademicYear(data.monthYear)}
+                        label="Supporting Document (Optional, ≤ 1MB)"
+                      />
+                    </div>
+                  </div>
+                  <Field label="Description & Impact">
+                    <TextArea
+                      value={ach.description}
+                      onChange={(v) =>
+                        setData((d) => ({
+                          ...d,
+                          additionalAchievements: (d.additionalAchievements || []).map((x) =>
+                            x.id === ach.id ? { ...x, description: v } : x
+                          ),
+                        }))
+                      }
+                      disabled={isReadOnly}
+                      placeholder="Describe the achievement, context, and institutional impact..."
+                      rows={2}
+                    />
+                  </Field>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
 
         {/* ════════════════════════════════════════════════════════════
@@ -2627,9 +2833,93 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
             </div>
           </div>
 
-          {/* Declaration Statement */}
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-600 leading-relaxed italic">
-            <strong>Faculty Confirmation &amp; Declaration:</strong> I hereby confirm that all details and documents relevant to my Annual Performance Appraisal Form submitted by me are true to the best of my knowledge and have been clarified and verified in my presence by the verifying team.
+          {/* Faculty Self-Declaration (Mandatory Before Submission) */}
+          <div
+            id="sec-faculty-declaration"
+            className={`p-5 rounded-xl border-2 space-y-3 transition-colors ${
+              data.facultySelfDeclaration?.accepted
+                ? 'bg-emerald-50/70 border-emerald-300'
+                : 'bg-amber-50/60 border-amber-300'
+            }`}
+          >
+            <div className="flex items-center justify-between flex-wrap gap-2">
+              <div className="flex items-center gap-2">
+                <ShieldCheck className={`w-5 h-5 ${data.facultySelfDeclaration?.accepted ? 'text-emerald-600' : 'text-amber-600'}`} />
+                <h4 className="text-sm font-bold text-slate-900">
+                  Faculty Self-Declaration <span className="text-rose-600">*</span>
+                </h4>
+              </div>
+              <span
+                className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold ${
+                  data.facultySelfDeclaration?.accepted
+                    ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
+                    : 'bg-amber-100 text-amber-800 border border-amber-200'
+                }`}
+              >
+                {data.facultySelfDeclaration?.accepted ? 'Accepted & Signed' : 'Pending Acceptance'}
+              </span>
+            </div>
+
+            <p className="text-xs text-slate-700 leading-relaxed">
+              I hereby declare that all information, academic records, research publications, impact factors, achievements, and supporting documents submitted in this Annual Performance Appraisal Form are true, accurate, and complete to the best of my knowledge and belief.
+            </p>
+
+            <label className={`flex items-start gap-2.5 text-xs font-semibold text-slate-800 ${isReadOnly ? 'cursor-default' : 'cursor-pointer'}`}>
+              <input
+                type="checkbox"
+                checked={Boolean(data.facultySelfDeclaration?.accepted)}
+                disabled={isReadOnly}
+                onChange={(e) => {
+                  if (isReadOnly) return;
+                  const checked = e.target.checked;
+                  const statement =
+                    'I hereby declare that all information, academic records, research publications, impact factors, achievements, and supporting documents submitted in this Annual Performance Appraisal Form are true, accurate, and complete to the best of my knowledge and belief.';
+                  setData((d) => ({
+                    ...d,
+                    facultySelfDeclaration: checked
+                      ? {
+                          accepted: true,
+                          acceptedByEmpId: d.empId,
+                          acceptedByName: d.facultyName,
+                          acceptedAt: new Date().toISOString(),
+                          statement,
+                        }
+                      : {
+                          accepted: false,
+                        },
+                  }));
+                }}
+                className="w-4 h-4 mt-0.5 accent-emerald-600 rounded cursor-pointer"
+              />
+              <span>
+                I confirm and accept this Faculty Self-Declaration as{' '}
+                <strong className="text-slate-900">{data.facultyName}</strong> ({data.empId}).
+              </span>
+            </label>
+
+            {data.facultySelfDeclaration?.accepted && data.facultySelfDeclaration.acceptedAt && (
+              <div className="text-[11px] text-emerald-800 bg-white/80 border border-emerald-200 rounded-lg px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  Authenticated Signatory: <strong>{data.facultySelfDeclaration.acceptedByName || data.facultyName}</strong> ({data.facultySelfDeclaration.acceptedByEmpId || data.empId})
+                </span>
+                <span className="font-mono">
+                  Accepted: {new Date(data.facultySelfDeclaration.acceptedAt).toLocaleString('en-IN')}
+                </span>
+              </div>
+            )}
+
+            {data.hodSelfDeclaration?.accepted && (
+              <div className="text-[11px] text-blue-800 bg-blue-50 border border-blue-200 rounded-lg px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  HOD Verification Declaration Accepted by <strong>{data.hodSelfDeclaration.acceptedByName}</strong> ({data.hodSelfDeclaration.acceptedByEmpId})
+                </span>
+                {data.hodSelfDeclaration.acceptedAt && (
+                  <span className="font-mono">
+                    {new Date(data.hodSelfDeclaration.acceptedAt).toLocaleString('en-IN')}
+                  </span>
+                )}
+              </div>
+            )}
           </div>
 
         </div>
@@ -2686,5 +2976,6 @@ export const TeacherView: React.FC<TeacherViewProps> = ({
         />
       )}
     </div>
+    </UploadMetaContext.Provider>
   );
 };

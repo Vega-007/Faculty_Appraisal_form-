@@ -685,7 +685,7 @@ export interface SchoolNode {
 
 export interface InstitutionNode {
   name: InstitutionName;
-  /** Sub-schools (E&T, FLABS, Management, B.Arch) — only for SRM IST-type institutions */
+  /** Sub-schools (E&T, FLABS, Management, SEAD) — only for SRM IST-type institutions */
   schools?: SchoolNode[];
   /** Flat department list — for institutions without school sub-grouping */
   departments?: string[];
@@ -754,7 +754,7 @@ export const CAMPUS_HIERARCHY: CampusHierarchyNode[] = [
             ],
           },
           {
-            name: 'B.Arch',
+            name: 'SEAD',
             departments: [
               'SEAD',
             ],
@@ -829,6 +829,23 @@ export interface CustomMetricColumn {
   defaultValue: string | number;
 }
 
+export interface AdditionalAchievementEntry {
+  id: string;
+  title: string;
+  description: string;
+  proofUrl?: string;
+  fileName?: string;
+  createdAt?: string;
+}
+
+export interface SelfDeclaration {
+  accepted: boolean;
+  acceptedByEmpId?: string;
+  acceptedByName?: string;
+  acceptedAt?: string;
+  statement?: string;
+}
+
 export interface AppraisalRecord {
   id: string;
   facultyId: string;
@@ -846,8 +863,12 @@ export interface AppraisalRecord {
   cat3: CategoryIIIScores;
   duties: DepartmentalDuties;
   undertaking: UndertakingCommitment;
+  additionalAchievements?: AdditionalAchievementEntry[];
+  facultySelfDeclaration?: SelfDeclaration;
+  hodSelfDeclaration?: SelfDeclaration;
   selfScoreTotal: number;
   hodScoreTotal: number;
+  vcScoreTotal?: number;
   hoiScoreTotal?: number;
   grade: GradeType;
   hodRemarks?: string;

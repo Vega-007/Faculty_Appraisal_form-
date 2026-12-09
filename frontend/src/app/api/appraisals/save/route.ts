@@ -125,6 +125,18 @@ export async function POST(req: NextRequest) {
           ...(authoritativeRecord.revisionHistory
             ? { _revisionHistory: authoritativeRecord.revisionHistory }
             : {}),
+          ...(authoritativeRecord.additionalAchievements
+            ? { _additionalAchievements: authoritativeRecord.additionalAchievements }
+            : {}),
+          ...(authoritativeRecord.facultySelfDeclaration
+            ? { _facultySelfDeclaration: authoritativeRecord.facultySelfDeclaration }
+            : {}),
+          ...(authoritativeRecord.hodSelfDeclaration
+            ? { _hodSelfDeclaration: authoritativeRecord.hodSelfDeclaration }
+            : {}),
+          ...(authoritativeRecord.vcScoreTotal !== undefined
+            ? { vcScoreTotal: authoritativeRecord.vcScoreTotal }
+            : {}),
         },
         updated_at: authoritativeRecord.updatedAt,
       };

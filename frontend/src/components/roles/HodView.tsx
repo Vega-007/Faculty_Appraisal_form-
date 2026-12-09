@@ -27,6 +27,7 @@ import {
   ArrowLeft,
   History,
   AlertTriangle,
+  ShieldCheck,
 } from 'lucide-react';
 import { FullAppraisalModal } from '@/components/FullAppraisalModal';
 import { GradeDetailModal } from '@/components/GradeDetailModal';
@@ -184,13 +185,26 @@ export const HodView: React.FC<HodViewProps> = ({
     });
   }, [safeAppraisals, searchQuery, gradeFilter, statusFilter]);
 
-  // KPI Calculations
-  const totalCount = safeAppraisals.length;
-  const approvedCount = safeAppraisals.filter((a) => a && (a.status === 'HOD_APPROVED' || a.status === 'HOI_APPROVED')).length;
-  const pendingReviewCount = safeAppraisals.filter((a) => a && a.status === 'SUBMITTED').length;
-  const gradeACount = safeAppraisals.filter((a) => a && getCalculatedGrade(a) === 'Grade A').length;
-  const gradeBCount = safeAppraisals.filter((a) => a && getCalculatedGrade(a) === 'Grade B').length;
-  const gradeCCount = safeAppraisals.filter((a) => a && getCalculatedGrade(a) === 'Grade C').length;
+  // KPI Calculations (deduplicated by empId)
+  const uniqueAppraisals = useMemo(() => {
+    const seen = new Set<string>();
+    return safeAppraisals.filter((a) => {
+      if (!a) return false;
+      const key = a.empId || a.id;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [safeAppraisals]);
+  const totalCount = uniqueAppraisals.length;
+  const approvedCount = uniqueAppraisals.filter((a) => a.status === 'HOD_APPROVED' || a.status === 'HOI_APPROVED').length;
+  const pendingReviewCount = uniqueAppraisals.filter((a) => a.status === 'SUBMITTED').length;
+  const notSubmittedCount = uniqueAppraisals.filter((a) => a.status === 'DRAFT').length;
+  const totalPendingCount = pendingReviewCount + notSubmittedCount;
+  const gradeACount = uniqueAppraisals.filter((a) => getCalculatedGrade(a) === 'Grade A').length;
+  const gradeBCount = uniqueAppraisals.filter((a) => getCalculatedGrade(a) === 'Grade B').length;
+  const gradeCCount = uniqueAppraisals.filter((a) => getCalculatedGrade(a) === 'Grade C').length;
+  const [showPendingModal, setShowPendingModal] = useState<boolean>(false);
 
   // Toggle access logic
   const handleToggleAccess = (rec: AppraisalRecord) => {
@@ -255,6 +269,11 @@ export const HodView: React.FC<HodViewProps> = ({
 
   const handleApprove = () => {
     if (!recordData) return;
+    if (!recordData.hodSelfDeclaration?.accepted) {
+      triggerToast('Please accept the HOD Self-Declaration before approving and submitting verified marks.', 'error');
+      return;
+    }
+    const nowIso = new Date().toISOString();
     const c1 = calculateCategory1(recordData.cat1, gradingConfig).hodTotal;
     const c2 = calculateCategory2(recordData.cat2, gradingConfig).hodTotal;
     const c3 = calculateCategory3(recordData.cat3, gradingConfig).hodTotal;
@@ -270,9 +289,15 @@ export const HodView: React.FC<HodViewProps> = ({
       grade,
       status: 'HOD_APPROVED',
       hodRemarks: remarks,
+      hodSelfDeclaration: recordData.hodSelfDeclaration,
       revisionFlags: [],
       revisionRemarks: '',
-      updatedAt: new Date().toISOString(),
+      customFields: {
+        ...(recordData.customFields || {}),
+        hodEvaluatedAt: nowIso,
+        hodEvaluatedBy: currentUser?.name || 'HOD',
+      },
+      updatedAt: nowIso,
     };
     setRecordData(updated);
     onUpdateAppraisal(updated);
@@ -436,12 +461,13 @@ export const HodView: React.FC<HodViewProps> = ({
           className={statusFilter === 'HOD_APPROVED' ? 'border-emerald-500 ring-2 ring-emerald-500/25 bg-emerald-50/50' : 'hover:border-emerald-300'}
         />
         <StatCard
-          icon={<Clock className="w-5 h-5 text-blue-600" />}
-          label="Pending Review"
-          value={pendingReviewCount}
-          iconBg="bg-blue-50 text-blue-600 border border-blue-100"
-          onClick={() => setStatusFilter(statusFilter === 'SUBMITTED' ? 'ALL' : 'SUBMITTED')}
-          className={statusFilter === 'SUBMITTED' ? 'border-blue-500 ring-2 ring-blue-500/25 bg-blue-50/50' : 'hover:border-blue-300'}
+          icon={<Clock className="w-5 h-5 text-amber-600" />}
+          label="Pending Submissions"
+          value={totalPendingCount}
+          subtext={`${notSubmittedCount} Not Submitted · ${pendingReviewCount} Awaiting HOD`}
+          iconBg="bg-amber-50 text-amber-600 border border-amber-100"
+          onClick={() => setShowPendingModal(true)}
+          className="hover:border-amber-400 cursor-pointer"
         />
         <StatCard
           icon={<Award className="w-5 h-5 text-emerald-600" />}
@@ -922,6 +948,77 @@ export const HodView: React.FC<HodViewProps> = ({
                 </div>
               </div>
 
+              {/* Research Publications Impact Factor & Additional Achievements Summary */}
+              {(recordData.cat3.journals.length > 0 || (recordData.additionalAchievements && recordData.additionalAchievements.length > 0)) && (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  {recordData.cat3.journals.length > 0 && (
+                    <div className="bg-white border border-slate-200 rounded-xl p-3.5 space-y-2">
+                      <h5 className="text-xs font-bold text-slate-800 uppercase tracking-wide">
+                        Research Publications &amp; Impact Factor ({recordData.cat3.journals.length})
+                      </h5>
+                      <div className="space-y-1.5 max-h-36 overflow-y-auto">
+                        {recordData.cat3.journals.map((j, idx) => (
+                          <div key={j.id || idx} className="text-[11px] bg-slate-50 border border-slate-100 rounded-lg p-2 flex items-center justify-between gap-2">
+                            <div className="min-w-0">
+                              <p className="font-semibold text-slate-800 truncate">{j.title || 'Untitled Paper'}</p>
+                              <p className="text-slate-500 truncate">{j.journalName} &bull; {j.indexing} ({j.quartile || 'None'})</p>
+                            </div>
+                            <span className="px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200 font-bold shrink-0">
+                              IF: {j.impactFactor !== undefined ? j.impactFactor : '—'}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {recordData.additionalAchievements && recordData.additionalAchievements.length > 0 && (
+                    <div className="bg-white border border-slate-200 rounded-xl p-3.5 space-y-2">
+                      <h5 className="text-xs font-bold text-slate-800 uppercase tracking-wide">
+                        Additional Achievements ({recordData.additionalAchievements.length})
+                      </h5>
+                      <div className="space-y-1.5 max-h-36 overflow-y-auto">
+                        {recordData.additionalAchievements.map((ach, idx) => (
+                          <div key={ach.id || idx} className="text-[11px] bg-slate-50 border border-slate-100 rounded-lg p-2 space-y-0.5">
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="font-bold text-slate-800">{ach.title || `Achievement #${idx + 1}`}</span>
+                              {ach.proofUrl && (
+                                <a href={ach.proofUrl} target="_blank" rel="noreferrer" className="text-blue-600 hover:underline font-semibold shrink-0">
+                                  Proof
+                                </a>
+                              )}
+                            </div>
+                            {ach.description && <p className="text-slate-600 line-clamp-2">{ach.description}</p>}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Faculty Self-Declaration Status */}
+              <div className={`p-3 rounded-xl border text-xs flex flex-wrap items-center justify-between gap-2 ${
+                recordData.facultySelfDeclaration?.accepted
+                  ? 'bg-emerald-50/70 border-emerald-200 text-emerald-900'
+                  : 'bg-slate-100 border-slate-200 text-slate-600'
+              }`}>
+                <div className="flex items-center gap-2">
+                  <ShieldCheck className={`w-4 h-4 ${recordData.facultySelfDeclaration?.accepted ? 'text-emerald-600' : 'text-slate-400'}`} />
+                  <span>
+                    <strong>Faculty Self-Declaration:</strong>{' '}
+                    {recordData.facultySelfDeclaration?.accepted
+                      ? `Accepted by ${recordData.facultySelfDeclaration.acceptedByName || recordData.facultyName}`
+                      : 'Not yet accepted'}
+                  </span>
+                </div>
+                {recordData.facultySelfDeclaration?.acceptedAt && (
+                  <span className="font-mono text-[11px]">
+                    {new Date(recordData.facultySelfDeclaration.acceptedAt).toLocaleString('en-IN')}
+                  </span>
+                )}
+              </div>
+
               {/* HOD Remarks Textarea */}
               <div className="space-y-1.5">
                 <label className={typography.labelMicro}>
@@ -934,6 +1031,66 @@ export const HodView: React.FC<HodViewProps> = ({
                   rows={3}
                   className="w-full text-xs border border-slate-200 rounded-xl p-3 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none shadow-2xs"
                 />
+              </div>
+
+              {/* HOD Self-Declaration (Mandatory Before HOD Approval) */}
+              <div className={`p-4 rounded-xl border-2 space-y-2.5 ${
+                recordData.hodSelfDeclaration?.accepted
+                  ? 'bg-emerald-50/70 border-emerald-300'
+                  : 'bg-amber-50/60 border-amber-300'
+              }`}>
+                <div className="flex items-center justify-between flex-wrap gap-2">
+                  <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                    <ShieldCheck className={`w-4 h-4 ${recordData.hodSelfDeclaration?.accepted ? 'text-emerald-600' : 'text-amber-600'}`} />
+                    HOD Self-Declaration <span className="text-rose-600">*</span>
+                  </span>
+                  <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                    recordData.hodSelfDeclaration?.accepted
+                      ? 'bg-emerald-100 text-emerald-800'
+                      : 'bg-amber-100 text-amber-800'
+                  }`}>
+                    {recordData.hodSelfDeclaration?.accepted ? 'Accepted' : 'Required for Approval'}
+                  </span>
+                </div>
+                <p className="text-[11px] text-slate-700 leading-relaxed">
+                  I hereby declare that I have reviewed the faculty member&apos;s appraisal, verified supporting documents, and assigned HOD evaluation scores accurately and fairly.
+                </p>
+                <label className="flex items-start gap-2 text-xs font-semibold text-slate-800 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={Boolean(recordData.hodSelfDeclaration?.accepted)}
+                    onChange={(e) => {
+                      const checked = e.target.checked;
+                      const statement =
+                        'I hereby declare that I have reviewed the faculty member appraisal, verified supporting documents, and assigned HOD evaluation scores accurately and fairly.';
+                      setRecordData((prev) => {
+                        if (!prev) return prev;
+                        return {
+                          ...prev,
+                          hodSelfDeclaration: checked
+                            ? {
+                                accepted: true,
+                                acceptedByEmpId: currentUser?.empId || 'HOD',
+                                acceptedByName: currentUser?.name || 'HOD Reviewer',
+                                acceptedAt: new Date().toISOString(),
+                                statement,
+                              }
+                            : { accepted: false },
+                        };
+                      });
+                    }}
+                    className="w-4 h-4 mt-0.5 accent-emerald-600 rounded cursor-pointer"
+                  />
+                  <span>
+                    I confirm and accept this HOD Self-Declaration as{' '}
+                    <strong>{currentUser?.name || 'HOD Reviewer'}</strong> ({currentUser?.empId || 'HOD'}).
+                  </span>
+                </label>
+                {recordData.hodSelfDeclaration?.accepted && recordData.hodSelfDeclaration.acceptedAt && (
+                  <div className="text-[11px] text-emerald-800 font-mono">
+                    Accepted at {new Date(recordData.hodSelfDeclaration.acceptedAt).toLocaleString('en-IN')}
+                  </div>
+                )}
               </div>
 
               {/* Revision History Log Section (cleanly placed at bottom) */}
@@ -1020,6 +1177,62 @@ export const HodView: React.FC<HodViewProps> = ({
           onClose={() => setSelectedGradeModal(null)}
           onSelectRecord={(rec) => setViewFullModalRecord(rec)}
         />
+      )}
+
+      {/* ── PENDING SUBMISSIONS MODAL ── */}
+      {showPendingModal && (
+        <div className="fixed inset-0 z-[140] bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-3xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+            <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+              <div>
+                <h3 className={typography.h3}>Pending Department Submissions ({totalPendingCount})</h3>
+                <p className="text-xs text-slate-500">
+                  {notSubmittedCount} Not Submitted (Draft) &bull; {pendingReviewCount} Submitted (Awaiting HOD Review)
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowPendingModal(false)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="overflow-y-auto flex-1">
+              <table className="w-full text-left text-xs border-collapse">
+                <thead className="bg-slate-50 border-b border-slate-200 sticky top-0">
+                  <tr>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Faculty</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Department</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Designation</th>
+                    <th className="px-4 py-2.5 font-bold text-slate-600">Status</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {uniqueAppraisals
+                    .filter((a) => a.status === 'DRAFT' || a.status === 'SUBMITTED')
+                    .map((a) => (
+                      <tr key={a.id} className="hover:bg-slate-50">
+                        <td className="px-4 py-2.5 font-semibold text-slate-800">
+                          {a.facultyName} <span className="text-slate-400 font-mono">({a.empId})</span>
+                        </td>
+                        <td className="px-4 py-2.5 text-slate-600">{a.department}</td>
+                        <td className="px-4 py-2.5 text-slate-600">{a.designation}</td>
+                        <td className="px-4 py-2.5">
+                          <StatusPill status={a.status} size="sm" />
+                        </td>
+                      </tr>
+                    ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="px-5 py-3 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
+              <Button variant="secondary" size="sm" onClick={() => setShowPendingModal(false)}>
+                Close
+              </Button>
+            </div>
+          </div>
+        </div>
       )}
 
       {/* ── END-TO-END FULL APPRAISAL MODAL ── */}

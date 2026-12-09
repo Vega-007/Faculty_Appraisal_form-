@@ -463,8 +463,22 @@ function dbRecordToAppraisal(db: any): AppraisalRecord {
     cat3: mergedCat3,
     duties: mergedDuties,
     undertaking: mergedUndertaking,
+    additionalAchievements:
+      (Array.isArray(db.additional_achievements) && db.additional_achievements.length > 0
+        ? db.additional_achievements
+        : db.custom_fields?._additionalAchievements) || [],
+    facultySelfDeclaration:
+      db.faculty_self_declaration || db.custom_fields?._facultySelfDeclaration || undefined,
+    hodSelfDeclaration:
+      db.hod_self_declaration || db.custom_fields?._hodSelfDeclaration || undefined,
     selfScoreTotal: Number(db.self_score_total ?? (mergedCat1.totalSelfScore + mergedCat2.totalSelfScore + mergedCat3.totalSelfScore)),
     hodScoreTotal: Number(db.hod_score_total ?? (mergedCat1.totalHodScore + mergedCat2.totalHodScore + mergedCat3.totalHodScore)),
+    vcScoreTotal:
+      db.vc_score_total !== undefined && db.vc_score_total !== null
+        ? Number(db.vc_score_total)
+        : db.custom_fields?.vcScoreTotal !== undefined
+          ? Number(db.custom_fields.vcScoreTotal)
+          : undefined,
     hoiScoreTotal: Number(db.hoi_score_total ?? db.hod_score_total ?? 0),
     grade: db.grade || 'Grade C',
     hodRemarks: db.hod_remarks || '',
@@ -510,6 +524,10 @@ function appraisalToDbRecord(rec: AppraisalRecord): any {
     custom_fields: {
       ...(rec.customFields || {}),
       ...(rec.revisionHistory ? { _revisionHistory: rec.revisionHistory } : {}),
+      ...(rec.additionalAchievements ? { _additionalAchievements: rec.additionalAchievements } : {}),
+      ...(rec.facultySelfDeclaration ? { _facultySelfDeclaration: rec.facultySelfDeclaration } : {}),
+      ...(rec.hodSelfDeclaration ? { _hodSelfDeclaration: rec.hodSelfDeclaration } : {}),
+      ...(rec.vcScoreTotal !== undefined ? { vcScoreTotal: rec.vcScoreTotal } : {}),
     },
     updated_at: rec.updatedAt,
   };
